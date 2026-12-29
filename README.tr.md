@@ -4,7 +4,7 @@
 
 Claude Code ajanlarından kurulu küçük bir stüdyo. Fikrini tek cümleyle söylersin. Ekip fikrin neye ihtiyacı olduğunu bulur, sana gösterir, görebileceğin veya oynayabileceğin adımlarla yapar ve denetler. Sen evet, hayır ya da neyi beğenmediğini söylersin.
 
-**55 ajan, 34 rafta 232 hazır skill, 5 kendi skill'imiz.** Bir kez kurulur, her projede çalışır.
+**59 ajan, 36 rafta 249 hazır skill, 5 kendi skill'imiz.** Bir kez kurulur, her projede çalışır.
 
 ## Nasıl kullanılır
 
@@ -50,10 +50,12 @@ SEN  (fikir, evet, hayır)
     │   ├── Kalite       game-tester, game-performance
     │   └── Yayın        game-publisher, game-community, game-trailer
     │
-    └── WEB STÜDYOSU, siteler ve web uygulamaları için (18)
-        ├── Tasarım      web-art-director, web-ux-designer, web-ui-designer, web-writer, web-motion
+    └── WEB STÜDYOSU, siteler ve web uygulamaları için (22)
+        ├── Tasarım      web-art-director, web-ux-designer, web-ui-designer, web-writer,
+        │                web-artist-2d, web-motion
+        ├── 3D           web-artist-3d, web-3d-developer
         ├── Kod          web-platform-engineer, web-frontend, web-backend, web-database,
-        │                web-payments, web-cms
+        │                web-payments, web-cms, web-ai-engineer
         ├── Kalite       web-tester, web-performance
         └── Yayın        web-publisher, web-seo, web-growth, web-community, web-video
 ```
@@ -113,13 +115,17 @@ SEN  (fikir, evet, hayır)
 | `web-ux-designer` | sayfalar, menü, akışlar, formlar |
 | `web-ui-designer` | ekranlar ve parçalar, bütün hâlleriyle |
 | `web-writer` | sayfa metinleri, butonlar, hata mesajları |
-| `web-motion` | hareket, kaydırma sahneleri, tarayıcıda 3D |
+| `web-artist-2d` | çizim, ikon, arka plan (Inkscape, Krita) |
+| `web-motion` | hareket, kaydırma sahneleri |
+| `web-artist-3d` | telefonda hızlı açılan modeller (Blender) |
+| `web-3d-developer` | tarayıcıda 3D sahne, VR ve AR |
 | `web-platform-engineer` | kurulum, build, önbellek, ortamlar |
 | `web-frontend` | tarayıcıda çalışan taraf |
 | `web-backend` | sunucu, API, giriş, canlı bağlantı |
 | `web-database` | tablolar, yavaş sorgular, değişiklik, gerçekten geri dönen yedek |
 | `web-payments` | ödeme, hazır giriş servisleri, yerine ulaşan e-posta |
 | `web-cms` | WordPress, mağaza, içerik paneli |
+| `web-ai-engineer` | sohbet, akıllı arama, kendi belgelerinden cevap |
 | `web-tester` | telefonda ve bilgisayarda dener, erişilebilirlik dahil |
 | `web-performance` | siteyi hızlandırır |
 | `web-publisher` | barındırma, alan adı, yayına alma, alarm |
@@ -171,4 +177,4 @@ Ajanlar birbirini ve sohbeti görmez, her birine işi beyin yazar. Bir ajan önc
 
 ## Kimin emeği
 
-Ajan metinleri bizim, büyük açık koleksiyonlar okunduktan sonra yazıldı. 232 skill'in 216'sı olduğu gibi alındı, 16'sını biz değiştirdik. Her klasör yazarına ait ve lisansını taşır. Lisans dosyası olmayan birkaçını kontrol ve `library/SOURCES.md` adıyla söyler.
+Ajan metinleri bizim, büyük açık koleksiyonlar okunduktan sonra yazıldı. 249 skill'in 233'ü olduğu gibi alındı, 16'sını biz değiştirdik. Her klasör yazarına ait ve lisansını taşır. Lisans dosyası olmayan birkaçını kontrol ve `library/SOURCES.md` adıyla söyler.

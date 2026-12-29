@@ -1323,5 +1323,107 @@
   "path": "skills/content-strategy",
   "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
   "kitCommit": "47035bbd89c1b472dc54c011189d234d68e9c234"
+ },
+ "moh4696--threejs-scene": {
+  "repo": "Moh4696/open-3d-skills",
+  "path": "skills/threejs-scene",
+  "commit": "abb53d2322de84e18c644c4fb43bbddd2cb6ca7e",
+  "kitCommit": "abb53d2322de84e18c644c4fb43bbddd2cb6ca7e"
+ },
+ "moh4696--scroll-film": {
+  "repo": "Moh4696/open-3d-skills",
+  "path": "skills/scroll-film",
+  "commit": "abb53d2322de84e18c644c4fb43bbddd2cb6ca7e",
+  "kitCommit": "abb53d2322de84e18c644c4fb43bbddd2cb6ca7e"
+ },
+ "moh4696--exploded-view": {
+  "repo": "Moh4696/open-3d-skills",
+  "path": "skills/exploded-view",
+  "commit": "abb53d2322de84e18c644c4fb43bbddd2cb6ca7e",
+  "kitCommit": "abb53d2322de84e18c644c4fb43bbddd2cb6ca7e"
+ },
+ "moh4696--site-check": {
+  "repo": "Moh4696/open-3d-skills",
+  "path": "skills/site-check",
+  "commit": "abb53d2322de84e18c644c4fb43bbddd2cb6ca7e",
+  "kitCommit": "abb53d2322de84e18c644c4fb43bbddd2cb6ca7e"
+ },
+ "freekheijting--threejs-agents-model-optimizer": {
+  "repo": "FreekHeijting/Three.js-Claude-Skill-Package",
+  "path": "skills/source/threejs-agents/threejs-agents-model-optimizer",
+  "commit": "6c190f0db95d6e4b77d7843d181c6d3325c09d0e",
+  "kitCommit": "6c190f0db95d6e4b77d7843d181c6d3325c09d0e"
+ },
+ "freekheijting--threejs-impl-xr": {
+  "repo": "FreekHeijting/Three.js-Claude-Skill-Package",
+  "path": "skills/source/threejs-impl/threejs-impl-xr",
+  "commit": "6c190f0db95d6e4b77d7843d181c6d3325c09d0e",
+  "kitCommit": "6c190f0db95d6e4b77d7843d181c6d3325c09d0e"
+ },
+ "freekheijting--threejs-impl-physics": {
+  "repo": "FreekHeijting/Three.js-Claude-Skill-Package",
+  "path": "skills/source/threejs-impl/threejs-impl-physics",
+  "commit": "6c190f0db95d6e4b77d7843d181c6d3325c09d0e",
+  "kitCommit": "6c190f0db95d6e4b77d7843d181c6d3325c09d0e"
+ },
+ "freekheijting--threejs-impl-post-processing": {
+  "repo": "FreekHeijting/Three.js-Claude-Skill-Package",
+  "path": "skills/source/threejs-impl/threejs-impl-post-processing",
+  "commit": "6c190f0db95d6e4b77d7843d181c6d3325c09d0e",
+  "kitCommit": "6c190f0db95d6e4b77d7843d181c6d3325c09d0e"
+ },
+ "rampstackco--chatbot-flow-design": {
+  "repo": "rampstackco/claude-skills",
+  "path": "skills/chatbot-flow-design",
+  "commit": "9d281db6e7a5c4a0084ba89c91633a07f5f7e42b",
+  "kitCommit": "9d281db6e7a5c4a0084ba89c91633a07f5f7e42b"
+ },
+ "wshobson--rag-implementation": {
+  "repo": "wshobson/agents",
+  "path": "plugins/llm-application-dev/skills/rag-implementation",
+  "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+  "kitCommit": "6bd882757248cbe78282d8625b61fec169bf3045"
+ },
+ "wshobson--hybrid-search-implementation": {
+  "repo": "wshobson/agents",
+  "path": "plugins/llm-application-dev/skills/hybrid-search-implementation",
+  "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+  "kitCommit": "6bd882757248cbe78282d8625b61fec169bf3045"
+ },
+ "wshobson--llm-evaluation": {
+  "repo": "wshobson/agents",
+  "path": "plugins/llm-application-dev/skills/llm-evaluation",
+  "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+  "kitCommit": "6bd882757248cbe78282d8625b61fec169bf3045"
+ },
+ "wshobson--kpi-dashboard-design": {
+  "repo": "wshobson/agents",
+  "path": "plugins/business-analytics/skills/kpi-dashboard-design",
+  "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+  "kitCommit": "6bd882757248cbe78282d8625b61fec169bf3045"
+ },
+ "davila7--progressive-web-app": {
+  "repo": "davila7/claude-code-templates",
+  "path": "cli-tool/components/skills/web-development/progressive-web-app",
+  "commit": "106e484bde218f05f78d4c568b517a545fcd59b6",
+  "kitCommit": "106e484bde218f05f78d4c568b517a545fcd59b6"
+ },
+ "wshobson--fastapi-templates": {
+  "repo": "wshobson/agents",
+  "path": "plugins/api-scaffolding/skills/fastapi-templates",
+  "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+  "kitCommit": "6bd882757248cbe78282d8625b61fec169bf3045"
+ },
+ "affaan-m--django-patterns": {
+  "repo": "affaan-m/ECC",
+  "path": "skills/django-patterns",
+  "commit": "b5aa19e15c8fd370319ea22f8d1104d42aa0af34",
+  "kitCommit": "b5aa19e15c8fd370319ea22f8d1104d42aa0af34"
+ },
+ "affaan-m--laravel-patterns": {
+  "repo": "affaan-m/ECC",
+  "path": "skills/laravel-patterns",
+  "commit": "b5aa19e15c8fd370319ea22f8d1104d42aa0af34",
+  "kitCommit": "b5aa19e15c8fd370319ea22f8d1104d42aa0af34"
  }
 }

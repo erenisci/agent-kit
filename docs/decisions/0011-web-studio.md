@@ -1,17 +1,17 @@
 ---
-summary: A web studio of 18 agents beside the game studio; all studios are installed together, and services are connected for one project at a time.
+summary: A web studio of 22 agents beside the game studio; all studios are installed together, and services are connected for one project at a time.
 status: accepted
 date: 2026-12-29
 ---
-# A web studio with 18 agents
+# A web studio with 22 agents
 
 ## Decision
 
-The second studio is for websites and web apps, `agents/web/`, 18 agents. Everything is installed at once, there is no choice at installation. A project may use several studios. MCP servers for the web are not connected for all projects: `system/connect.mjs` adds them to one project when it needs them.
+The second studio is for websites and web apps, `agents/web/`, 22 agents. Everything is installed at once, there is no choice at installation. A project may use several studios. MCP servers for the web are not connected for all projects: `system/connect.mjs` adds them to one project when it needs them.
 
 ## Why
 
-The user wants every web skill in the studio, and for each game agent that has a relative on the web, that relative. A list of nine was proposed first and was too small for them. They also want the web studio at hand inside a game project without a second installation.
+The user wants every web skill in the studio, and for each game agent that has a relative on the web, that relative. A list of nine was proposed first and was too small for them. After 18, a comparison with nine large collections on the same day added `web-artist-3d`, `web-3d-developer`, `web-artist-2d` and `web-ai-engineer`: nobody made models or drawings for a site, 3D was one line in `web-motion`, and nobody knew language models. An agent for paid advertising and a mobile studio were left for later. They also want the web studio at hand inside a game project without a second installation.
 
 Connections stay with the project because every connected server costs context in every session, and several of them can change live systems.
 

@@ -25,3 +25,4 @@ Open `skills/<name>/SKILL.md` next to this file. Paths inside a skill start at i
 | athevon--motion-principles | Timing, easing, entering and leaving, reduced motion. Read before any animation library. | 2363 |
 | voltagent--ui-microcopy | Words in the interface: buttons, errors, empty pages, confirmations. A checklist. | 1017 |
 | nextlevelbuilder--ui-ux-pro-max | A searchable store: colour sets, font pairs, styles and rules for each kind of product. For ideas and as a cross-check, the project's own look decides. Needs Python. | 4743 |
+| wshobson--kpi-dashboard-design | Dashboards: which numbers, which chart, in which order. | 1519 |

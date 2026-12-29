@@ -16,3 +16,6 @@ Open `skills/<name>/SKILL.md` next to this file. Paths inside a skill start at i
 | msitarzewski--realtime | Live connections: coming back after a break, order, presence, two people in one text. | 2896 |
 | msitarzewski--database-reliability | Backups that were really restored, safe changes of tables, connection limits. | 3107 |
 | voltagent--webhooks | Receiving and sending events between systems: signature, doubles, order, retries. | 1037 |
+| wshobson--fastapi-templates | Server in Python with FastAPI. | 1159 |
+| affaan-m--django-patterns | Server in Python with Django. | 5279 |
+| affaan-m--laravel-patterns | Server in PHP with Laravel. | 2666 |

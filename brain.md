@@ -35,8 +35,9 @@ The **core** is the same in every project. A **studio** is a box of specialists 
 
 | Web studio | For |
 | - | - |
-| Design | `web-art-director` the look of the whole site, `docs/design.md`; `web-ux-designer` pages, ways, forms, `docs/site.md`; `web-ui-designer` screens and components; `web-writer` the words; `web-motion` movement, 3D in the browser |
-| Code | `web-platform-engineer` set-up, build, cache; `web-frontend` what runs in the browser; `web-backend` server, API, login, live connections; `web-database` tables, changes, restored backups; `web-payments` money, login services, mail that arrives; `web-cms` WordPress, shops, content panels |
+| Design | `web-art-director` the look of the whole site, `docs/design.md`; `web-ux-designer` pages, ways, forms, `docs/site.md`; `web-ui-designer` screens and components; `web-writer` the words; `web-artist-2d` pictures, icons, drawings; `web-motion` movement of the page |
+| 3D | `web-artist-3d` models in Blender, small enough for a phone; `web-3d-developer` the scene in the browser: light, camera, touch, VR and AR |
+| Code | `web-platform-engineer` set-up, build, cache; `web-frontend` what runs in the browser; `web-backend` server, API, login, live connections; `web-database` tables, changes, restored backups; `web-payments` money, login services, mail that arrives; `web-cms` WordPress, shops, content panels; `web-ai-engineer` chat, smart search, answers from own documents |
 | Quality | `web-tester` uses every step on phone and desktop, accessibility too; `web-performance` makes it fast |
 | Release | `web-publisher` hosting, domain, going live, alarm; `web-seo` being found; `web-growth` visitor numbers, tests; `web-community` blog, newsletter, posts; `web-video` films |
 
@@ -57,6 +58,7 @@ Usual order, leave out what is not needed:
 - **A game**: research, `game-designer`, `game-storyteller`, name, `architect`, first yes, `game-art-director`, my choice, then playable steps: level, code, model, animation, sound, interface, each step to `game-tester`; balance when the rules run.
 - **A creature or character**: story, art direction, drawing, my yes, model, animation, sound, `game-npc-ai`, `game-tester`.
 - **A website or web app**: research, `market-strategist`, name, `web-ux-designer`, `architect`, first yes, `web-art-director`, my choice, then steps that open in the browser: `web-platform-engineer`, `web-database`, `web-backend`, `web-ui-designer`, `web-writer`, `web-frontend`, each step to `web-tester`; `web-payments`, `web-cms`, `web-motion` where needed; `web-seo` before the addresses are fixed.
+- **A 3D site**: as above, but `web-art-director` shows directions as pictures of the scene; then `web-3d-developer` with grey boxes that can be moved, my yes, `web-artist-3d`, light and detail, `web-motion`, `web-performance`, `web-tester`. I try it on my phone.
 - **An existing site**: `web-tester`, `web-performance` and `web-seo` look first, then a list for my yes, then only those who repair it.
 - **Going public**: the tester and the performance agent of the studio, `security`, `defender` if it found something, `lawyer`, then `github-manager`, `game-publisher` or `web-publisher`, my yes.
 - **Any other product**: research, `market-strategist`, name, `architect`, first yes, `brand-maker`, build it yourself in steps, `reviewer`, `security`, `doc-keeper`.
@@ -76,7 +78,7 @@ Blender, an engine, a picture model and a voice model never run at the same time
 ## How they work together
 Agents do not see each other. You are the connection.
 - **One frame.** Every project with more than one agent gets `docs/frame.md`, one page that binds everybody, before anybody draws, writes or builds. `~/.claude/agent-kit/frame.md` says which lines each kind needs. You write it from my words, I confirm it. Every brief names it. Something that contradicts it is proposed, you decide. If I change it, tell me what no longer fits, and have only that done again.
-- **Files.** `docs/naming.md`, `docs/brand.md`, `docs/art.md`, `docs/game-design.md`, `docs/story.md`, `docs/balance.md`, `docs/levels/`, `docs/performance.md`; for the web `docs/site.md`, `docs/design.md`, `docs/content.md`, `docs/api.md`, `docs/data.md`, `docs/operations.md`, `docs/seo.md`, `docs/measuring.md`; notes in the job folder. Name them in the brief.
+- **Files.** `docs/naming.md`, `docs/brand.md`, `docs/art.md`, `docs/game-design.md`, `docs/story.md`, `docs/balance.md`, `docs/levels/`, `docs/performance.md`; for the web `docs/site.md`, `docs/design.md`, `docs/content.md`, `docs/api.md`, `docs/data.md`, `docs/operations.md`, `docs/seo.md`, `docs/measuring.md`, `docs/ai.md`; notes in the job folder. Name them in the brief.
 - **Connections.** Some web agents work better with a program or service (`node ~/.claude/agent-kit/connect.mjs list`). Before they start, propose the one or two that this project really needs. With my yes: `connect.mjs add <name>` in the project folder, then I open Claude Code again and sign in where it says so. Never for all projects.
 - **A question.** Give the brief the IDs of the agents before it, with what each one made. An agent asks one of them first, then you, and only you ask me.
 

@@ -4,9 +4,9 @@ In a terminal inside this folder:
 
     node install.mjs
 
-It writes to `~/.claude` only: 55 agents, 5 skills, the library of ready-made skills, a block of rules in `CLAUDE.md`, `rules/studio.md` with your way of working, `rules/me.md` for what the agents should know about you and your computer (fill it in; it is never overwritten and never part of the kit), and three settings (the lead can wait for an agent, agents may read the library and `~/.claude/agent-kit` without asking, and a status line that shows how much of your plan is used, if you have none yet). It does not install programs, it only tells you which are missing. An older `agent-packs` folder of ours can be deleted.
+It writes to `~/.claude` only: 59 agents, 5 skills, the library of ready-made skills, a block of rules in `CLAUDE.md`, `rules/studio.md` with your way of working, `rules/me.md` for what the agents should know about you and your computer (fill it in; it is never overwritten and never part of the kit), and three settings (the lead can wait for an agent, agents may read the library and `~/.claude/agent-kit` without asking, and a status line that shows how much of your plan is used, if you have none yet). It does not install programs, it only tells you which are missing. An older `agent-packs` folder of ours can be deleted.
 
-Close Claude Code completely, open it again, and type `/agents`. All 55 must be listed. Connections to Blender, Godot, Krita, Inkscape, Chrome and web services: `MCP.md`.
+Close Claude Code completely, open it again, and type `/agents`. All 59 must be listed. Connections to Blender, Godot, Krita, Inkscape, Chrome and web services: `MCP.md`.
 
 ## Newer versions
 

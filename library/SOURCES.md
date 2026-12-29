@@ -222,6 +222,23 @@ The ten rows just above `anthropics--frontend-design` came from design-skills-ki
 | coreyhaines31--cro | coreyhaines31/marketingskills | skills/cro |
 | coreyhaines31--emails | coreyhaines31/marketingskills | skills/emails |
 | coreyhaines31--content-strategy | coreyhaines31/marketingskills | skills/content-strategy |
+| moh4696--threejs-scene | Moh4696/open-3d-skills | skills/threejs-scene |
+| moh4696--scroll-film | Moh4696/open-3d-skills | skills/scroll-film |
+| moh4696--exploded-view | Moh4696/open-3d-skills | skills/exploded-view |
+| moh4696--site-check | Moh4696/open-3d-skills | skills/site-check |
+| freekheijting--threejs-agents-model-optimizer | FreekHeijting/Three.js-Claude-Skill-Package | skills/source/threejs-agents/threejs-agents-model-optimizer |
+| freekheijting--threejs-impl-xr | FreekHeijting/Three.js-Claude-Skill-Package | skills/source/threejs-impl/threejs-impl-xr |
+| freekheijting--threejs-impl-physics | FreekHeijting/Three.js-Claude-Skill-Package | skills/source/threejs-impl/threejs-impl-physics |
+| freekheijting--threejs-impl-post-processing | FreekHeijting/Three.js-Claude-Skill-Package | skills/source/threejs-impl/threejs-impl-post-processing |
+| rampstackco--chatbot-flow-design | rampstackco/claude-skills | skills/chatbot-flow-design |
+| wshobson--rag-implementation | wshobson/agents | plugins/llm-application-dev/skills/rag-implementation |
+| wshobson--hybrid-search-implementation | wshobson/agents | plugins/llm-application-dev/skills/hybrid-search-implementation |
+| wshobson--llm-evaluation | wshobson/agents | plugins/llm-application-dev/skills/llm-evaluation |
+| wshobson--kpi-dashboard-design | wshobson/agents | plugins/business-analytics/skills/kpi-dashboard-design |
+| davila7--progressive-web-app | davila7/claude-code-templates | cli-tool/components/skills/web-development/progressive-web-app |
+| wshobson--fastapi-templates | wshobson/agents | plugins/api-scaffolding/skills/fastapi-templates |
+| affaan-m--django-patterns | affaan-m/ECC | skills/django-patterns |
+| affaan-m--laravel-patterns | affaan-m/ECC | skills/laravel-patterns |
 
 ## Shortened by us
 

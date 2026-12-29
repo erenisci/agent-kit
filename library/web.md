@@ -10,12 +10,9 @@ Open `skills/<name>/SKILL.md` next to this file. Paths inside a skill start at i
 | wshobson--tailwind-design-system | Build scalable design systems with Tailwind CSS v4, design tokens, component libraries, and responsive patterns. | 1316 |
 | addyosmani--accessibility-engineering | Audits existing interfaces for WCAG 2.2 AA conformance and remediates the violations found. | 1951 |
 | addyosmani--performance-optimization | Optimizes application performance across frontend, backend, queries, and databases. | 4180 |
-| cloudai-x--threejs-fundamentals | Three.js scenes: cameras, renderer, animation loop, transforms, cleanup, WebGL and WebGPU. | 5881 |
-| cloudai-x--threejs-react-three-fiber | Three.js from React with React Three Fiber and drei. | 7482 |
-| cloudai-x--threejs-shaders | Custom GLSL shaders and TSL node materials for three.js. | 6607 |
-| cloudai-x--threejs-performance | Measure and speed up three.js: draw calls, instancing, LOD, fill rate, shadows. | 6312 |
 | shadcn-ui--shadcn | Add, fix, style and compose shadcn/ui components, for projects with a components.json. | 5376 |
 | antfu--vue | Vue 3: Composition API, `script setup`, reactivity. | 639 |
 | antfu--nuxt | Nuxt: server rendering, routes, data loading. | 1163 |
 | antfu--vite | Vite: settings, plugins, server rendering, move to version 8. | 649 |
 | astrolicious--astro | Astro: content sites with little JavaScript. | 1069 |
+| davila7--progressive-web-app | A site that can be installed on the phone and works without network. | 3159 |

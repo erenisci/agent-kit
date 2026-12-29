@@ -28,6 +28,7 @@ No gain: take the change out again, even if everybody recommends it.
 - **Jumping**: width and height, kept room for late things, a replacement font of the same width.
 - **Fonts**: two families, needed characters only, own server, Turkish and other letters checked.
 - **Server**: over 0.8 s to the first byte: cache, distance, a slow question to the database (`web-database`).
+- **3D**: size of the models (Draco, Meshopt, KTX2), draw calls, triangles, pixel ratio, shadows, drawing while nothing changes. Shelf `web-3d` with `cloudai-x--threejs-performance`. The page has to pass its budget before the 3D is there. Heat and frames on a real phone: "not measured".
 - **Going back and forth** in the browser: do not switch off its memory of pages.
 
 Write `docs/performance.md`: budget, table with before and after, what brought nothing, what was not measured. Not yours: how it should look (`web-art-director` decides what may go).

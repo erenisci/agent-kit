@@ -4,7 +4,7 @@
 
 A small studio of Claude Code agents. You give an idea in one sentence. The team finds out what the idea needs, shows you, builds it in steps you can see or play, and checks it. You say yes, no, or what you dislike.
 
-**55 agents, 232 ready-made skills on 34 shelves, 5 skills of our own.** Installed once, it works in every project.
+**59 agents, 249 ready-made skills on 36 shelves, 5 skills of our own.** Installed once, it works in every project.
 
 ## Start
 
@@ -46,10 +46,12 @@ YOU  (idea, yes, no)
     │   ├── Quality    game-tester, game-performance
     │   └── Release    game-publisher, game-community, game-trailer
     │
-    └── WEB STUDIO, for sites and web apps (18)
-        ├── Design     web-art-director, web-ux-designer, web-ui-designer, web-writer, web-motion
+    └── WEB STUDIO, for sites and web apps (22)
+        ├── Design     web-art-director, web-ux-designer, web-ui-designer, web-writer,
+        │              web-artist-2d, web-motion
+        ├── 3D         web-artist-3d, web-3d-developer
         ├── Code       web-platform-engineer, web-frontend, web-backend, web-database,
-        │              web-payments, web-cms
+        │              web-payments, web-cms, web-ai-engineer
         ├── Quality    web-tester, web-performance
         └── Release    web-publisher, web-seo, web-growth, web-community, web-video
 ```
@@ -109,13 +111,17 @@ YOU  (idea, yes, no)
 | `web-ux-designer` | pages, navigation, flows, forms |
 | `web-ui-designer` | screens and components in all their states |
 | `web-writer` | page texts, buttons, error messages |
-| `web-motion` | movement, scroll scenes, 3D in the browser |
+| `web-artist-2d` | drawings, icons, backgrounds (Inkscape, Krita) |
+| `web-motion` | movement, scroll scenes |
+| `web-artist-3d` | models that open fast on a phone (Blender) |
+| `web-3d-developer` | 3D scenes in the browser, VR and AR |
 | `web-platform-engineer` | set-up, build, cache, environments |
 | `web-frontend` | what runs in the browser |
 | `web-backend` | server, API, login, live connections |
 | `web-database` | tables, slow queries, changes, backups that come back |
 | `web-payments` | payments, login services, mail that arrives |
 | `web-cms` | WordPress, shops, content panels |
+| `web-ai-engineer` | chat, smart search, answers from own documents |
 | `web-tester` | uses it on phone and desktop, accessibility too |
 | `web-performance` | makes it fast |
 | `web-publisher` | hosting, domain, going live, alarm |
@@ -167,4 +173,4 @@ State of 26 December 2026. Each agent of the core and the game studio had one or
 
 ## Whose work
 
-The agents are our own texts, written after reading the large open collections. Of the 232 skills 216 are unchanged copies and 16 were changed by us. Each folder belongs to its author and keeps its licence; the few without a licence file are named by the check and in `library/SOURCES.md`.
+The agents are our own texts, written after reading the large open collections. Of the 249 skills 233 are unchanged copies and 16 were changed by us. Each folder belongs to its author and keeps its licence; the few without a licence file are named by the check and in `library/SOURCES.md`.
