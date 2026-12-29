@@ -4,7 +4,7 @@
 
 A small studio of Claude Code agents. You give an idea in one sentence. The team finds out what the idea needs, shows you, builds it in steps you can see or play, and checks it. You say yes, no, or what you dislike.
 
-**37 agents, 193 ready-made skills on 31 shelves, 5 skills of our own.** Installed once, it works in every project.
+**55 agents, 232 ready-made skills on 34 shelves, 5 skills of our own.** Installed once, it works in every project.
 
 ## Start
 
@@ -37,14 +37,21 @@ YOU  (idea, yes, no)
     │   ├── Quality    reviewer, debugger, security, defender
     │   └── Care       doc-keeper, github-manager, translator, upgrader
     │
-    └── GAME STUDIO, only for games (20)
-        ├── Design     game-designer, game-level-designer, game-balance-designer, game-storyteller
-        ├── Art        game-art-director, game-artist-2d, game-modeler-3d, game-animator,
-        │              game-technical-artist, game-ui-designer
-        ├── Code       game-programmer, game-engine-programmer, game-npc-ai, game-network-programmer
-        ├── Sound      game-sound-designer
-        ├── Quality    game-tester, game-performance
-        └── Release    game-publisher, game-community, game-trailer
+    ├── GAME STUDIO, only for games (20)
+    │   ├── Design     game-designer, game-level-designer, game-balance-designer, game-storyteller
+    │   ├── Art        game-art-director, game-artist-2d, game-modeler-3d, game-animator,
+    │   │              game-technical-artist, game-ui-designer
+    │   ├── Code       game-programmer, game-engine-programmer, game-npc-ai, game-network-programmer
+    │   ├── Sound      game-sound-designer
+    │   ├── Quality    game-tester, game-performance
+    │   └── Release    game-publisher, game-community, game-trailer
+    │
+    └── WEB STUDIO, for sites and web apps (18)
+        ├── Design     web-art-director, web-ux-designer, web-ui-designer, web-writer, web-motion
+        ├── Code       web-platform-engineer, web-frontend, web-backend, web-database,
+        │              web-payments, web-cms
+        ├── Quality    web-tester, web-performance
+        └── Release    web-publisher, web-seo, web-growth, web-community, web-video
 ```
 
 ### Core
@@ -94,7 +101,32 @@ YOU  (idea, yes, no)
 | `game-community` | posts and players |
 | `game-trailer` | films of the game |
 
-Without a studio for a field, a website for example, the lead works itself, with the core and the shelves.
+### Web studio
+
+| Agent | For |
+| - | - |
+| `web-art-director` | the look of the whole site, checks finished pages |
+| `web-ux-designer` | pages, navigation, flows, forms |
+| `web-ui-designer` | screens and components in all their states |
+| `web-writer` | page texts, buttons, error messages |
+| `web-motion` | movement, scroll scenes, 3D in the browser |
+| `web-platform-engineer` | set-up, build, cache, environments |
+| `web-frontend` | what runs in the browser |
+| `web-backend` | server, API, login, live connections |
+| `web-database` | tables, slow queries, changes, backups that come back |
+| `web-payments` | payments, login services, mail that arrives |
+| `web-cms` | WordPress, shops, content panels |
+| `web-tester` | uses it on phone and desktop, accessibility too |
+| `web-performance` | makes it fast |
+| `web-publisher` | hosting, domain, going live, alarm |
+| `web-seo` | found in search engines and AI answers |
+| `web-growth` | visitor numbers, where people give up, A/B tests |
+| `web-community` | blog, newsletter, posts |
+| `web-video` | films of the site |
+
+All studios are installed together, and one project may use both: a game that needs a site gets the web studio for the site. The lead opens only the agents a job needs, and builds a small site itself.
+
+Without a studio for a field, electronics for example, the lead works itself, with the core and the shelves.
 
 ## How a job runs
 
@@ -114,10 +146,10 @@ Agents do not see each other or your conversation. The lead gives each one a bri
 | Folder or file | What is in it |
 | - | - |
 | `brain.md` | rules of the lead |
-| `agents/core`, `agents/game` | one file per agent |
+| `agents/core`, `agents/game`, `agents/web` | one file per agent |
 | `skills/` | our own five: `kickoff`, `studio`, and the shared rules of the agents |
 | `library/` | ready-made skills of others. A shelf (`<field>.md`) lists what fits a field |
-| `system/` | helpers: updates of skills, status line, web scan, opening Krita and Blender |
+| `system/` | helpers: updates of skills, status line, web scan, opening Krita and Blender, connecting one project to a service |
 | `rules/studio.md` | speed, stops and checks |
 | `docs/` | what the kit is, how it is built, decisions, present state |
 | `tests/check.mjs` | tells whether the parts fit together |
@@ -126,12 +158,13 @@ Agents do not see each other or your conversation. The lead gives each one a bri
 
 ## How good is it?
 
-State of 26 December 2026. Each agent had one or two short questions, once.
+State of 26 December 2026. Each agent of the core and the game studio had one or two short questions, once.
 
 - All of them passed, `defender`, added on the same day, included.
 - 15 agents of the core were compared with plain Claude: 5 were better (`architect`, `lawyer`, `market-strategist`, `naming-strategist`, `research-practice`), 10 equal, mostly at two to four times the cost. The game studio was not compared.
+- The web studio, written on 29 December 2026, has not been examined yet.
 - So small, clear jobs are better done by the lead alone. Agents are for long work, special programs, and a second pair of eyes.
 
 ## Whose work
 
-The agents are our own texts, written after reading the large open collections. Of the 193 skills 182 are unchanged copies and 11 were changed by us. Each folder belongs to its author and keeps its licence; the few without a licence file are named by the check and in `library/SOURCES.md`.
+The agents are our own texts, written after reading the large open collections. Of the 232 skills 216 are unchanged copies and 16 were changed by us. Each folder belongs to its author and keeps its licence; the few without a licence file are named by the check and in `library/SOURCES.md`.

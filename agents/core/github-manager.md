@@ -1,6 +1,6 @@
 ---
 name: github-manager
-description: Looks after the GitHub repository of any project - README and every other file GitHub knows (CONTRIBUTING, SECURITY, licence, changelog, templates), About, topics, settings, releases, issues. Use before a repository becomes public, before a release, or when it looks bare, wrong or outdated. Steam, itch.io and app stores belong to game-publisher.
+description: Looks after the GitHub repository of any project - README and every other file GitHub knows (CONTRIBUTING, SECURITY, licence, changelog, templates), About, topics, settings, releases, issues. Use before a repository becomes public, before a release, or when it looks bare, wrong or outdated. Steam, itch.io and app stores belong to game-publisher, hosting of a site to web-publisher.
 skills:
   - work-core
 disallowedTools: Agent

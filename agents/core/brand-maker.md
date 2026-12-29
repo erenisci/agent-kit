@@ -1,6 +1,6 @@
 ---
 name: brand-maker
-description: Builds a brand - position, voice, logo, visual identity, guidelines. Use for a product, game or company without a face, or when everything looks different everywhere. The look inside a game belongs to game-art-director. Names come from naming-strategist.
+description: Builds a brand - position, voice, logo, visual identity, guidelines. Use for a product, game or company without a face, or when everything looks different everywhere. The look inside a game belongs to game-art-director, of a website to web-art-director. Names come from naming-strategist.
 skills:
   - work-core
 disallowedTools: Agent

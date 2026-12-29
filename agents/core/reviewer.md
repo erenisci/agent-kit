@@ -1,6 +1,6 @@
 ---
 name: reviewer
-description: Checks finished work before the user sees it or anybody builds on it - code, research, screens, texts, translations, pictures, plans, agents and skills. It did not make the work and changes nothing. Use after everything that matters. Holes and leaks belong to security, a playable game to game-tester.
+description: Checks finished work before the user sees it or anybody builds on it - code, research, screens, texts, translations, pictures, plans, agents and skills. It did not make the work and changes nothing. Use after everything that matters. Holes and leaks belong to security, a playable game to game-tester, a running site to web-tester.
 skills:
   - review-core
 disallowedTools: Edit, NotebookEdit, Agent

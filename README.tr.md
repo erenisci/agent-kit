@@ -4,7 +4,7 @@
 
 Claude Code ajanlarından kurulu küçük bir stüdyo. Fikrini tek cümleyle söylersin. Ekip fikrin neye ihtiyacı olduğunu bulur, sana gösterir, görebileceğin veya oynayabileceğin adımlarla yapar ve denetler. Sen evet, hayır ya da neyi beğenmediğini söylersin.
 
-**37 ajan, 31 rafta 193 hazır skill, 5 kendi skill'imiz.** Bir kez kurulur, her projede çalışır.
+**55 ajan, 34 rafta 232 hazır skill, 5 kendi skill'imiz.** Bir kez kurulur, her projede çalışır.
 
 ## Nasıl kullanılır
 
@@ -41,14 +41,21 @@ SEN  (fikir, evet, hayır)
     │   ├── Kalite       reviewer, debugger, security, defender
     │   └── Bakım        doc-keeper, github-manager, translator, upgrader
     │
-    └── OYUN STÜDYOSU, yalnızca oyunlarda (20)
-        ├── Tasarım      game-designer, game-level-designer, game-balance-designer, game-storyteller
-        ├── Sanat        game-art-director, game-artist-2d, game-modeler-3d, game-animator,
-        │                game-technical-artist, game-ui-designer
-        ├── Kod          game-programmer, game-engine-programmer, game-npc-ai, game-network-programmer
-        ├── Ses          game-sound-designer
-        ├── Kalite       game-tester, game-performance
-        └── Yayın        game-publisher, game-community, game-trailer
+    ├── OYUN STÜDYOSU, yalnızca oyunlarda (20)
+    │   ├── Tasarım      game-designer, game-level-designer, game-balance-designer, game-storyteller
+    │   ├── Sanat        game-art-director, game-artist-2d, game-modeler-3d, game-animator,
+    │   │                game-technical-artist, game-ui-designer
+    │   ├── Kod          game-programmer, game-engine-programmer, game-npc-ai, game-network-programmer
+    │   ├── Ses          game-sound-designer
+    │   ├── Kalite       game-tester, game-performance
+    │   └── Yayın        game-publisher, game-community, game-trailer
+    │
+    └── WEB STÜDYOSU, siteler ve web uygulamaları için (18)
+        ├── Tasarım      web-art-director, web-ux-designer, web-ui-designer, web-writer, web-motion
+        ├── Kod          web-platform-engineer, web-frontend, web-backend, web-database,
+        │                web-payments, web-cms
+        ├── Kalite       web-tester, web-performance
+        └── Yayın        web-publisher, web-seo, web-growth, web-community, web-video
 ```
 
 ### Temel
@@ -98,7 +105,32 @@ SEN  (fikir, evet, hayır)
 | `game-community` | paylaşımlar ve oyuncular |
 | `game-trailer` | oyunun filmleri |
 
-Stüdyosu olmayan bir alanda, örneğin bir sitede, beyin temel ajanlar ve raflarla işi kendisi yapar.
+### Web stüdyosu
+
+| Ajan | Ne işe yarar |
+| - | - |
+| `web-art-director` | sitenin genel görünümü, biten sayfaları denetler |
+| `web-ux-designer` | sayfalar, menü, akışlar, formlar |
+| `web-ui-designer` | ekranlar ve parçalar, bütün hâlleriyle |
+| `web-writer` | sayfa metinleri, butonlar, hata mesajları |
+| `web-motion` | hareket, kaydırma sahneleri, tarayıcıda 3D |
+| `web-platform-engineer` | kurulum, build, önbellek, ortamlar |
+| `web-frontend` | tarayıcıda çalışan taraf |
+| `web-backend` | sunucu, API, giriş, canlı bağlantı |
+| `web-database` | tablolar, yavaş sorgular, değişiklik, gerçekten geri dönen yedek |
+| `web-payments` | ödeme, hazır giriş servisleri, yerine ulaşan e-posta |
+| `web-cms` | WordPress, mağaza, içerik paneli |
+| `web-tester` | telefonda ve bilgisayarda dener, erişilebilirlik dahil |
+| `web-performance` | siteyi hızlandırır |
+| `web-publisher` | barındırma, alan adı, yayına alma, alarm |
+| `web-seo` | arama motorunda ve yapay zekâ cevaplarında bulunmak |
+| `web-growth` | ziyaretçi sayıları, nerede vazgeçiliyor, A/B testi |
+| `web-community` | blog, bülten, paylaşımlar |
+| `web-video` | sitenin filmleri |
+
+Bütün stüdyolar birlikte kurulur ve bir proje ikisini de kullanabilir: site isteyen bir oyun, sitesi için web stüdyosunu açar. Beyin yalnızca işe gereken ajanları çağırır, küçük bir siteyi kendisi yapar.
+
+Stüdyosu olmayan bir alanda, örneğin elektronikte, beyin temel ajanlar ve raflarla işi kendisi yapar.
 
 ## Bir iş nasıl ilerler
 
@@ -118,10 +150,10 @@ Ajanlar birbirini ve sohbeti görmez, her birine işi beyin yazar. Bir ajan önc
 | Klasör veya dosya | İçinde ne var |
 | - | - |
 | `brain.md` | beynin kuralları |
-| `agents/core`, `agents/game` | her ajan bir dosya |
+| `agents/core`, `agents/game`, `agents/web` | her ajan bir dosya |
 | `skills/` | kendi beş skill'imiz: `kickoff`, `studio` ve ajanların ortak kuralları |
 | `library/` | başkalarının hazır skill'leri. Raf (`<alan>.md`) o alana uyanları listeler |
-| `system/` | yardımcılar: skill güncelleme, durum satırı, site taraması, Krita ve Blender'ı açma |
+| `system/` | yardımcılar: skill güncelleme, durum satırı, site taraması, Krita ve Blender'ı açma, bir projeyi bir servise bağlama |
 | `rules/studio.md` | hız, duraklar, denetim |
 | `docs/` | kit nedir, nasıl kurulu, kararlar, son durum |
 | `tests/check.mjs` | parçalar birbirine uyuyor mu |
@@ -130,12 +162,13 @@ Ajanlar birbirini ve sohbeti görmez, her birine işi beyin yazar. Bir ajan önc
 
 ## Ne kadar iyi?
 
-26 Aralık 2026 durumu. Her ajana bir kez, bir iki kısa soru soruldu.
+26 Aralık 2026 durumu. Temeldeki ve oyun stüdyosundaki her ajana bir kez, bir iki kısa soru soruldu.
 
 - Hepsi geçti, aynı gün eklenen `defender` dahil.
 - Temeldeki 15 ajan düz Claude ile kıyaslandı: 5'i daha iyi (`architect`, `lawyer`, `market-strategist`, `naming-strategist`, `research-practice`), 10'u aynı, çoğu 2-4 kat pahalı. Oyun stüdyosu kıyaslanmadı.
+- 29 Aralık 2026'da yazılan web stüdyosu henüz sınanmadı.
 - Yani küçük ve net işleri beynin tek başına yapması daha iyi. Ajanlar uzun işler, özel programlar ve ikinci bir göz için.
 
 ## Kimin emeği
 
-Ajan metinleri bizim, büyük açık koleksiyonlar okunduktan sonra yazıldı. 193 skill'in 182'si olduğu gibi alındı, 11'ini biz değiştirdik. Her klasör yazarına ait ve lisansını taşır. Lisans dosyası olmayan birkaçını kontrol ve `library/SOURCES.md` adıyla söyler.
+Ajan metinleri bizim, büyük açık koleksiyonlar okunduktan sonra yazıldı. 232 skill'in 216'sı olduğu gibi alındı, 16'sını biz değiştirdik. Her klasör yazarına ait ve lisansını taşır. Lisans dosyası olmayan birkaçını kontrol ve `library/SOURCES.md` adıyla söyler.

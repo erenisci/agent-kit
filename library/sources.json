@@ -1119,5 +1119,209 @@
   "path": "plugins/frontend-mobile-development/skills/tailwind-design-system",
   "commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
   "kitCommit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5"
+ },
+ "coreyhaines31--site-architecture": {
+  "repo": "coreyhaines31/marketingskills",
+  "path": "skills/site-architecture",
+  "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
+  "kitCommit": "47035bbd89c1b472dc54c011189d234d68e9c234"
+ },
+ "rampstackco--form-strategy": {
+  "repo": "rampstackco/claude-skills",
+  "path": "skills/form-strategy",
+  "commit": "9d281db6e7a5c4a0084ba89c91633a07f5f7e42b",
+  "kitCommit": "9d281db6e7a5c4a0084ba89c91633a07f5f7e42b"
+ },
+ "athevon--css-native": {
+  "repo": "AThevon/genjutsu",
+  "path": "skills/_jutsu/css-native",
+  "commit": "49f988cbb1a81b83ce9637debc15b025e660a179",
+  "kitCommit": "49f988cbb1a81b83ce9637debc15b025e660a179"
+ },
+ "athevon--motion-principles": {
+  "repo": "AThevon/genjutsu",
+  "path": "skills/_jutsu/motion-principles",
+  "commit": "49f988cbb1a81b83ce9637debc15b025e660a179",
+  "kitCommit": "49f988cbb1a81b83ce9637debc15b025e660a179"
+ },
+ "antfu--vue": {
+  "repo": "antfu/skills",
+  "path": "skills/vue",
+  "commit": "ede3e3c9619ba541bad4dd722d5d00cb492e8dff",
+  "kitCommit": "ede3e3c9619ba541bad4dd722d5d00cb492e8dff"
+ },
+ "antfu--nuxt": {
+  "repo": "antfu/skills",
+  "path": "skills/nuxt",
+  "commit": "ede3e3c9619ba541bad4dd722d5d00cb492e8dff",
+  "kitCommit": "ede3e3c9619ba541bad4dd722d5d00cb492e8dff"
+ },
+ "antfu--vite": {
+  "repo": "antfu/skills",
+  "path": "skills/vite",
+  "commit": "ede3e3c9619ba541bad4dd722d5d00cb492e8dff",
+  "kitCommit": "ede3e3c9619ba541bad4dd722d5d00cb492e8dff"
+ },
+ "astrolicious--astro": {
+  "repo": "astrolicious/agent-skills",
+  "path": "skills/astro",
+  "commit": "cb4839f3794189ebf35c55d3ba5d3876dff7acf0",
+  "kitCommit": "cb4839f3794189ebf35c55d3ba5d3876dff7acf0"
+ },
+ "wshobson--nodejs-backend-patterns": {
+  "repo": "wshobson/agents",
+  "path": "plugins/javascript-typescript/skills/nodejs-backend-patterns",
+  "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+  "kitCommit": "6bd882757248cbe78282d8625b61fec169bf3045"
+ },
+ "wshobson--auth-implementation-patterns": {
+  "repo": "wshobson/agents",
+  "path": "plugins/developer-essentials/skills/auth-implementation-patterns",
+  "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+  "kitCommit": "6bd882757248cbe78282d8625b61fec169bf3045"
+ },
+ "supabase--supabase-postgres-best-practices": {
+  "repo": "supabase/agent-skills",
+  "path": "skills/supabase-postgres-best-practices",
+  "commit": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+  "kitCommit": "c9be0e931b7930f7d02126d04774d904c381e7d7"
+ },
+ "wshobson--database-migration": {
+  "repo": "wshobson/agents",
+  "path": "plugins/framework-migration/skills/database-migration",
+  "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+  "kitCommit": "6bd882757248cbe78282d8625b61fec169bf3045"
+ },
+ "stripe--stripe-best-practices": {
+  "repo": "stripe/ai",
+  "path": "skills/stripe-best-practices",
+  "commit": "335fe82ee80360ef58431ed621446dcc5ecad105",
+  "kitCommit": "335fe82ee80360ef58431ed621446dcc5ecad105"
+ },
+ "resend--email-best-practices": {
+  "repo": "resend/resend-skills",
+  "path": "skills/email-best-practices",
+  "commit": "cf55671722e130d74afe5166d222095007eb02c8",
+  "kitCommit": "cf55671722e130d74afe5166d222095007eb02c8"
+ },
+ "wordpress--wp-project-triage": {
+  "repo": "WordPress/agent-skills",
+  "path": "skills/wp-project-triage",
+  "commit": "e6d9f2b65f9d18c991c697423268418bf73cd498",
+  "kitCommit": "e6d9f2b65f9d18c991c697423268418bf73cd498"
+ },
+ "wordpress--wp-block-themes": {
+  "repo": "WordPress/agent-skills",
+  "path": "skills/wp-block-themes",
+  "commit": "e6d9f2b65f9d18c991c697423268418bf73cd498",
+  "kitCommit": "e6d9f2b65f9d18c991c697423268418bf73cd498"
+ },
+ "wordpress--wp-block-development": {
+  "repo": "WordPress/agent-skills",
+  "path": "skills/wp-block-development",
+  "commit": "e6d9f2b65f9d18c991c697423268418bf73cd498",
+  "kitCommit": "e6d9f2b65f9d18c991c697423268418bf73cd498"
+ },
+ "wordpress--wp-plugin-development": {
+  "repo": "WordPress/agent-skills",
+  "path": "skills/wp-plugin-development",
+  "commit": "e6d9f2b65f9d18c991c697423268418bf73cd498",
+  "kitCommit": "e6d9f2b65f9d18c991c697423268418bf73cd498"
+ },
+ "wordpress--wp-performance": {
+  "repo": "WordPress/agent-skills",
+  "path": "skills/wp-performance",
+  "commit": "e6d9f2b65f9d18c991c697423268418bf73cd498",
+  "kitCommit": "e6d9f2b65f9d18c991c697423268418bf73cd498"
+ },
+ "wordpress--wp-wpcli-and-ops": {
+  "repo": "WordPress/agent-skills",
+  "path": "skills/wp-wpcli-and-ops",
+  "commit": "e6d9f2b65f9d18c991c697423268418bf73cd498",
+  "kitCommit": "e6d9f2b65f9d18c991c697423268418bf73cd498"
+ },
+ "chromedevtools--a11y-debugging": {
+  "repo": "ChromeDevTools/chrome-devtools-mcp",
+  "path": "skills/a11y-debugging",
+  "commit": "2d263e34a6f23a2b404b67ab41026b5544a02431",
+  "kitCommit": "2d263e34a6f23a2b404b67ab41026b5544a02431"
+ },
+ "wshobson--screen-reader-testing": {
+  "repo": "wshobson/agents",
+  "path": "plugins/accessibility-compliance/skills/screen-reader-testing",
+  "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+  "kitCommit": "6bd882757248cbe78282d8625b61fec169bf3045"
+ },
+ "wshobson--e2e-testing-patterns": {
+  "repo": "wshobson/agents",
+  "path": "plugins/developer-essentials/skills/e2e-testing-patterns",
+  "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+  "kitCommit": "6bd882757248cbe78282d8625b61fec169bf3045"
+ },
+ "addyosmani--core-web-vitals": {
+  "repo": "addyosmani/web-quality-skills",
+  "path": "skills/core-web-vitals",
+  "commit": "afa8da942115f2961fdbfa80807ea0b232ff6c00",
+  "kitCommit": "afa8da942115f2961fdbfa80807ea0b232ff6c00"
+ },
+ "chromedevtools--debug-optimize-lcp": {
+  "repo": "ChromeDevTools/chrome-devtools-mcp",
+  "path": "skills/debug-optimize-lcp",
+  "commit": "2d263e34a6f23a2b404b67ab41026b5544a02431",
+  "kitCommit": "2d263e34a6f23a2b404b67ab41026b5544a02431"
+ },
+ "rampstackco--launch-runbook": {
+  "repo": "rampstackco/claude-skills",
+  "path": "skills/launch-runbook",
+  "commit": "9d281db6e7a5c4a0084ba89c91633a07f5f7e42b",
+  "kitCommit": "9d281db6e7a5c4a0084ba89c91633a07f5f7e42b"
+ },
+ "rampstackco--domain-strategy": {
+  "repo": "rampstackco/claude-skills",
+  "path": "skills/domain-strategy",
+  "commit": "9d281db6e7a5c4a0084ba89c91633a07f5f7e42b",
+  "kitCommit": "9d281db6e7a5c4a0084ba89c91633a07f5f7e42b"
+ },
+ "rampstackco--monitoring-and-alerting": {
+  "repo": "rampstackco/claude-skills",
+  "path": "skills/monitoring-and-alerting",
+  "commit": "9d281db6e7a5c4a0084ba89c91633a07f5f7e42b",
+  "kitCommit": "9d281db6e7a5c4a0084ba89c91633a07f5f7e42b"
+ },
+ "coreyhaines31--schema": {
+  "repo": "coreyhaines31/marketingskills",
+  "path": "skills/schema",
+  "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
+  "kitCommit": "47035bbd89c1b472dc54c011189d234d68e9c234"
+ },
+ "coreyhaines31--analytics": {
+  "repo": "coreyhaines31/marketingskills",
+  "path": "skills/analytics",
+  "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
+  "kitCommit": "47035bbd89c1b472dc54c011189d234d68e9c234"
+ },
+ "coreyhaines31--ab-testing": {
+  "repo": "coreyhaines31/marketingskills",
+  "path": "skills/ab-testing",
+  "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
+  "kitCommit": "47035bbd89c1b472dc54c011189d234d68e9c234"
+ },
+ "coreyhaines31--cro": {
+  "repo": "coreyhaines31/marketingskills",
+  "path": "skills/cro",
+  "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
+  "kitCommit": "47035bbd89c1b472dc54c011189d234d68e9c234"
+ },
+ "coreyhaines31--emails": {
+  "repo": "coreyhaines31/marketingskills",
+  "path": "skills/emails",
+  "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
+  "kitCommit": "47035bbd89c1b472dc54c011189d234d68e9c234"
+ },
+ "coreyhaines31--content-strategy": {
+  "repo": "coreyhaines31/marketingskills",
+  "path": "skills/content-strategy",
+  "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
+  "kitCommit": "47035bbd89c1b472dc54c011189d234d68e9c234"
  }
 }

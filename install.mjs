@@ -153,9 +153,9 @@ write(installedFile, JSON.stringify(installed, null, 1));
 const tools = [
   ["git --version", "upgrader and github-manager", "https://git-scm.com"],
   ["uvx --version", "research-papers and MCP servers", "winget install astral-sh.uv"],
-  ["playwright-cli --version", "reviewer", "npm install -g @playwright/cli"],
+  ["playwright-cli --version", "reviewer and web-tester", "npm install -g @playwright/cli"],
   ["gh --version", "github-manager", "winget install GitHub.cli"],
-  ["ffmpeg -version", "game-trailer and game-sound-designer", "winget install Gyan.FFmpeg"],
+  ["ffmpeg -version", "game-trailer, web-video and game-sound-designer", "winget install Gyan.FFmpeg"],
 ];
 for (const [command, agent, how] of tools) {
   const found = spawnSync(command, { stdio: "ignore", shell: true }).status === 0;

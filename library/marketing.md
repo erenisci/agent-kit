@@ -14,3 +14,8 @@ Open `skills/<name>/SKILL.md` next to this file. Paths inside a skill start at i
 | coreyhaines31--community-marketing | When the user wants to build or grow an online community, or asks whether a community is worth it, where to host it, or why members stay quiet: Discord, Slack, forums, participation,... | 2350 |
 | coreyhaines31--social | Posts for each platform: limits, first lines, calendar, what gives AI text away, posts made from finished work. | 5166 |
 | donchitos--game-community | Patch notes, developer blog, crisis messages, collecting player feedback, moderation rules. | 1173 |
+| coreyhaines31--analytics | Measuring visitors: plan, event names, GA4, whether a number is right. | 4769 |
+| coreyhaines31--ab-testing | A/B tests: size, stopping, reading the result. | 3423 |
+| coreyhaines31--cro | Why a page or form brings nobody further, and what to change first. | 1969 |
+| coreyhaines31--emails | Series of mails and newsletters: welcome, order, when to stop. | 3853 |
+| coreyhaines31--content-strategy | What to write about and in which order. | 4871 |

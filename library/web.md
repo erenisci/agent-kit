@@ -15,3 +15,7 @@ Open `skills/<name>/SKILL.md` next to this file. Paths inside a skill start at i
 | cloudai-x--threejs-shaders | Custom GLSL shaders and TSL node materials for three.js. | 6607 |
 | cloudai-x--threejs-performance | Measure and speed up three.js: draw calls, instancing, LOD, fill rate, shadows. | 6312 |
 | shadcn-ui--shadcn | Add, fix, style and compose shadcn/ui components, for projects with a components.json. | 5376 |
+| antfu--vue | Vue 3: Composition API, `script setup`, reactivity. | 639 |
+| antfu--nuxt | Nuxt: server rendering, routes, data loading. | 1163 |
+| antfu--vite | Vite: settings, plugins, server rendering, move to version 8. | 649 |
+| astrolicious--astro | Astro: content sites with little JavaScript. | 1069 |

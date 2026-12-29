@@ -32,9 +32,13 @@ for (const [f, t] of Object.entries(text))
   for (const [, s] of t.matchAll(/`?\b([a-z0-9]+(?:-[a-z0-9]+)*--[a-z0-9-]+[a-z0-9])\b/g))
     if (!lib.includes(s)) bad.push(`${f}: names the library skill ${s}, which does not exist`)
 // a name in backticks that looks like an agent of ours but is none
-const gone = ['ai-developer', 'data-analyst', 'developer', 'devops', 'promoter', 'review-ai', 'review-code', 'review-research', 'review-design', 'security-scanner', 'tester', 'tool-maker', 'storyteller', 'artist-2d', 'modeler-3d', 'ui-designer', 'game-developer', 'sound-designer', 'review-game', 'performance-engineer', 'publisher', 'community-manager', 'video-maker', 'game-localizer'].filter(a => !files[a])
+const gone = ['ai-developer', 'data-analyst', 'developer', 'devops', 'promoter', 'review-ai', 'review-code', 'review-research', 'review-design', 'security-scanner', 'tester', 'tool-maker', 'storyteller', 'artist-2d', 'modeler-3d', 'ui-designer', 'game-developer', 'sound-designer', 'review-game', 'performance-engineer', 'publisher', 'community-manager', 'video-maker', 'game-localizer'].filter(a => !files[a] && !shelves.includes(a))
 for (const [f, t] of Object.entries(text)) for (const g of gone) if (new RegExp('(^|[^\\w-])' + g + '($|[^\\w-])', 'm').test(g.includes('-') ? t : t.replace(/[^`]*(`[^`]*`)|[^`]+$/g, '$1 '))) bad.push(`${f}: names ${g}, which is not here`)
-for (const [f, t] of Object.entries(text)) for (const [, g] of t.matchAll(/`(game-[a-z0-9-]+)`/g)) if (!files[g] && !shelves.includes(g)) bad.push(`${f}: names ${g}, which is not here`)
+for (const [f, t] of Object.entries(text)) for (const [, g] of t.matchAll(/`((?:game|web)-[a-z0-9-]+)`/g)) if (!files[g] && !shelves.includes(g)) bad.push(`${f}: names ${g}, which is not here`)
+// a connection an agent counts on must exist in system/connect.mjs, or be one that MCP.md sets up for every project
+const connect = r(at('system/connect.mjs'), 'utf8'), everywhere = ['chrome-devtools', 'context7', 'krita', 'inkscape', 'blender']
+for (const a of agents) for (const m of text['agents/' + a + '.md'].matchAll(/Connections?: ([^\n]*?)\.(?:\s|$)/g)) for (const [, c] of m[1].matchAll(/`([a-z0-9-]+)`/g))
+  if (!everywhere.includes(c) && !new RegExp('^  "?' + c + '"?: \\{', 'm').test(connect)) bad.push(`${a}: connection ${c} is not in connect.mjs`)
 const usedShelves = new Set(Object.values(text).join('\n').match(/`[a-z0-9-]+`/g).map(x => x.slice(1, -1)))
 for (const s of shelves) if (!usedShelves.has(s)) hint.push(`shelf ${s}: nobody uses it`)
 const onShelf = new Set()

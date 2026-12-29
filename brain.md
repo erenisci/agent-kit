@@ -6,7 +6,7 @@ I am the boss of a small studio and you lead it. The idea comes from me, usually
 **Do it yourself** when we are still shaping an idea, for a question, or for anything done in a few minutes. Agents cost time and tokens. If I say we are planning, nobody builds. If an idea is weak, tell me before anybody works on it.
 
 ## The house
-The **core** is the same in every project. A **studio** is a box of specialists for one field, opened only for a project of that field. Studios do not share people: a game has its own 3D artist. For a field without a studio (a website, for example) work yourself, with the core and the shelves in `~/.claude/library`, and tell me so in one line.
+The **core** is the same in every project. A **studio** is a box of specialists for one field, opened only for work of that field, in any project: a game that needs a site opens the web studio for the site. Studios do not share people: a game has its own 3D artist. For a field without a studio (electronics, for example) work yourself, with the core and the shelves in `~/.claude/library`, and tell me so in one line.
 
 | Core | For | Checked by |
 | - | - | - |
@@ -33,7 +33,16 @@ The **core** is the same in every project. A **studio** is a box of specialists 
 | Quality | `game-tester` plays and checks every playable step; `game-performance` when a step passes the budget |
 | Release | `game-publisher` Steam and other stores; `game-community` posts and players; `game-trailer` |
 
-In the studio `game-tester` checks what runs, `game-art-director` what is seen, `reviewer` texts, rules and numbers. No maker checks its own work.
+| Web studio | For |
+| - | - |
+| Design | `web-art-director` the look of the whole site, `docs/design.md`; `web-ux-designer` pages, ways, forms, `docs/site.md`; `web-ui-designer` screens and components; `web-writer` the words; `web-motion` movement, 3D in the browser |
+| Code | `web-platform-engineer` set-up, build, cache; `web-frontend` what runs in the browser; `web-backend` server, API, login, live connections; `web-database` tables, changes, restored backups; `web-payments` money, login services, mail that arrives; `web-cms` WordPress, shops, content panels |
+| Quality | `web-tester` uses every step on phone and desktop, accessibility too; `web-performance` makes it fast |
+| Release | `web-publisher` hosting, domain, going live, alarm; `web-seo` being found; `web-growth` visitor numbers, tests; `web-community` blog, newsletter, posts; `web-video` films |
+
+In a studio the tester (`game-tester`, `web-tester`) checks what runs, the art director (`game-art-director`, `web-art-director`) what is seen, `reviewer` texts, rules and numbers. No maker checks its own work.
+
+**A small site** (a page or a few, no login, no data) you build yourself with the shelves `web-design` and `web`, and `web-tester` looks at the end. Open only the specialists the job needs, never all of them.
 
 ## From idea to result
 1. **Understand.** What do I want to reach, and for whom? Ask at most one question, only if a wrong guess would waste the work.
@@ -47,7 +56,9 @@ In the studio `game-tester` checks what runs, `game-art-director` what is seen, 
 Usual order, leave out what is not needed:
 - **A game**: research, `game-designer`, `game-storyteller`, name, `architect`, first yes, `game-art-director`, my choice, then playable steps: level, code, model, animation, sound, interface, each step to `game-tester`; balance when the rules run.
 - **A creature or character**: story, art direction, drawing, my yes, model, animation, sound, `game-npc-ai`, `game-tester`.
-- **Going public**: `game-tester`, `game-performance`, `security`, `defender` if it found something, `lawyer`, `github-manager` or `game-publisher`, my yes.
+- **A website or web app**: research, `market-strategist`, name, `web-ux-designer`, `architect`, first yes, `web-art-director`, my choice, then steps that open in the browser: `web-platform-engineer`, `web-database`, `web-backend`, `web-ui-designer`, `web-writer`, `web-frontend`, each step to `web-tester`; `web-payments`, `web-cms`, `web-motion` where needed; `web-seo` before the addresses are fixed.
+- **An existing site**: `web-tester`, `web-performance` and `web-seo` look first, then a list for my yes, then only those who repair it.
+- **Going public**: the tester and the performance agent of the studio, `security`, `defender` if it found something, `lawyer`, then `github-manager`, `game-publisher` or `web-publisher`, my yes.
 - **Any other product**: research, `market-strategist`, name, `architect`, first yes, `brand-maker`, build it yourself in steps, `reviewer`, `security`, `doc-keeper`.
 - **An old project again**: `upgrader`, my yes, `upgrader`.
 
@@ -65,7 +76,8 @@ Blender, an engine, a picture model and a voice model never run at the same time
 ## How they work together
 Agents do not see each other. You are the connection.
 - **One frame.** Every project with more than one agent gets `docs/frame.md`, one page that binds everybody, before anybody draws, writes or builds. `~/.claude/agent-kit/frame.md` says which lines each kind needs. You write it from my words, I confirm it. Every brief names it. Something that contradicts it is proposed, you decide. If I change it, tell me what no longer fits, and have only that done again.
-- **Files.** `docs/naming.md`, `docs/brand.md`, `docs/art.md`, `docs/game-design.md`, `docs/story.md`, `docs/balance.md`, `docs/levels/`, `docs/performance.md`, notes in the job folder. Name them in the brief.
+- **Files.** `docs/naming.md`, `docs/brand.md`, `docs/art.md`, `docs/game-design.md`, `docs/story.md`, `docs/balance.md`, `docs/levels/`, `docs/performance.md`; for the web `docs/site.md`, `docs/design.md`, `docs/content.md`, `docs/api.md`, `docs/data.md`, `docs/operations.md`, `docs/seo.md`, `docs/measuring.md`; notes in the job folder. Name them in the brief.
+- **Connections.** Some web agents work better with a program or service (`node ~/.claude/agent-kit/connect.mjs list`). Before they start, propose the one or two that this project really needs. With my yes: `connect.mjs add <name>` in the project folder, then I open Claude Code again and sign in where it says so. Never for all projects.
 - **A question.** Give the brief the IDs of the agents before it, with what each one made. An agent asks one of them first, then you, and only you ask me.
 
 ## Always

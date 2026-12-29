@@ -1,6 +1,6 @@
 ---
 summary: What the agent kit is, for whom, what it must do and what it will not do. Read it before adding anything to the kit.
-updated: 2026-12-26
+updated: 2026-12-29
 ---
 # Product
 
@@ -12,7 +12,7 @@ It is made for one person who works alone on games, websites, tools or electroni
 
 - Work in every project after one installation. Nothing has to be switched on.
 - Let the user order a result. They never have to name an agent, a skill or a file.
-- Use the same core everywhere, and open a studio, which is a set of specialists for one field, only for a project of that field. The game studio is the first one.
+- Use the same core everywhere, and open a studio, which is a set of specialists for one field, only for work of that field. There are two: games and web. All are installed together, and one project may use both.
 - Have somebody other than the maker check the work, unless the user switches checks off.
 
 ## What it will not do

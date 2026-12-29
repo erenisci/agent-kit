@@ -7,13 +7,14 @@ updated: 2026-12-29
 ## Now
 
 - Core (17 agents) and game studio (20) are written, installed and examined, each with one or two short tasks.
+- Web studio (18 agents, 39 new skills, 24 connections for single projects) is written and installed (decision 0011). It has **not been examined**.
 - The kit is being made ready for its first public commit. Everything personal was moved out (decision 0010).
 - Examples to look at are part of every new piece of work (decision 0009). Examined for `research-practice` and `game-artist-2d`, not yet for sound, models and game design.
 
 ## Next
 
-- A web studio, and an installer that takes core plus the studios one wants.
-- README, licence, About and topics, then the first push.
+- Exams of the web studio, after the user's yes.
+- README, About and topics, `security`, then the first push, with the user's yes.
 
 ## Known faults
 
@@ -22,4 +23,4 @@ updated: 2026-12-29
 
 ## Open questions
 
-- Ten shelves are used by no agent, among them `web`, `backend` and `embedded`. The web studio will take several of them.
+- Some shelves are used by no agent, among them `embedded`. `node tests/check.mjs` names them.

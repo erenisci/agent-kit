@@ -1,0 +1,92 @@
+// Connects ONE project to a program or service through MCP. Nothing is connected everywhere: each server costs context.
+// node connect.mjs list                       all of them, for whom, what they need
+// node connect.mjs show <name> [value]        the command, without running it
+// node connect.mjs add <name> [value]         runs it in this folder, for this project and this computer only
+// node connect.mjs remove <name>
+import { spawnSync } from "node:child_process";
+import fs from "node:fs";
+import process from "node:process";
+
+const local = (pkg, ...args) => ({ npx: [pkg, ...args] });
+const online = (url) => ({ url });
+// need: "" = nothing. login = a sign-in in the browser with /mcp. value = something to write after the name.
+const servers = {
+  // no account
+  shadcn: { for: "web-ui-designer, web-frontend", does: "finds and adds shadcn/ui components", need: "", ...local("shadcn@4.24.1", "mcp") },
+  magicui: { for: "web-motion, web-ui-designer", does: "animated components to look at and copy (MIT)", need: "", ...local("@magicuidesign/mcp@3.0.0") },
+  designlang: { for: "web-art-director", does: "reads colours, type and spacing out of a public page, to learn from it", need: "", ...local("designlang@13.4.1", "mcp") },
+  a11y: { for: "web-tester", does: "axe-core on a page: accessibility faults a machine can find", need: "", ...local("a11y-mcp@1.1.1") },
+  next: { for: "web-frontend, web-platform-engineer", does: "sees errors and routes of a running Next.js (16 or newer)", need: "", env: { NEXT_TELEMETRY_DISABLED: "1" }, ...local("next-devtools-mcp@0.4.2") },
+  database: { for: "web-database, web-backend", does: "looks into Postgres, MySQL, MariaDB, SQL Server, SQLite. Reading only", need: "DATABASE_URL_READONLY in the environment", ...local("@bytebase/dbhub@2.9.0", "--config", "dbhub.toml"), file: "database" },
+  shopify: { for: "web-cms", does: "Shopify's documentation, and checks Liquid and GraphQL", need: "", env: { OPT_OUT_INSTRUMENTATION: "true" }, ...local("@shopify/dev-mcp@1.19.8") },
+  astro: { for: "web-frontend", does: "current documentation of Astro", need: "", ...online("https://mcp.docs.astro.build/mcp") },
+  nuxt: { for: "web-frontend", does: "current documentation of Nuxt", need: "", ...online("https://nuxt.com/mcp") },
+  svelte: { for: "web-frontend", does: "current documentation of Svelte, checks components", need: "", ...online("https://mcp.svelte.dev/mcp") },
+  "cloudflare-docs": { for: "web-platform-engineer, web-publisher", does: "current documentation of Cloudflare", need: "", ...online("https://docs.mcp.cloudflare.com/mcp") },
+  // your own account
+  supabase: { for: "web-database, web-backend", does: "tables, logs and documentation of one Supabase project. Reading only", need: "login, value = project reference", value: /^[a-z0-9]{15,30}$/, url: "https://mcp.supabase.com/mcp?project_ref={value}&read_only=true" },
+  stripe: { for: "web-payments", does: "Stripe's documentation and your account. Choose the sandbox when you sign in", need: "login", ...online("https://mcp.stripe.com") },
+  paypal: { for: "web-payments", does: "PayPal account", need: "login", ...online("https://mcp.paypal.com/mcp") },
+  resend: { for: "web-payments, web-community", does: "mail of the site: domains, deliveries. It can send", need: "login", ...online("https://mcp.resend.com/mcp") },
+  sanity: { for: "web-cms", does: "content in Sanity", need: "login", ...online("https://mcp.sanity.io") },
+  wordpress: { for: "web-cms", does: "one WordPress site with the plugin MCP Adapter", need: "login, value = address of the site", value: /^https:\/\/[\w.-]+(\/[\w./-]*)?$|^http:\/\/localhost(:\d+)?$/, env: { WP_API_URL: "{value}/wp-json/mcp/mcp-adapter-default-server", OAUTH_ENABLED: "true" }, ...local("@automattic/mcp-wordpress-remote@0.5.6") },
+  vercel: { for: "web-publisher", does: "deployments and logs on Vercel", need: "login", ...online("https://mcp.vercel.com") },
+  netlify: { for: "web-publisher", does: "sites on Netlify", need: "login", ...online("https://netlify-mcp.netlify.app/mcp") },
+  cloudflare: { for: "web-publisher, web-platform-engineer", does: "DNS, Workers, cache on Cloudflare. It can change them", need: "login", ...online("https://mcp.cloudflare.com/mcp") },
+  sentry: { for: "web-publisher, web-tester", does: "errors of real visitors", need: "login", ...online("https://mcp.sentry.dev/mcp") },
+  posthog: { for: "web-growth", does: "visitor numbers, funnels, tests in PostHog", need: "login", ...online("https://mcp.posthog.com/mcp") },
+  analytics: { for: "web-growth, web-seo", does: "Google Analytics, reading only", need: "uv, and a Google Cloud login: see MCP.md", uvx: ["analytics-mcp==1.1.1"] },
+  "search-console": { for: "web-seo", does: "what people search before they come, which pages Google knows", need: "uv, value = path of the Google client file: see MCP.md", value: /\.json$/, env: { GSC_OAUTH_CLIENT_SECRETS_FILE: "{value}" }, uvx: ["mcp-search-console==0.6.0"] },
+};
+
+const [command = "list", name, value = ""] = process.argv.slice(2);
+const die = (text) => { console.error(text); process.exit(1); };
+const windows = process.platform === "win32";
+
+if (command === "list") {
+  for (const [title, test] of [["Without an account", (s) => !/login|uv,/.test(s.need)], ["With your own account", (s) => /login|uv,/.test(s.need)]]) {
+    console.log(`\n${title}`);
+    for (const [key, s] of Object.entries(servers).filter(([, s]) => test(s))) console.log(`  ${key.padEnd(16)} ${s.does}. For ${s.for}${s.need ? `. Needs ${s.need}` : ""}`);
+  }
+  console.log("\nAlready there for every project, if MCP.md was followed: chrome-devtools (speed, console, Lighthouse), context7 (documentation of libraries).");
+  process.exit(0);
+}
+
+const s = Object.hasOwn(servers, name ?? "") ? servers[name] : die(`Unknown: ${name ?? "(no name)"}. See: node connect.mjs list`);
+if (command === "remove") process.exit(spawnSync("claude", ["mcp", "remove", name, "-s", "local"], { stdio: "inherit" }).status ?? 1);
+if (command !== "add" && command !== "show") die("list, show <name>, add <name>, remove <name>");
+if (s.value && !s.value.test(value)) die(`${name} needs a value after its name: ${s.need}`);
+
+const fill = (text) => text.replaceAll("{value}", value.replace(/\/$/, ""));
+const args = ["mcp", "add", "-s", "local"];
+if (s.url) args.push("--transport", "http", name, fill(s.url));
+else {
+  args.push(name);
+  for (const [key, text] of Object.entries(s.env ?? {})) args.push("-e", `${key}=${fill(text)}`);
+  args.push("--", ...(s.npx ? [...(windows ? ["cmd", "/c"] : []), "npx", "-y", ...s.npx] : ["uvx", ...s.uvx]));
+}
+console.log(`claude ${args.join(" ")}`);
+if (command === "show") process.exit(0);
+
+if (s.file === "database" && !fs.existsSync("dbhub.toml")) {
+  fs.writeFileSync("dbhub.toml", `# Reading only. The address comes from the environment, never write it here.
+# Use a database user that may only read: this setting is a guard rail, not a lock.
+[[sources]]
+id = "main"
+dsn = "\${DATABASE_URL_READONLY}"
+
+[[tools]]
+name = "execute_sql"
+source = "main"
+readonly = true
+max_rows = 200
+
+[[tools]]
+name = "search_objects"
+source = "main"
+`);
+  console.log("dbhub.toml written: reading only.");
+}
+const done = spawnSync("claude", args, { stdio: "inherit" });
+if (done.status !== 0) die("Not connected.");
+console.log(`Connected for this folder only. Close Claude Code here and open it again${s.need.includes("login") ? ", then type /mcp and sign in" : ""}.`);

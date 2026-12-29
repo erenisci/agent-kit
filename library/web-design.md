@@ -19,3 +19,9 @@ Open `skills/<name>/SKILL.md` next to this file. Paths inside a skill start at i
 | anthropics--frontend-design | Choosing a direction that belongs to the subject, and the signs of a page that looks generated. Short, fits beside any other skill here. | 2358 |
 | erkamyaman--unslop-anything | Finds what makes a page or app look generated, with a detector script. For checking and repairing, not for choosing a direction. | 3663 |
 | majidmanzarpour--threejs-game-ui-designer | Displays, menus and end screens of a game, on phone and desktop. | 660 |
+| coreyhaines31--site-architecture | Which pages a site needs, hierarchy, navigation, addresses, internal links. | 3478 |
+| rampstackco--form-strategy | Forms people finish: fields, checks, spam, what happens afterwards. | 2860 |
+| athevon--css-native | Motion without a library: scroll-driven, View Transitions, `@starting-style`, with browser support. | 2311 |
+| athevon--motion-principles | Timing, easing, entering and leaving, reduced motion. Read before any animation library. | 2363 |
+| voltagent--ui-microcopy | Words in the interface: buttons, errors, empty pages, confirmations. A checklist. | 1017 |
+| nextlevelbuilder--ui-ux-pro-max | A searchable store: colour sets, font pairs, styles and rules for each kind of product. For ideas and as a cross-check, the project's own look decides. Needs Python. | 4743 |

@@ -1,6 +1,6 @@
 ---
 summary: The parts of the kit, how the installer brings them to ~/.claude, how a request travels, who may call whom, commands, and what not to edit by hand.
-updated: 2026-12-26
+updated: 2026-12-29
 ---
 # Architecture
 
@@ -11,10 +11,10 @@ The kit is a folder of texts and a few Node scripts without dependencies. `insta
 | In the kit | Its one job | Where it is installed |
 | - | - | - |
 | `brain.md` | Rules of the lead: who exists, how work runs, what needs a yes | The block between `agents:start` and `agents:end` in `~/.claude/CLAUDE.md` |
-| `agents/<department>/` | One file for each agent. Departments today: `core`, `game` | `~/.claude/agents/`, without the department folders |
+| `agents/<department>/` | One file for each agent. Departments today: `core`, `game`, `web` | `~/.claude/agents/`, without the department folders |
 | `skills/` | Five own skills. `work-core`, `review-core` and `research-core` are the shared rules of makers, reviewers and researchers, loaded by the agents. `/kickoff` and `/studio` are for the user | `~/.claude/skills/` |
 | `library/` | Ready-made skills of others. A shelf, `<field>.md`, lists the ones for a field; an agent opens the one or two that fit | `~/.claude/library/` |
-| `system/` | `frame.md` and `github-files.md` are reference pages. `kit.mjs` updates, rolls back or pins library skills. `usage.mjs` is the status line and saves the used part of the plan. `webscan.mjs` scans localhost with ZAP. `examples.mjs` collects pictures, film frames, sounds and 3D for makers to look at (needs ffmpeg). `program.mjs` opens Krita or Blender for an agent and closes what it opened | `~/.claude/agent-kit/` |
+| `system/` | `frame.md` and `github-files.md` are reference pages. `kit.mjs` updates, rolls back or pins library skills. `usage.mjs` is the status line and saves the used part of the plan. `webscan.mjs` scans localhost with ZAP. `examples.mjs` collects pictures, film frames, sounds and 3D for makers to look at (needs ffmpeg). `program.mjs` opens Krita or Blender for an agent and closes what it opened. `connect.mjs` connects one project to one program or service through MCP, with a fixed version | `~/.claude/agent-kit/` |
 | `rules/studio.md` | First values for pace, stops and checks | `~/.claude/rules/studio.md`, only if it is missing |
 | `rules/me.example.md` | Empty form for what is true of one person and one computer | `~/.claude/rules/me.md`, only if it is missing |
 | `tests/check.mjs` | Tells whether the parts fit together | not installed |
@@ -32,7 +32,7 @@ flowchart TD
   Researcher --> Specialists["research-papers, -practice, -tools"]
   Researcher -->|page in docs/research| Lead
   Maker -->|result and report| Lead
-  Lead -->|request, brief, path, report| Checker["Checker: reviewer, game-tester or game-art-director"]
+  Lead -->|request, brief, path, report| Checker["Checker: reviewer, or the tester or art director of the studio"]
   Checker -->|PASS or SEND BACK| Lead
   Lead -->|result to see or try| User
 ```
@@ -41,7 +41,7 @@ flowchart TD
 - Agents do not see each other or the conversation. The brief is all they know.
 - Only the lead starts agents, with one exception: `researcher` may start the three research specialists. The other agents have the `Agent` tool switched off in their head.
 - An agent may ask an earlier one a question with `SendMessage` if the brief gives its ID. After that it asks the lead, and only the lead asks the user.
-- `reviewer` checks work of any kind. In a game, `game-tester` checks what runs and `game-art-director` what is seen. The lead repeats the findings of `security` itself.
+- `reviewer` checks work of any kind. In a studio its tester (`game-tester`, `web-tester`) checks what runs and its art director what is seen. The lead repeats the findings of `security` itself.
 - After two rounds of sending back, the user decides.
 - `security` finds, `defender` repairs, `security` looks again.
 
@@ -60,7 +60,7 @@ flowchart TD
 ## Install and check
 
 - `node install.mjs` installs or updates. Then close Claude Code completely: an open session does not see new agents.
-- `node tests/check.mjs` changes nothing and ends with code 1 if something is broken. It checks names, shelves, origins in `SOURCES.md`, and that installed agents equal the kit. It does not compare the installed `brain.md`, skills, `system/` or library, and it does not read `sources.json`, `INSTALL.md` or `MCP.md`.
+- `node tests/check.mjs` changes nothing and ends with code 1 if something is broken. It checks names, shelves, connections, origins in `SOURCES.md`, and that installed agents equal the kit. It does not compare the installed `brain.md`, skills, `system/` or library, and it does not read `sources.json`, `INSTALL.md` or `MCP.md`.
 - There is no automatic test of how well an agent works. That takes an exam: a task with a known answer.
 
 ## How the installer treats changes

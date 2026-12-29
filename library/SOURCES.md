@@ -188,6 +188,40 @@ The ten rows just above `anthropics--frontend-design` came from design-skills-ki
 | owoevan-dev--sound-effects | owoevan-dev/sfx-skill | skills/sound-effects |
 | owoevan-dev--music-production | owoevan-dev/music-skill | skills/music-production |
 | trailofbits--open-sourcing | trailofbits/skills | plugins/open-sourcing/skills/open-sourcing (CC-BY-SA-4.0) |
+| coreyhaines31--site-architecture | coreyhaines31/marketingskills | skills/site-architecture |
+| rampstackco--form-strategy | rampstackco/claude-skills | skills/form-strategy |
+| athevon--css-native | AThevon/genjutsu | skills/_jutsu/css-native |
+| athevon--motion-principles | AThevon/genjutsu | skills/_jutsu/motion-principles |
+| antfu--vue | antfu/skills | skills/vue |
+| antfu--nuxt | antfu/skills | skills/nuxt |
+| antfu--vite | antfu/skills | skills/vite |
+| astrolicious--astro | astrolicious/agent-skills | skills/astro |
+| wshobson--nodejs-backend-patterns | wshobson/agents | plugins/javascript-typescript/skills/nodejs-backend-patterns |
+| wshobson--auth-implementation-patterns | wshobson/agents | plugins/developer-essentials/skills/auth-implementation-patterns |
+| supabase--supabase-postgres-best-practices | supabase/agent-skills | skills/supabase-postgres-best-practices |
+| wshobson--database-migration | wshobson/agents | plugins/framework-migration/skills/database-migration |
+| stripe--stripe-best-practices | stripe/ai | skills/stripe-best-practices |
+| resend--email-best-practices | resend/resend-skills | skills/email-best-practices |
+| wordpress--wp-project-triage | WordPress/agent-skills | skills/wp-project-triage |
+| wordpress--wp-block-themes | WordPress/agent-skills | skills/wp-block-themes |
+| wordpress--wp-block-development | WordPress/agent-skills | skills/wp-block-development |
+| wordpress--wp-plugin-development | WordPress/agent-skills | skills/wp-plugin-development |
+| wordpress--wp-performance | WordPress/agent-skills | skills/wp-performance |
+| wordpress--wp-wpcli-and-ops | WordPress/agent-skills | skills/wp-wpcli-and-ops |
+| chromedevtools--a11y-debugging | ChromeDevTools/chrome-devtools-mcp | skills/a11y-debugging |
+| wshobson--screen-reader-testing | wshobson/agents | plugins/accessibility-compliance/skills/screen-reader-testing |
+| wshobson--e2e-testing-patterns | wshobson/agents | plugins/developer-essentials/skills/e2e-testing-patterns |
+| addyosmani--core-web-vitals | addyosmani/web-quality-skills | skills/core-web-vitals |
+| chromedevtools--debug-optimize-lcp | ChromeDevTools/chrome-devtools-mcp | skills/debug-optimize-lcp |
+| rampstackco--launch-runbook | rampstackco/claude-skills | skills/launch-runbook |
+| rampstackco--domain-strategy | rampstackco/claude-skills | skills/domain-strategy |
+| rampstackco--monitoring-and-alerting | rampstackco/claude-skills | skills/monitoring-and-alerting |
+| coreyhaines31--schema | coreyhaines31/marketingskills | skills/schema |
+| coreyhaines31--analytics | coreyhaines31/marketingskills | skills/analytics |
+| coreyhaines31--ab-testing | coreyhaines31/marketingskills | skills/ab-testing |
+| coreyhaines31--cro | coreyhaines31/marketingskills | skills/cro |
+| coreyhaines31--emails | coreyhaines31/marketingskills | skills/emails |
+| coreyhaines31--content-strategy | coreyhaines31/marketingskills | skills/content-strategy |
 
 ## Shortened by us
 
@@ -205,3 +239,15 @@ Condensed and brought up to date by us on 26 December 2026, for the whole world 
 - `mukul975--worldwide-privacy`: mukul975/Privacy-Data-Protection-Skills, `multi-jurisdiction-matrix`, `cross-jurisdiction-cookies`, `breach-multi-jurisdiction`, commit 9b2ef9eae161c00a17241d42a388571321b33e9f. The rest of that collection was not taken: some of it describes old law, for example COPPA before 2025.
 - `anthropics--open-source-licences`: anthropics/claude-for-legal, `ip-legal/skills/oss-review`, commit 4a6c651889c97cc9140580363c73e0eb17379c2b
 - `anthropics--launch-legal-check`: anthropics/claude-for-legal, `product-legal/skills/launch-review`, same commit
+
+Texts of agents, turned into skills on 29 December 2026 for the web studio (both MIT, no entry in `sources.json`):
+
+- `msitarzewski--payments-billing`: msitarzewski/agency-agents, `engineering/engineering-payments-billing-engineer.md`, commit fd23acfd643df79c208da537d94a2ba7afc1fe6a
+- `msitarzewski--realtime`: msitarzewski/agency-agents, `engineering/engineering-realtime-collaboration-engineer.md`, commit fd23acfd643df79c208da537d94a2ba7afc1fe6a
+- `msitarzewski--database-reliability`: msitarzewski/agency-agents, `engineering/engineering-database-reliability-engineer.md`, commit fd23acfd643df79c208da537d94a2ba7afc1fe6a
+- `voltagent--webhooks`: VoltAgent/awesome-claude-code-subagents, `categories/01-core-development/webhook-engineer.md`, commit bb1ae62123a2025aa66124393cca74157f5e15ac
+- `voltagent--ui-microcopy`: VoltAgent/awesome-claude-code-subagents, `categories/08-business-product/ux-microcopy-reviewer.md`, commit bb1ae62123a2025aa66124393cca74157f5e15ac
+
+Skills of WordPress are GPL-2.0-or-later: their folders keep that licence. The skills of Shopify were not taken: no licence file in that repository, and they send usage data unless switched off.
+
+`astrolicious--astro` says "license: MIT" in the skill itself, its repository has no licence file.
