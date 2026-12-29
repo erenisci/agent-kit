@@ -7,7 +7,7 @@ date: 2026-12-29
 
 ## Decision
 
-`agents/mobile/` holds only what is different on a phone: screens, app code, code for the hardware, purchases through the stores, tests, speed, stores, and why people stay. Direction, flows, words, drawings, server, tables and AI come from the web studio. The usual base is Expo.
+`agents/mobile/` holds only what is different on a phone: screens, app code, code for the hardware, purchases through the stores, tests, speed, stores, and why people stay. Direction, flows, words, drawings, 3D, server, tables and AI come from the web studio. The usual base is Expo.
 
 ## Why
 

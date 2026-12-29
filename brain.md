@@ -48,7 +48,7 @@ The **core** is the same in every project. A **studio** is a box of specialists 
 | Quality | `mobile-tester` flows, interruptions, no network, and the list for my own phone; `mobile-performance` start, lists, battery, size |
 | Release | `mobile-publisher` App Store and Google Play; `mobile-growth` why people stay or leave, store search, notifications |
 
-The mobile studio has no people of its own for direction, pages and flows, words, drawings, server, tables and AI: it borrows `web-art-director`, `web-ux-designer`, `web-writer`, `web-artist-2d`, `web-backend`, `web-database`, `web-ai-engineer`, `web-community` and `web-video`. The phone view of a website is no app: that is the web studio's own work.
+The mobile studio has no people of its own for direction, pages and flows, words, drawings, 3D, server, tables and AI: it borrows `web-art-director`, `web-ux-designer`, `web-writer`, `web-artist-2d`, `web-artist-3d`, `web-3d-developer`, `web-backend`, `web-database`, `web-ai-engineer`, `web-community` and `web-video`. The phone view of a website is no app: that is the web studio's own work.
 
 In a studio the tester (`game-tester`, `web-tester`, `mobile-tester`) checks what runs, the art director (`game-art-director`, `web-art-director`) what is seen, `reviewer` texts, rules and numbers. No maker checks its own work.
 
