@@ -37,7 +37,7 @@ Then open Claude Code again. A service with an account: type `/mcp` and sign in,
 | `stripe`, `paypal`, `resend` | yes | `web-payments`, `web-community` | They can move money or send mail: sign in to the test account |
 | `wordpress`, `sanity` | yes | `web-cms` | WordPress needs the plugin MCP Adapter in the site, and shows only what the site releases |
 | `vercel`, `netlify`, `cloudflare` | yes | `web-publisher` | They can change what is live: each change needs your yes |
-| `mobile` | no | `mobile-tester` | mobile-mcp. Needs `adb` from the Android platform tools and a phone with USB debugging, or an emulator. Usage data is switched off by the command |
+| `mobile` | no | `mobile-tester` | mobile-mcp. Needs `adb` (https://developer.android.com/tools/releases/platform-tools, unpacked, folder in `PATH`, `ANDROID_HOME` set to the folder above it) and an Android phone with USB debugging, or an emulator. An iPhone on the cable needs a signed helper app from an Apple developer account: without it, open the app on the iPhone by hand. Usage data is switched off by the command |
 | `appllama` | yes | `mobile-ui-designer` | Screens of successful apps: to learn from, not to copy |
 | `revenuecat` | yes | `mobile-payments`, `mobile-growth` | Can change products and prices: each change needs your yes |
 | `expo` | yes | `mobile-developer`, `mobile-publisher` | Builds in the cloud: free up to a limit, then paid. Each build needs your yes |
