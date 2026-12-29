@@ -22,7 +22,6 @@ updated: 2026-12-29
 - `game-npc-ai` needed 18 minutes for a job of 10.
 - `defender` tends to do more than asked. Its text now says "stay small"; that change has not been examined.
 
-- `web-tester` has only Chrome until the engines of Safari and Firefox are installed (`INSTALL.md`).
 
 ## Open questions
 
