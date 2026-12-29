@@ -6,7 +6,7 @@ In a terminal inside this folder:
 
 It writes to `~/.claude` only: 67 agents, 5 skills, the library of ready-made skills, a block of rules in `CLAUDE.md`, `rules/studio.md` with your way of working, `rules/me.md` for what the agents should know about you and your computer (fill it in; it is never overwritten and never part of the kit), and three settings (the lead can wait for an agent, agents may read the library and `~/.claude/agent-kit` without asking, and a status line that shows how much of your plan is used, if you have none yet). It does not install programs, it only tells you which are missing. An older `agent-packs` folder of ours can be deleted.
 
-Close Claude Code completely, open it again, and type `/agents`. All 67 must be listed. Connections to Blender, Godot, Krita, Inkscape, Chrome and web services: `MCP.md`.
+Close Claude Code completely, open it again, and type `/agents`. All 67 must be listed. Connections to Blender, Godot, Krita, Inkscape, Chrome and web services: `MCP.md`. For `web-tester` also `playwright-cli install-browser webkit` and `playwright-cli install-browser firefox`: without them it can only check in Chrome.
 
 ## Newer versions
 
