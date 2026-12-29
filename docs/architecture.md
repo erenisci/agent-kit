@@ -11,7 +11,7 @@ The kit is a folder of texts and a few Node scripts without dependencies. `insta
 | In the kit | Its one job | Where it is installed |
 | - | - | - |
 | `brain.md` | Rules of the lead: who exists, how work runs, what needs a yes | The block between `agents:start` and `agents:end` in `~/.claude/CLAUDE.md` |
-| `agents/<department>/` | One file for each agent. Departments today: `core`, `game`, `web` | `~/.claude/agents/`, without the department folders |
+| `agents/<department>/` | One file for each agent. Departments today: `core`, `game`, `web`, `mobile` | `~/.claude/agents/`, without the department folders |
 | `skills/` | Five own skills. `work-core`, `review-core` and `research-core` are the shared rules of makers, reviewers and researchers, loaded by the agents. `/kickoff` and `/studio` are for the user | `~/.claude/skills/` |
 | `library/` | Ready-made skills of others. A shelf, `<field>.md`, lists the ones for a field; an agent opens the one or two that fit | `~/.claude/library/` |
 | `system/` | `frame.md` and `github-files.md` are reference pages. `kit.mjs` updates, rolls back or pins library skills. `usage.mjs` is the status line and saves the used part of the plan. `webscan.mjs` scans localhost with ZAP. `examples.mjs` collects pictures, film frames, sounds and 3D for makers to look at (needs ffmpeg). `program.mjs` opens Krita or Blender for an agent and closes what it opened. `connect.mjs` connects one project to one program or service through MCP, with a fixed version | `~/.claude/agent-kit/` |

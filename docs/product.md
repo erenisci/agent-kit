@@ -12,7 +12,7 @@ It is made for one person who works alone on games, websites, tools or electroni
 
 - Work in every project after one installation. Nothing has to be switched on.
 - Let the user order a result. They never have to name an agent, a skill or a file.
-- Use the same core everywhere, and open a studio, which is a set of specialists for one field, only for work of that field. There are two: games and web. All are installed together, and one project may use both.
+- Use the same core everywhere, and open a studio, which is a set of specialists for one field, only for work of that field. There are two, games and web, and one agent for phone apps that works with the web studio. All are installed together, and one project may use both.
 - Have somebody other than the maker check the work, unless the user switches checks off.
 
 ## What it will not do

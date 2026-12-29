@@ -1425,5 +1425,47 @@
   "path": "skills/laravel-patterns",
   "commit": "b5aa19e15c8fd370319ea22f8d1104d42aa0af34",
   "kitCommit": "b5aa19e15c8fd370319ea22f8d1104d42aa0af34"
+ },
+ "expo--expo-overview": {
+  "repo": "expo/skills",
+  "path": "plugins/expo/skills/expo-overview",
+  "commit": "759923e0f388dbdab41d014a47fbf87a74bf6621",
+  "kitCommit": "759923e0f388dbdab41d014a47fbf87a74bf6621"
+ },
+ "expo--expo-project-structure": {
+  "repo": "expo/skills",
+  "path": "plugins/expo/skills/expo-project-structure",
+  "commit": "759923e0f388dbdab41d014a47fbf87a74bf6621",
+  "kitCommit": "759923e0f388dbdab41d014a47fbf87a74bf6621"
+ },
+ "expo--expo-router": {
+  "repo": "expo/skills",
+  "path": "plugins/expo/skills/expo-router",
+  "commit": "759923e0f388dbdab41d014a47fbf87a74bf6621",
+  "kitCommit": "759923e0f388dbdab41d014a47fbf87a74bf6621"
+ },
+ "expo--expo-native-ui": {
+  "repo": "expo/skills",
+  "path": "plugins/expo/skills/expo-native-ui",
+  "commit": "759923e0f388dbdab41d014a47fbf87a74bf6621",
+  "kitCommit": "759923e0f388dbdab41d014a47fbf87a74bf6621"
+ },
+ "expo--expo-data-fetching": {
+  "repo": "expo/skills",
+  "path": "plugins/expo/skills/expo-data-fetching",
+  "commit": "759923e0f388dbdab41d014a47fbf87a74bf6621",
+  "kitCommit": "759923e0f388dbdab41d014a47fbf87a74bf6621"
+ },
+ "expo--expo-web-to-native": {
+  "repo": "expo/skills",
+  "path": "plugins/expo/skills/expo-web-to-native",
+  "commit": "759923e0f388dbdab41d014a47fbf87a74bf6621",
+  "kitCommit": "759923e0f388dbdab41d014a47fbf87a74bf6621"
+ },
+ "expo--eas-app-stores": {
+  "repo": "expo/skills",
+  "path": "plugins/expo/skills/eas-app-stores",
+  "commit": "759923e0f388dbdab41d014a47fbf87a74bf6621",
+  "kitCommit": "759923e0f388dbdab41d014a47fbf87a74bf6621"
  }
 }

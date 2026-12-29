@@ -4,7 +4,7 @@
 
 Claude Code ajanlarından kurulu küçük bir stüdyo. Fikrini tek cümleyle söylersin. Ekip fikrin neye ihtiyacı olduğunu bulur, sana gösterir, görebileceğin veya oynayabileceğin adımlarla yapar ve denetler. Sen evet, hayır ya da neyi beğenmediğini söylersin.
 
-**59 ajan, 36 rafta 249 hazır skill, 5 kendi skill'imiz.** Bir kez kurulur, her projede çalışır.
+**60 ajan, 36 rafta 256 hazır skill, 5 kendi skill'imiz.** Bir kez kurulur, her projede çalışır.
 
 ## Nasıl kullanılır
 
@@ -50,14 +50,17 @@ SEN  (fikir, evet, hayır)
     │   ├── Kalite       game-tester, game-performance
     │   └── Yayın        game-publisher, game-community, game-trailer
     │
-    └── WEB STÜDYOSU, siteler ve web uygulamaları için (22)
-        ├── Tasarım      web-art-director, web-ux-designer, web-ui-designer, web-writer,
-        │                web-artist-2d, web-motion
-        ├── 3D           web-artist-3d, web-3d-developer
-        ├── Kod          web-platform-engineer, web-frontend, web-backend, web-database,
-        │                web-payments, web-cms, web-ai-engineer
-        ├── Kalite       web-tester, web-performance
-        └── Yayın        web-publisher, web-seo, web-growth, web-community, web-video
+    ├── WEB STÜDYOSU, siteler ve web uygulamaları için (22)
+    │   ├── Tasarım      web-art-director, web-ux-designer, web-ui-designer, web-writer,
+    │   │                web-artist-2d, web-motion
+    │   ├── 3D           web-artist-3d, web-3d-developer
+    │   ├── Kod          web-platform-engineer, web-frontend, web-backend, web-database,
+    │   │                web-payments, web-cms, web-ai-engineer
+    │   ├── Kalite       web-tester, web-performance
+    │   └── Yayın        web-publisher, web-seo, web-growth, web-community, web-video
+    │
+    └── TELEFON UYGULAMASI (1)
+        └── mobile-developer
 ```
 
 ### Temel
@@ -134,6 +137,12 @@ SEN  (fikir, evet, hayır)
 | `web-community` | blog, bülten, paylaşımlar |
 | `web-video` | sitenin filmleri |
 
+### Telefon uygulaması
+
+| Ajan | Ne işe yarar |
+| - | - |
+| `mobile-developer` | Expo ile iPhone ve Android uygulaması, mağazalara kadar. Görünüm ve sunucu web stüdyosundan gelir |
+
 Bütün stüdyolar birlikte kurulur ve bir proje ikisini de kullanabilir: site isteyen bir oyun, sitesi için web stüdyosunu açar. Beyin yalnızca işe gereken ajanları çağırır, küçük bir siteyi kendisi yapar.
 
 Stüdyosu olmayan bir alanda, örneğin elektronikte, beyin temel ajanlar ve raflarla işi kendisi yapar.
@@ -156,7 +165,7 @@ Ajanlar birbirini ve sohbeti görmez, her birine işi beyin yazar. Bir ajan önc
 | Klasör veya dosya | İçinde ne var |
 | - | - |
 | `brain.md` | beynin kuralları |
-| `agents/core`, `agents/game`, `agents/web` | her ajan bir dosya |
+| `agents/core`, `agents/game`, `agents/web`, `agents/mobile` | her ajan bir dosya |
 | `skills/` | kendi beş skill'imiz: `kickoff`, `studio` ve ajanların ortak kuralları |
 | `library/` | başkalarının hazır skill'leri. Raf (`<alan>.md`) o alana uyanları listeler |
 | `system/` | yardımcılar: skill güncelleme, durum satırı, site taraması, Krita ve Blender'ı açma, bir projeyi bir servise bağlama |
@@ -177,4 +186,4 @@ Ajanlar birbirini ve sohbeti görmez, her birine işi beyin yazar. Bir ajan önc
 
 ## Kimin emeği
 
-Ajan metinleri bizim, büyük açık koleksiyonlar okunduktan sonra yazıldı. 249 skill'in 233'ü olduğu gibi alındı, 16'sını biz değiştirdik. Her klasör yazarına ait ve lisansını taşır. Lisans dosyası olmayan birkaçını kontrol ve `library/SOURCES.md` adıyla söyler.
+Ajan metinleri bizim, büyük açık koleksiyonlar okunduktan sonra yazıldı. 256 skill'in 240'ı olduğu gibi alındı, 16'sını biz değiştirdik. Her klasör yazarına ait ve lisansını taşır. Lisans dosyası olmayan birkaçını kontrol ve `library/SOURCES.md` adıyla söyler.

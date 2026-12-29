@@ -4,7 +4,7 @@
 
 A small studio of Claude Code agents. You give an idea in one sentence. The team finds out what the idea needs, shows you, builds it in steps you can see or play, and checks it. You say yes, no, or what you dislike.
 
-**59 agents, 249 ready-made skills on 36 shelves, 5 skills of our own.** Installed once, it works in every project.
+**60 agents, 256 ready-made skills on 36 shelves, 5 skills of our own.** Installed once, it works in every project.
 
 ## Start
 
@@ -46,14 +46,17 @@ YOU  (idea, yes, no)
     │   ├── Quality    game-tester, game-performance
     │   └── Release    game-publisher, game-community, game-trailer
     │
-    └── WEB STUDIO, for sites and web apps (22)
-        ├── Design     web-art-director, web-ux-designer, web-ui-designer, web-writer,
-        │              web-artist-2d, web-motion
-        ├── 3D         web-artist-3d, web-3d-developer
-        ├── Code       web-platform-engineer, web-frontend, web-backend, web-database,
-        │              web-payments, web-cms, web-ai-engineer
-        ├── Quality    web-tester, web-performance
-        └── Release    web-publisher, web-seo, web-growth, web-community, web-video
+    ├── WEB STUDIO, for sites and web apps (22)
+    │   ├── Design     web-art-director, web-ux-designer, web-ui-designer, web-writer,
+    │   │              web-artist-2d, web-motion
+    │   ├── 3D         web-artist-3d, web-3d-developer
+    │   ├── Code       web-platform-engineer, web-frontend, web-backend, web-database,
+    │   │              web-payments, web-cms, web-ai-engineer
+    │   ├── Quality    web-tester, web-performance
+    │   └── Release    web-publisher, web-seo, web-growth, web-community, web-video
+    │
+    └── PHONE APPS (1)
+        └── mobile-developer
 ```
 
 ### Core
@@ -130,6 +133,12 @@ YOU  (idea, yes, no)
 | `web-community` | blog, newsletter, posts |
 | `web-video` | films of the site |
 
+### Phone apps
+
+| Agent | For |
+| - | - |
+| `mobile-developer` | apps for iPhone and Android with Expo, up to the stores. Look and server come from the web studio |
+
 All studios are installed together, and one project may use both: a game that needs a site gets the web studio for the site. The lead opens only the agents a job needs, and builds a small site itself.
 
 Without a studio for a field, electronics for example, the lead works itself, with the core and the shelves.
@@ -152,7 +161,7 @@ Agents do not see each other or your conversation. The lead gives each one a bri
 | Folder or file | What is in it |
 | - | - |
 | `brain.md` | rules of the lead |
-| `agents/core`, `agents/game`, `agents/web` | one file per agent |
+| `agents/core`, `agents/game`, `agents/web`, `agents/mobile` | one file per agent |
 | `skills/` | our own five: `kickoff`, `studio`, and the shared rules of the agents |
 | `library/` | ready-made skills of others. A shelf (`<field>.md`) lists what fits a field |
 | `system/` | helpers: updates of skills, status line, web scan, opening Krita and Blender, connecting one project to a service |
@@ -173,4 +182,4 @@ State of 26 December 2026. Each agent of the core and the game studio had one or
 
 ## Whose work
 
-The agents are our own texts, written after reading the large open collections. Of the 249 skills 233 are unchanged copies and 16 were changed by us. Each folder belongs to its author and keeps its licence; the few without a licence file are named by the check and in `library/SOURCES.md`.
+The agents are our own texts, written after reading the large open collections. Of the 256 skills 240 are unchanged copies and 16 were changed by us. Each folder belongs to its author and keeps its licence; the few without a licence file are named by the check and in `library/SOURCES.md`.

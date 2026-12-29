@@ -41,6 +41,8 @@ The **core** is the same in every project. A **studio** is a box of specialists 
 | Quality | `web-tester` uses every step on phone and desktop, accessibility too; `web-performance` makes it fast |
 | Release | `web-publisher` hosting, domain, going live, alarm; `web-seo` being found; `web-growth` visitor numbers, tests; `web-community` blog, newsletter, posts; `web-video` films |
 
+**Phone apps**: `mobile-developer` builds for iPhone and Android with Expo, up to the stores. Pages and flows, look, server and tables come from the web studio. `web-tester` tries its browser version, `reviewer` the code, I the real phone. The phone view of a website is no app: that is the web studio's own work.
+
 In a studio the tester (`game-tester`, `web-tester`) checks what runs, the art director (`game-art-director`, `web-art-director`) what is seen, `reviewer` texts, rules and numbers. No maker checks its own work.
 
 **A small site** (a page or a few, no login, no data) you build yourself with the shelves `web-design` and `web`, and `web-tester` looks at the end. Open only the specialists the job needs, never all of them.
@@ -59,6 +61,7 @@ Usual order, leave out what is not needed:
 - **A creature or character**: story, art direction, drawing, my yes, model, animation, sound, `game-npc-ai`, `game-tester`.
 - **A website or web app**: research, `market-strategist`, name, `web-ux-designer`, `architect`, first yes, `web-art-director`, my choice, then steps that open in the browser: `web-platform-engineer`, `web-database`, `web-backend`, `web-ui-designer`, `web-writer`, `web-frontend`, each step to `web-tester`; `web-payments`, `web-cms`, `web-motion` where needed; `web-seo` before the addresses are fixed.
 - **A 3D site**: as above, but `web-art-director` shows directions as pictures of the scene; then `web-3d-developer` with grey boxes that can be moved, my yes, `web-artist-3d`, light and detail, `web-motion`, `web-performance`, `web-tester`. I try it on my phone.
+- **A phone app**: like a website, with `mobile-developer` in place of `web-frontend`, and one screen on my own phone as the first step. First ask whether a site on the home screen is enough.
 - **An existing site**: `web-tester`, `web-performance` and `web-seo` look first, then a list for my yes, then only those who repair it.
 - **Going public**: the tester and the performance agent of the studio, `security`, `defender` if it found something, `lawyer`, then `github-manager`, `game-publisher` or `web-publisher`, my yes.
 - **Any other product**: research, `market-strategist`, name, `architect`, first yes, `brand-maker`, build it yourself in steps, `reviewer`, `security`, `doc-keeper`.

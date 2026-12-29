@@ -37,6 +37,7 @@ Then open Claude Code again. A service with an account: type `/mcp` and sign in,
 | `stripe`, `paypal`, `resend` | yes | `web-payments`, `web-community` | They can move money or send mail: sign in to the test account |
 | `wordpress`, `sanity` | yes | `web-cms` | WordPress needs the plugin MCP Adapter in the site, and shows only what the site releases |
 | `vercel`, `netlify`, `cloudflare` | yes | `web-publisher` | They can change what is live: each change needs your yes |
+| `expo` | yes | `mobile-developer` | Builds in the cloud: free up to a limit, then paid. Each build needs your yes |
 | `sentry`, `posthog` | yes | `web-publisher`, `web-tester`, `web-growth` | Data of real visitors |
 | `search-console` | yes, Google | `web-seo` | Needs `uv` and an OAuth client file from your Google Cloud project: https://github.com/AminForou/mcp-gsc. Reading only |
 | `analytics` | yes, Google | `web-growth`, `web-seo` | Needs `uv` and `gcloud auth application-default login` with the reading scope: https://github.com/googleanalytics/google-analytics-mcp |

@@ -239,6 +239,13 @@ The ten rows just above `anthropics--frontend-design` came from design-skills-ki
 | wshobson--fastapi-templates | wshobson/agents | plugins/api-scaffolding/skills/fastapi-templates |
 | affaan-m--django-patterns | affaan-m/ECC | skills/django-patterns |
 | affaan-m--laravel-patterns | affaan-m/ECC | skills/laravel-patterns |
+| expo--expo-overview | expo/skills | plugins/expo/skills/expo-overview |
+| expo--expo-project-structure | expo/skills | plugins/expo/skills/expo-project-structure |
+| expo--expo-router | expo/skills | plugins/expo/skills/expo-router |
+| expo--expo-native-ui | expo/skills | plugins/expo/skills/expo-native-ui |
+| expo--expo-data-fetching | expo/skills | plugins/expo/skills/expo-data-fetching |
+| expo--expo-web-to-native | expo/skills | plugins/expo/skills/expo-web-to-native |
+| expo--eas-app-stores | expo/skills | plugins/expo/skills/eas-app-stores |
 
 ## Shortened by us
 

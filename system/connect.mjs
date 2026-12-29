@@ -33,6 +33,7 @@ const servers = {
   vercel: { for: "web-publisher", does: "deployments and logs on Vercel", need: "login", ...online("https://mcp.vercel.com") },
   netlify: { for: "web-publisher", does: "sites on Netlify", need: "login", ...online("https://netlify-mcp.netlify.app/mcp") },
   cloudflare: { for: "web-publisher, web-platform-engineer", does: "DNS, Workers, cache on Cloudflare. It can change them", need: "login", ...online("https://mcp.cloudflare.com/mcp") },
+  expo: { for: "mobile-developer", does: "documentation of Expo, builds and test runs of your apps. Builds can cost money", need: "login", ...online("https://mcp.expo.dev/mcp") },
   sentry: { for: "web-publisher, web-tester", does: "errors of real visitors", need: "login", ...online("https://mcp.sentry.dev/mcp") },
   posthog: { for: "web-growth", does: "visitor numbers, funnels, tests in PostHog", need: "login", ...online("https://mcp.posthog.com/mcp") },
   analytics: { for: "web-growth, web-seo", does: "Google Analytics, reading only", need: "uv, and a Google Cloud login: see MCP.md", uvx: ["analytics-mcp==1.1.1"] },
