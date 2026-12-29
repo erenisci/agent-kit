@@ -168,6 +168,8 @@ Agents do not see each other or your conversation. The lead gives each one a bri
 
 **Never without your yes:** publish, send, spend, delete, install.
 
+**Before anything goes to GitHub** a guard can stand in the project: it stops every commit that carries a key or something personal. `INSTALL.md` says how.
+
 ## Folders
 
 | Folder or file | What is in it |

@@ -22,6 +22,21 @@ Open a terminal in the folder of the project, type `claude`, and tell your idea.
 
 `/studio` shows and changes it. For one job just say it: "at the same time", "one after another", "show me each step", "you handle it", "slowly", "without checks", in any language.
 
+## Guard for your projects
+
+A small program that looks at every commit before it is made and stops it when a key, a password file, one of your private words or a folder of your computer is in it. In the folder of a project:
+
+```
+node ~/.claude/agent-kit/guard.mjs check          all files as they are now
+node ~/.claude/agent-kit/guard.mjs history        everything ever committed: it goes along when you push
+node ~/.claude/agent-kit/guard.mjs add public     anybody may see the project
+node ~/.claude/agent-kit/guard.mjs add private    only you see it: looks for keys only
+node ~/.claude/agent-kit/guard.mjs allow "Name"   may stand in this project, also file:<path>
+node ~/.claude/agent-kit/guard.mjs remove
+```
+
+Write your private words (name, addresses, names of secret projects), one a line, into `~/.claude/agent-kit/private-words.txt`. The guard works on this computer only: after a new clone put it in again. It cannot read pictures and does not know a word that is not in the list.
+
 ## Test
 
 `node tests/check.mjs` finds what no longer fits together: names, shelves, origins, installed versions. It changes nothing. Results of exams stay on the computer where they ran (`tests/core/`).

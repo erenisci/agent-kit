@@ -172,6 +172,8 @@ Ajanlar birbirini ve sohbeti görmez, her birine işi beyin yazar. Bir ajan önc
 
 **Sen evet demeden asla:** yayınlamak, göndermek, para harcamak, silmek, kurmak.
 
+**GitHub'a bir şey gitmeden önce** projeye bir bekçi takılabilir: içinde gizli anahtar ya da kişisel bilgi olan her commit'i durdurur. Nasıl takılacağı `INSTALL.md` içinde.
+
 ## Klasörler
 
 | Klasör veya dosya | İçinde ne var |

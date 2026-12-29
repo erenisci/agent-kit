@@ -14,11 +14,11 @@ The kit is a folder of texts and a few Node scripts without dependencies. `insta
 | `agents/<department>/` | One file for each agent. Departments today: `core`, `game`, `web`, `mobile` | `~/.claude/agents/`, without the department folders |
 | `skills/` | Five own skills. `work-core`, `review-core` and `research-core` are the shared rules of makers, reviewers and researchers, loaded by the agents. `/kickoff` and `/studio` are for the user | `~/.claude/skills/` |
 | `library/` | Ready-made skills of others. A shelf, `<field>.md`, lists the ones for a field; an agent opens the one or two that fit | `~/.claude/library/` |
-| `system/` | `frame.md` and `github-files.md` are reference pages. `kit.mjs` updates, rolls back or pins library skills. `usage.mjs` is the status line and saves the used part of the plan. `webscan.mjs` scans localhost with ZAP. `examples.mjs` collects pictures, film frames, sounds and 3D for makers to look at (needs ffmpeg). `program.mjs` opens Krita or Blender for an agent and closes what it opened. `connect.mjs` connects one project to one program or service through MCP, with a fixed version | `~/.claude/agent-kit/` |
+| `system/` | `frame.md` and `github-files.md` are reference pages. `kit.mjs` updates, rolls back or pins library skills. `usage.mjs` is the status line and saves the used part of the plan. `webscan.mjs` scans localhost with ZAP. `examples.mjs` collects pictures, film frames, sounds and 3D for makers to look at (needs ffmpeg). `program.mjs` opens Krita or Blender for an agent and closes what it opened. `connect.mjs` connects one project to one program or service through MCP, with a fixed version. `guard.mjs` stops commits that carry a key or something personal, in any project where it was put in; own words: `~/.claude/agent-kit/private-words.txt` | `~/.claude/agent-kit/` |
 | `rules/studio.md` | First values for pace, stops and checks | `~/.claude/rules/studio.md`, only if it is missing |
 | `rules/me.example.md` | Empty form for what is true of one person and one computer | `~/.claude/rules/me.md`, only if it is missing |
 | `tests/check.mjs` | Tells whether the parts fit together | not installed |
-| `tests/private.mjs` | Refuses personal things in what would be published. Own words: `~/.claude/agent-kit/private-words.txt` | not installed |
+| `tests/private.mjs` | Runs `guard.mjs` on the kit itself, with the files that never belong in it | not installed |
 
 `README.md` and `README.tr.md` are the way in and hold numbers (agents, skills) that change with the kit. `INSTALL.md` is the guide for the user, `MCP.md` lists connections to programs, `CREDITS.md` and `library/SOURCES.md` say whose work it is.
 
