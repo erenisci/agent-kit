@@ -125,12 +125,6 @@
   "commit": "88e768f5966094ce7ee163d205ce61c0a566ae31",
   "kitCommit": "88e768f5966094ce7ee163d205ce61c0a566ae31"
  },
- "affaan-m--mle-workflow": {
-  "repo": "affaan-m/ECC",
-  "path": "skills/mle-workflow",
-  "commit": "88e768f5966094ce7ee163d205ce61c0a566ae31",
-  "kitCommit": "88e768f5966094ce7ee163d205ce61c0a566ae31"
- },
  "agamm--owasp-security": {
   "repo": "agamm/claude-code-owasp",
   "path": ".claude/skills/owasp-security",
@@ -164,18 +158,6 @@
  "anthropics--frontend-design": {
   "repo": "anthropics/skills",
   "path": "skills/frontend-design",
-  "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
-  "kitCommit": "719bc4d770751e89b8937629f83a2f87bcdef070"
- },
- "anthropics--mcp-builder": {
-  "repo": "anthropics/skills",
-  "path": "skills/mcp-builder",
-  "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
-  "kitCommit": "719bc4d770751e89b8937629f83a2f87bcdef070"
- },
- "anthropics--skill-creator": {
-  "repo": "anthropics/skills",
-  "path": "skills/skill-creator",
   "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
   "kitCommit": "719bc4d770751e89b8937629f83a2f87bcdef070"
  },
@@ -323,39 +305,9 @@
   "commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
   "kitCommit": "2d26f609423074c07bcc5efa5c67e76a331f93de"
  },
- "davila7--electron-development": {
-  "repo": "davila7/claude-code-templates",
-  "path": "cli-tool/components/skills/web-development/electron-development",
-  "commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
-  "kitCommit": "2d26f609423074c07bcc5efa5c67e76a331f93de"
- },
  "davila7--github-actions-templates": {
   "repo": "davila7/claude-code-templates",
   "path": "cli-tool/components/skills/workflow-automation/github-actions-templates",
-  "commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
-  "kitCommit": "2d26f609423074c07bcc5efa5c67e76a331f93de"
- },
- "davila7--jupyter-notebook": {
-  "repo": "davila7/claude-code-templates",
-  "path": "cli-tool/components/skills/development/jupyter-notebook",
-  "commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
-  "kitCommit": "2d26f609423074c07bcc5efa5c67e76a331f93de"
- },
- "davila7--matplotlib": {
-  "repo": "davila7/claude-code-templates",
-  "path": "cli-tool/components/skills/scientific/matplotlib",
-  "commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
-  "kitCommit": "2d26f609423074c07bcc5efa5c67e76a331f93de"
- },
- "davila7--multimodal-whisper": {
-  "repo": "davila7/claude-code-templates",
-  "path": "cli-tool/components/skills/ai-research/multimodal-whisper",
-  "commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
-  "kitCommit": "2d26f609423074c07bcc5efa5c67e76a331f93de"
- },
- "davila7--statistical-analysis": {
-  "repo": "davila7/claude-code-templates",
-  "path": "cli-tool/components/skills/scientific/statistical-analysis",
   "commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
   "kitCommit": "2d26f609423074c07bcc5efa5c67e76a331f93de"
  },
@@ -791,42 +743,6 @@
   "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
   "kitCommit": "aed9cfd3277740755f6bfc1155c7aa645403b760"
  },
- "huggingface--hf-mem": {
-  "repo": "huggingface/skills",
-  "path": "skills/hf-mem",
-  "commit": "a36995947892afcd42e27f168c9d9962f54ff273",
-  "kitCommit": "a36995947892afcd42e27f168c9d9962f54ff273"
- },
- "huggingface--huggingface-datasets": {
-  "repo": "huggingface/skills",
-  "path": "skills/huggingface-datasets",
-  "commit": "a36995947892afcd42e27f168c9d9962f54ff273",
-  "kitCommit": "a36995947892afcd42e27f168c9d9962f54ff273"
- },
- "huggingface--huggingface-gradio": {
-  "repo": "huggingface/skills",
-  "path": "skills/huggingface-gradio",
-  "commit": "a36995947892afcd42e27f168c9d9962f54ff273",
-  "kitCommit": "a36995947892afcd42e27f168c9d9962f54ff273"
- },
- "huggingface--huggingface-vision-trainer": {
-  "repo": "huggingface/skills",
-  "path": "skills/huggingface-vision-trainer",
-  "commit": "a36995947892afcd42e27f168c9d9962f54ff273",
-  "kitCommit": "a36995947892afcd42e27f168c9d9962f54ff273"
- },
- "huggingface--train-sentence-transformers": {
-  "repo": "huggingface/skills",
-  "path": "skills/train-sentence-transformers",
-  "commit": "a36995947892afcd42e27f168c9d9962f54ff273",
-  "kitCommit": "a36995947892afcd42e27f168c9d9962f54ff273"
- },
- "huggingface--trl-training": {
-  "repo": "huggingface/skills",
-  "path": "skills/trl-training",
-  "commit": "a36995947892afcd42e27f168c9d9962f54ff273",
-  "kitCommit": "a36995947892afcd42e27f168c9d9962f54ff273"
- },
  "kaankiziltug--logo-design": {
   "repo": "kaankiziltug/logo-design-skill",
   "path": "skills/logo-design",
@@ -1018,12 +934,6 @@
   "commit": "d6b483b8a53d48b1df8397bac117201d7f165ad6",
   "kitCommit": "d6b483b8a53d48b1df8397bac117201d7f165ad6"
  },
- "shepsci--kaggle": {
-  "repo": "shepsci/kaggle-skill",
-  "path": "skills/kaggle",
-  "commit": "783cdd0166541bb0c26f377f9153b76053812c35",
-  "kitCommit": "783cdd0166541bb0c26f377f9153b76053812c35"
- },
  "trailofbits--open-sourcing": {
   "repo": "trailofbits/skills",
   "path": "plugins/open-sourcing/skills/open-sourcing",
@@ -1071,12 +981,6 @@
   "path": "skills/logo-lab",
   "commit": "a8e31f2afd2933c6ac92bd4d17b6ab9e2c57b124",
   "kitCommit": "a8e31f2afd2933c6ac92bd4d17b6ab9e2c57b124"
- },
- "wshobson--data-storytelling": {
-  "repo": "wshobson/agents",
-  "path": "plugins/business-analytics/skills/data-storytelling",
-  "commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
-  "kitCommit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5"
  },
  "wshobson--mobile-android-design": {
   "repo": "wshobson/agents",

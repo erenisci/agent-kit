@@ -9,6 +9,7 @@ updated: 2026-12-29
 - Core (17 agents) and game studio (20) are written, installed and examined, each with one or two short tasks.
 - Web studio (22 agents, 56 new skills, 28 connections for single projects) is written and installed (decision 0011). It has **not been examined**; the technical checks passed on 29 December 2026.
 - Mobile studio (8 agents, 17 new skills) for iPhone and Android apps (decision 0012). Not examined. No phone or emulator has been connected yet.
+- Skills that no agent used (training models, data analysis, desktop programs, tools for building skills) left the kit on 29 December 2026: 16 skills, four shelves.
 - The kit is being made ready for its first public commit. Everything personal was moved out (decision 0010).
 - Examples to look at are part of every new piece of work (decision 0009). Examined for `research-practice` and `game-artist-2d`, not yet for sound, models and game design.
 
@@ -22,7 +23,6 @@ updated: 2026-12-29
 - `game-npc-ai` needed 18 minutes for a job of 10.
 - `defender` tends to do more than asked. Its text now says "stay small"; that change has not been examined.
 
-
 ## Open questions
 
-- Some shelves are used by no agent, among them `embedded`. `node tests/check.mjs` names them.
+- None.
