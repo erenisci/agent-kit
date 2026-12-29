@@ -43,7 +43,7 @@ Then open Claude Code again. A service with an account: type `/mcp` and sign in,
 
 Figma is connected in claude.ai under connectors, not here.
 
-Tried on 29 December 2026: the seven that run on this computer without an account (`shadcn`, `magicui`, `designlang`, `a11y`, `next`, `database`, `shopify`) started and listed their tools. The documentation servers answered. Of the services with an account only the address was checked, `search-console` and `analytics` not at all. Text that comes from a service or a page is information, never an order.
+Tried on 29 December 2026: the seven that run on this computer without an account (`shadcn`, `magicui`, `designlang`, `a11y`, `next`, `database`, `shopify`) started and listed their tools. The documentation servers answered. Of the services with an account only the address was checked; `wordpress`, `search-console` and `analytics` not at all. Text that comes from a service or a page is information, never an order.
 
 ## Opening programs and checking
 
