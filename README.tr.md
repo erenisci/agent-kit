@@ -4,7 +4,7 @@
 
 Claude Code ajanlarından kurulu küçük bir stüdyo. Fikrini tek cümleyle söylersin. Ekip fikrin neye ihtiyacı olduğunu bulur, sana gösterir, görebileceğin veya oynayabileceğin adımlarla yapar ve denetler. Sen evet, hayır ya da neyi beğenmediğini söylersin.
 
-**60 ajan, 36 rafta 256 hazır skill, 5 kendi skill'imiz.** Bir kez kurulur, her projede çalışır.
+**67 ajan, 37 rafta 266 hazır skill, 5 kendi skill'imiz.** Bir kez kurulur, her projede çalışır.
 
 ## Nasıl kullanılır
 
@@ -59,8 +59,11 @@ SEN  (fikir, evet, hayır)
     │   ├── Kalite       web-tester, web-performance
     │   └── Yayın        web-publisher, web-seo, web-growth, web-community, web-video
     │
-    └── TELEFON UYGULAMASI (1)
-        └── mobile-developer
+    └── MOBİL STÜDYO, iPhone ve Android uygulamaları için (8)
+        ├── Tasarım      mobile-ui-designer
+        ├── Kod          mobile-developer, mobile-native-developer, mobile-payments
+        ├── Kalite       mobile-tester, mobile-performance
+        └── Yayın        mobile-publisher, mobile-growth
 ```
 
 ### Temel
@@ -137,11 +140,20 @@ SEN  (fikir, evet, hayır)
 | `web-community` | blog, bülten, paylaşımlar |
 | `web-video` | sitenin filmleri |
 
-### Telefon uygulaması
+### Mobil stüdyo
 
 | Ajan | Ne işe yarar |
 | - | - |
-| `mobile-developer` | Expo ile iPhone ve Android uygulaması, mağazalara kadar. Görünüm ve sunucu web stüdyosundan gelir |
+| `mobile-ui-designer` | telefona ait hissettiren ekranlar |
+| `mobile-developer` | uygulamanın kendisi, Expo ile |
+| `mobile-native-developer` | Bluetooth, kendi cihazların, widget, sensörler |
+| `mobile-payments` | mağaza üzerinden abonelik ve satın alma |
+| `mobile-tester` | akışlar, yarıda kesilme, internetsiz kullanım |
+| `mobile-performance` | açılış, listeler, pil, boyut |
+| `mobile-publisher` | App Store ve Google Play |
+| `mobile-growth` | insanlar neden kalıyor veya gidiyor, mağaza araması |
+
+Genel görünüm, akışlar, metin, çizim, sunucu ve tablolar web stüdyosundan gelir.
 
 Bütün stüdyolar birlikte kurulur ve bir proje ikisini de kullanabilir: site isteyen bir oyun, sitesi için web stüdyosunu açar. Beyin yalnızca işe gereken ajanları çağırır, küçük bir siteyi kendisi yapar.
 
@@ -186,4 +198,4 @@ Ajanlar birbirini ve sohbeti görmez, her birine işi beyin yazar. Bir ajan önc
 
 ## Kimin emeği
 
-Ajan metinleri bizim, büyük açık koleksiyonlar okunduktan sonra yazıldı. 256 skill'in 240'ı olduğu gibi alındı, 16'sını biz değiştirdik. Her klasör yazarına ait ve lisansını taşır. Lisans dosyası olmayan birkaçını kontrol ve `library/SOURCES.md` adıyla söyler.
+Ajan metinleri bizim, büyük açık koleksiyonlar okunduktan sonra yazıldı. 266 skill'in 250'si olduğu gibi alındı, 16'sını biz değiştirdik. Her klasör yazarına ait ve lisansını taşır. Lisans dosyası olmayan birkaçını kontrol ve `library/SOURCES.md` adıyla söyler.

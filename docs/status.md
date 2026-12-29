@@ -7,8 +7,8 @@ updated: 2026-12-29
 ## Now
 
 - Core (17 agents) and game studio (20) are written, installed and examined, each with one or two short tasks.
-- Web studio (22 agents, 56 new skills, 25 connections for single projects) is written and installed (decision 0011). It has **not been examined**; the technical checks passed on 29 December 2026.
-- `mobile-developer`, one agent for iPhone and Android apps, with seven skills of Expo. Not examined.
+- Web studio (22 agents, 56 new skills, 28 connections for single projects) is written and installed (decision 0011). It has **not been examined**; the technical checks passed on 29 December 2026.
+- Mobile studio (8 agents, 17 new skills) for iPhone and Android apps (decision 0012). Not examined. No phone or emulator has been connected yet: `adb` is not installed.
 - The kit is being made ready for its first public commit. Everything personal was moved out (decision 0010).
 - Examples to look at are part of every new piece of work (decision 0009). Examined for `research-practice` and `game-artist-2d`, not yet for sound, models and game design.
 

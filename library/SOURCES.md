@@ -246,6 +246,16 @@ The ten rows just above `anthropics--frontend-design` came from design-skills-ki
 | expo--expo-data-fetching | expo/skills | plugins/expo/skills/expo-data-fetching |
 | expo--expo-web-to-native | expo/skills | plugins/expo/skills/expo-web-to-native |
 | expo--eas-app-stores | expo/skills | plugins/expo/skills/eas-app-stores |
+| expo--expo-ui | expo/skills | plugins/expo/skills/expo-ui |
+| expo--expo-animation | expo/skills | plugins/expo/skills/expo-animation |
+| expo--expo-module | expo/skills | plugins/expo/skills/expo-module |
+| expo--expo-dev-client | expo/skills | plugins/expo/skills/expo-dev-client |
+| expo--eas-update | expo/skills | plugins/expo/skills/eas-update |
+| appllama--appllama-app-design-skill | Appllama/appllama-skills | skills/appllama-app-design-skill |
+| callstackincubator--react-native-best-practices | callstackincubator/agent-skills | skills/react-native-best-practices |
+| callstackincubator--react-native-testing | callstackincubator/agent-skills | plugins/vendored/.agents/skills/react-native-testing |
+| tovimx--maestro-mobile-testing | tovimx/maestro-mobile-testing-skill | . |
+| alirezarezvani--mobile-release | alirezarezvani/claude-skills | engineering/mobile-release/skills/mobile-release |
 
 ## Shortened by us
 

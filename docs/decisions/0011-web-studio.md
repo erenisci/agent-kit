@@ -11,7 +11,7 @@ The second studio is for websites and web apps, `agents/web/`, 22 agents. Everyt
 
 ## Why
 
-The user wants every web skill in the studio, and for each game agent that has a relative on the web, that relative. A list of nine was proposed first and was too small for them. After 18, a comparison with nine large collections on the same day added `web-artist-3d`, `web-3d-developer`, `web-artist-2d` and `web-ai-engineer`: nobody made models or drawings for a site, 3D was one line in `web-motion`, and nobody knew language models. An agent for paid advertising was left for later. For phone apps one agent, `mobile-developer`, was added in `agents/mobile/`: it takes look, server and tables from the web studio, so a whole studio would double them. They also want the web studio at hand inside a game project without a second installation.
+The user wants every web skill in the studio, and for each game agent that has a relative on the web, that relative. A list of nine was proposed first and was too small for them. After 18, a comparison with nine large collections on the same day added `web-artist-3d`, `web-3d-developer`, `web-artist-2d` and `web-ai-engineer`: nobody made models or drawings for a site, 3D was one line in `web-motion`, and nobody knew language models. An agent for paid advertising was left for later.
 
 Connections stay with the project because every connected server costs context in every session, and several of them can change live systems.
 

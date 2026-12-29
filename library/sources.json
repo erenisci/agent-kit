@@ -1467,5 +1467,65 @@
   "path": "plugins/expo/skills/eas-app-stores",
   "commit": "759923e0f388dbdab41d014a47fbf87a74bf6621",
   "kitCommit": "759923e0f388dbdab41d014a47fbf87a74bf6621"
+ },
+ "expo--expo-ui": {
+  "repo": "expo/skills",
+  "path": "plugins/expo/skills/expo-ui",
+  "commit": "759923e0f388dbdab41d014a47fbf87a74bf6621",
+  "kitCommit": "759923e0f388dbdab41d014a47fbf87a74bf6621"
+ },
+ "expo--expo-animation": {
+  "repo": "expo/skills",
+  "path": "plugins/expo/skills/expo-animation",
+  "commit": "759923e0f388dbdab41d014a47fbf87a74bf6621",
+  "kitCommit": "759923e0f388dbdab41d014a47fbf87a74bf6621"
+ },
+ "expo--expo-module": {
+  "repo": "expo/skills",
+  "path": "plugins/expo/skills/expo-module",
+  "commit": "759923e0f388dbdab41d014a47fbf87a74bf6621",
+  "kitCommit": "759923e0f388dbdab41d014a47fbf87a74bf6621"
+ },
+ "expo--expo-dev-client": {
+  "repo": "expo/skills",
+  "path": "plugins/expo/skills/expo-dev-client",
+  "commit": "759923e0f388dbdab41d014a47fbf87a74bf6621",
+  "kitCommit": "759923e0f388dbdab41d014a47fbf87a74bf6621"
+ },
+ "expo--eas-update": {
+  "repo": "expo/skills",
+  "path": "plugins/expo/skills/eas-update",
+  "commit": "759923e0f388dbdab41d014a47fbf87a74bf6621",
+  "kitCommit": "759923e0f388dbdab41d014a47fbf87a74bf6621"
+ },
+ "appllama--appllama-app-design-skill": {
+  "repo": "Appllama/appllama-skills",
+  "path": "skills/appllama-app-design-skill",
+  "commit": "7682d2c38224e35366029dfac57e22d64d17f9f8",
+  "kitCommit": "7682d2c38224e35366029dfac57e22d64d17f9f8"
+ },
+ "callstackincubator--react-native-best-practices": {
+  "repo": "callstackincubator/agent-skills",
+  "path": "skills/react-native-best-practices",
+  "commit": "59e9d17446a248b21d86f078fcd0bd2d36db1ca4",
+  "kitCommit": "59e9d17446a248b21d86f078fcd0bd2d36db1ca4"
+ },
+ "callstackincubator--react-native-testing": {
+  "repo": "callstackincubator/agent-skills",
+  "path": "plugins/vendored/.agents/skills/react-native-testing",
+  "commit": "59e9d17446a248b21d86f078fcd0bd2d36db1ca4",
+  "kitCommit": "59e9d17446a248b21d86f078fcd0bd2d36db1ca4"
+ },
+ "tovimx--maestro-mobile-testing": {
+  "repo": "tovimx/maestro-mobile-testing-skill",
+  "path": ".",
+  "commit": "0233c6b7f38dceede83d23f6b43c7c2bf3cb1329",
+  "kitCommit": "0233c6b7f38dceede83d23f6b43c7c2bf3cb1329"
+ },
+ "alirezarezvani--mobile-release": {
+  "repo": "alirezarezvani/claude-skills",
+  "path": "engineering/mobile-release/skills/mobile-release",
+  "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+  "kitCommit": "40b19f35dbeb989f87fae219f700cbc7af635a61"
  }
 }

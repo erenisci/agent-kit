@@ -4,7 +4,7 @@
 
 A small studio of Claude Code agents. You give an idea in one sentence. The team finds out what the idea needs, shows you, builds it in steps you can see or play, and checks it. You say yes, no, or what you dislike.
 
-**60 agents, 256 ready-made skills on 36 shelves, 5 skills of our own.** Installed once, it works in every project.
+**67 agents, 266 ready-made skills on 37 shelves, 5 skills of our own.** Installed once, it works in every project.
 
 ## Start
 
@@ -55,8 +55,11 @@ YOU  (idea, yes, no)
     │   ├── Quality    web-tester, web-performance
     │   └── Release    web-publisher, web-seo, web-growth, web-community, web-video
     │
-    └── PHONE APPS (1)
-        └── mobile-developer
+    └── MOBILE STUDIO, for iPhone and Android apps (8)
+        ├── Design     mobile-ui-designer
+        ├── Code       mobile-developer, mobile-native-developer, mobile-payments
+        ├── Quality    mobile-tester, mobile-performance
+        └── Release    mobile-publisher, mobile-growth
 ```
 
 ### Core
@@ -133,11 +136,20 @@ YOU  (idea, yes, no)
 | `web-community` | blog, newsletter, posts |
 | `web-video` | films of the site |
 
-### Phone apps
+### Mobile studio
 
 | Agent | For |
 | - | - |
-| `mobile-developer` | apps for iPhone and Android with Expo, up to the stores. Look and server come from the web studio |
+| `mobile-ui-designer` | screens that feel native |
+| `mobile-developer` | the app itself, with Expo |
+| `mobile-native-developer` | Bluetooth, own devices, widgets, sensors |
+| `mobile-payments` | subscriptions and purchases through the stores |
+| `mobile-tester` | flows, interruptions, no network |
+| `mobile-performance` | start, lists, battery, size |
+| `mobile-publisher` | App Store and Google Play |
+| `mobile-growth` | why people stay or leave, store search |
+
+Direction, flows, words, drawings, server and tables come from the web studio.
 
 All studios are installed together, and one project may use both: a game that needs a site gets the web studio for the site. The lead opens only the agents a job needs, and builds a small site itself.
 
@@ -182,4 +194,4 @@ State of 26 December 2026. Each agent of the core and the game studio had one or
 
 ## Whose work
 
-The agents are our own texts, written after reading the large open collections. Of the 256 skills 240 are unchanged copies and 16 were changed by us. Each folder belongs to its author and keeps its licence; the few without a licence file are named by the check and in `library/SOURCES.md`.
+The agents are our own texts, written after reading the large open collections. Of the 266 skills 250 are unchanged copies and 16 were changed by us. Each folder belongs to its author and keeps its licence; the few without a licence file are named by the check and in `library/SOURCES.md`.

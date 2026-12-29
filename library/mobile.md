@@ -1,15 +1,24 @@
-# Shelf: mobile-desktop
+# Shelf: mobile
 
 Open `skills/<name>/SKILL.md` next to this file. Paths inside a skill start at its own folder.
 
 | Name | What for | Tokens |
 | - | - | - |
-| davila7--electron-development | Master Electron desktop app development with secure IPC, contextIsolation, preload scripts, multi-process architecture, electron-builder packaging, code signing, and auto-update. | 6988 |
+| expo--expo-overview | Expo, always first: which part of it is needed, which skill next. | 2781 |
+| expo--expo-ui | Real iPhone and Android controls: sheets, pickers, switches, lists. | 1825 |
+| expo--expo-animation | Movement and gestures that stay smooth, and when to leave them out. | 4856 |
+| expo--expo-module | Own Swift and Kotlin code, when no package does it. | 1709 |
+| expo--expo-dev-client | An own test app on the phone, when the ready test app is not enough. | 1643 |
+| expo--eas-update | Small repairs without a new version in the store, and what is not allowed that way. | 2717 |
+| appllama--appllama-app-design-skill | Screens that hold up beside the best apps: native feel, states, dark, signs of a generated look. Start here for design. | 5140 |
+| callstackincubator--react-native-best-practices | Slow start, jerky lists, memory, size of the app: measure, then repair. | 3146 |
+| callstackincubator--react-native-testing | Tests of single screens and components. | 1869 |
+| tovimx--maestro-mobile-testing | Whole flows tapped by a script on emulator or phone, with Maestro. | 7214 |
+| alirezarezvani--mobile-release | What Apple and Google refuse, checked by script before sending; opening a version step by step. | 1464 |
 | wshobson--mobile-android-design | Master Material Design 3 and Jetpack Compose patterns for building native Android apps. | 949 |
 | wshobson--mobile-ios-design | Master iOS Human Interface Guidelines and SwiftUI patterns for building native iOS apps. | 1730 |
 | wshobson--react-native-architecture | Build production React Native apps with Expo, navigation, native modules, offline sync, and cross-platform patterns. | 880 |
 | affaan-m--dart-flutter-patterns | Production-ready Dart and Flutter patterns covering null safety, immutable state with Freezed, async composition, widget architecture, state management (BLoC, Riverpod, Provider),... | 3989 |
-| expo--expo-overview | Expo, always first: which part of it is needed, which skill next. | 2781 |
 | expo--expo-project-structure | Folders of a new Expo app. | 1765 |
 | expo--expo-router | Screens and ways between them, tabs, links into the app. | 1860 |
 | expo--expo-native-ui | Screens that feel at home on iPhone and Android. | 3354 |
