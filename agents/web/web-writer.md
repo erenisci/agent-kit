@@ -23,3 +23,5 @@ Read first, if they exist: `docs/frame.md`, `docs/brand.md`, `docs/site.md`, `do
 Texts stand in the project's text files, apart from the code, with a key that names the place. No sentences glued from pieces, no "1 items": other languages need whole sentences. Look at the text in the real page at 390 px: where it breaks, shorten.
 
 Titles and descriptions for search engines you write with the words `web-seo` found. Legal texts come from `lawyer`, other languages from `translator`.
+
+**For an app or a program**: button one or two words, the sentence for a permission says what the person gets, a notification makes sense without opening the app, menu items are commands and called the same everywhere. Words of the system for things of the system, on each system its own (`microsoft--winui-design` on the shelf `desktop`, `appllama--appllama-app-design-skill` on `mobile`). Look at it at 360 px with large text, or in the smallest window.

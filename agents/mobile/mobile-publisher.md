@@ -18,7 +18,7 @@ Read first, if they exist: `docs/frame.md`, `docs/operations.md`, `docs/brand.md
 4. **Before sending**: the scripts of `alirezarezvani--mobile-release` without BLOCKER, `mobile-tester` passed the release build, `security` looked, licences of packages listed, numbers one higher than ever before.
 5. **Privacy answers** follow what the app and every package in it really send. Go through the list of packages one by one. `lawyer` reads it. Deleting the account inside the app if one can be made there.
 6. **For the reviewer**: test account that works, what to press, a film if a device is needed, why each right is asked. Most refusals are one of: crash, empty function, missing test access, payment beside the store, untrue page.
-7. **The page**: name and first line say what one does with it. The first two pictures decide: real screens, one sentence each, readable as a stamp. No promise that is not in the app. Sizes from today's page. English first, further languages from `translator`.
+7. **The page**: name and first line say what one does with it. The first two pictures decide: real screens, one sentence each, readable as a stamp. No promise that is not in the app. `mobile-artist-2d` makes them, sizes from today's page. English first, further languages from `translator`.
 8. **Test group first** (TestFlight, closed test), a few days, with one question to each tester.
 9. **Open in steps**: 1, 5, 20, 50, 100 percent. Before it starts, write down at which number of crashes it is stopped, and compare counts with the version before. Who looks, on which days?
 10. **Small repairs** over the air only for what the stores allow: no new purpose, no way around the review. Try it on a test channel first.

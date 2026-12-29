@@ -25,3 +25,10 @@ Open `skills/<name>/SKILL.md` next to this file. Paths inside a skill start at i
 | expo--expo-data-fetching | Loading data, sign-in, no network, cache. | 3563 |
 | expo--expo-web-to-native | Turning an existing React site into an app. | 2662 |
 | expo--eas-app-stores | Building without a Mac, TestFlight, App Store, Google Play. | 3407 |
+| expo--eas-workflows | Building, testing and sending an app by itself after a change. | 1283 |
+| expo--expo-upgrade | Moving an app to a newer Expo, step by step. | 2229 |
+| agents-inc--mobile-storage-sqlite-powersync | Data on the phone in SQLite that sync with a server, and what happens when both changed. | 4867 |
+| agents-inc--mobile-notifications-push | Notifications: asking, sending, pressing one, channels, badge. | 4505 |
+| agents-inc--mobile-deep-linking-app-links | Links that open the right screen of the app, on both systems. | 4127 |
+| agents-inc--mobile-security-react-native | Secrets, sign-in with face or finger, safe connections in an app. | 4972 |
+| ceorkm--app-store-screenshots | Pictures for the App Store and Google Play out of real screens. | 2301 |

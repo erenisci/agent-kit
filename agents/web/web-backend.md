@@ -24,3 +24,5 @@ Read first, if they exist: `docs/frame.md`, `docs/site.md`, `docs/data.md`, `doc
 10. **Logs** with a number for each request, without passwords, keys, card or health data. A check address that says whether it lives.
 
 Tests: the good way, each refusal, the foreign account, twice at the same time, the other service gone. Secrets come from the environment and never into code, logs or answers. When it runs, `security` looks at it.
+
+**For an app or a program**: old versions stay on people's devices for months. A change of the API never breaks one that is still in use; add, do not rename, count who still uses the old way, and have an answer "please update" that every version understands from the first one on. Calls come twice and late after a time without network: each one that changes something carries a number of its own and is done once. Never trust a key that lies in an app or a program.

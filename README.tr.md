@@ -4,7 +4,7 @@
 
 Claude Code ajanlarından kurulu küçük bir stüdyo. Fikrini tek cümleyle söylersin. Ekip fikrin neye ihtiyacı olduğunu bulur, sana gösterir, görebileceğin veya oynayabileceğin adımlarla yapar ve denetler. Sen evet, hayır ya da neyi beğenmediğini söylersin.
 
-**67 ajan, 33 rafta 250 hazır skill, 5 kendi skill'imiz.** Bir kez kurulur, her projede çalışır.
+**84 ajan, 34 rafta 278 hazır skill, 5 kendi skill'imiz.** Bir kez kurulur, her projede çalışır.
 
 ## Nasıl kullanılır
 
@@ -59,11 +59,19 @@ SEN  (fikir, evet, hayır)
     │   ├── Kalite       web-tester, web-performance
     │   └── Yayın        web-publisher, web-seo, web-growth, web-community, web-video
     │
-    └── MOBİL STÜDYO, iPhone ve Android uygulamaları için (8)
-        ├── Tasarım      mobile-ui-designer
-        ├── Kod          mobile-developer, mobile-native-developer, mobile-payments
-        ├── Kalite       mobile-tester, mobile-performance
-        └── Yayın        mobile-publisher, mobile-growth
+    ├── MOBİL STÜDYO, iPhone ve Android uygulamaları için (13)
+    │   ├── Tasarım      mobile-ux-designer, mobile-ui-designer, mobile-artist-2d, mobile-motion
+    │   ├── Kod          mobile-platform-engineer, mobile-developer, mobile-data,
+    │   │                mobile-native-developer, mobile-payments
+    │   ├── Kalite       mobile-tester, mobile-performance
+    │   └── Yayın        mobile-publisher, mobile-growth
+    │
+    └── MASAÜSTÜ STÜDYOSU, Windows, macOS ve Linux programları için (12)
+        ├── Tasarım      desktop-ux-designer, desktop-ui-designer, desktop-artist-2d
+        ├── Kod          desktop-platform-engineer, desktop-developer, desktop-data,
+        │                desktop-native-developer, desktop-payments
+        ├── Kalite       desktop-tester, desktop-performance
+        └── Yayın        desktop-publisher, desktop-growth
 ```
 
 ### Temel
@@ -144,8 +152,13 @@ SEN  (fikir, evet, hayır)
 
 | Ajan | Ne işe yarar |
 | - | - |
+| `mobile-ux-designer` | ekranlar, ilk açılış, izinler, bildirimler |
 | `mobile-ui-designer` | telefona ait hissettiren ekranlar |
+| `mobile-artist-2d` | uygulama ikonu, mağaza görselleri |
+| `mobile-motion` | dokunma hareketleri ve animasyon |
+| `mobile-platform-engineer` | kurulum, derleme, Expo güncelleme |
 | `mobile-developer` | uygulamanın kendisi, Expo ile |
+| `mobile-data` | telefonda saklama, internetsiz kullanım, eşitleme |
 | `mobile-native-developer` | Bluetooth, kendi cihazların, widget, sensörler |
 | `mobile-payments` | mağaza üzerinden abonelik ve satın alma |
 | `mobile-tester` | akışlar, yarıda kesilme, internetsiz kullanım |
@@ -153,9 +166,26 @@ SEN  (fikir, evet, hayır)
 | `mobile-publisher` | App Store ve Google Play |
 | `mobile-growth` | insanlar neden kalıyor veya gidiyor, mağaza araması |
 
-Genel görünüm, akışlar, metin, çizim, sunucu ve tablolar web stüdyosundan gelir.
+### Masaüstü stüdyosu
 
-Bütün stüdyolar birlikte kurulur ve bir proje ikisini de kullanabilir: site isteyen bir oyun, sitesi için web stüdyosunu açar. Beyin yalnızca işe gereken ajanları çağırır, küçük bir siteyi kendisi yapar.
+| Ajan | Ne işe yarar |
+| - | - |
+| `desktop-ux-designer` | pencereler, komutlar, menüler, kısayollar |
+| `desktop-ui-designer` | site gibi değil, program gibi hissettiren pencereler |
+| `desktop-artist-2d` | her boyutta program ikonu, tepsi, dosya türleri |
+| `desktop-platform-engineer` | kurulum, Windows, macOS ve Linux derlemeleri |
+| `desktop-developer` | programın kendisi, Tauri veya Electron ile |
+| `desktop-data` | dosyalar, kendi biçimlerimiz, yedek, eşitleme |
+| `desktop-native-developer` | tepsi, genel kısayollar, cihazlar, saf Windows |
+| `desktop-payments` | lisans anahtarı, deneme süresi, Microsoft Store |
+| `desktop-tester` | gerçek tıklamalar, dosyalar, güncelleme, kaldırma |
+| `desktop-performance` | açılış, bellek, boştayken sessizlik, boyut |
+| `desktop-publisher` | kurulum dosyası, imza, mağazalar, güncelleme |
+| `desktop-growth` | ilk on dakika, çökmeler, kullanılan sürümler |
+
+Her yerde aynı olan işler web stüdyosundan gelir: genel görünüm, metin, 3D, sunucu, tablolar, yapay zekâ, film.
+
+Bütün stüdyolar birlikte kurulur ve bir proje birkaçını birden kullanabilir: site isteyen bir oyun, sitesi için web stüdyosunu açar. Beyin yalnızca işe gereken ajanları çağırır, küçük bir siteyi kendisi yapar.
 
 Stüdyosu olmayan bir alanda, örneğin elektronikte, beyin temel ajanlar ve raflarla işi kendisi yapar.
 
@@ -179,7 +209,7 @@ Ajanlar birbirini ve sohbeti görmez, her birine işi beyin yazar. Bir ajan önc
 | Klasör veya dosya | İçinde ne var |
 | - | - |
 | `brain.md` | beynin kuralları |
-| `agents/core`, `agents/game`, `agents/web`, `agents/mobile` | her ajan bir dosya |
+| `agents/core`, `agents/game`, `agents/web`, `agents/mobile`, `agents/desktop` | her ajan bir dosya |
 | `skills/` | kendi beş skill'imiz: `kickoff`, `studio` ve ajanların ortak kuralları |
 | `library/` | başkalarının hazır skill'leri. Raf (`<alan>.md`) o alana uyanları listeler |
 | `system/` | yardımcılar: skill güncelleme, durum satırı, site taraması, Krita ve Blender'ı açma, bir projeyi bir servise bağlama |
@@ -195,9 +225,9 @@ Ajanlar birbirini ve sohbeti görmez, her birine işi beyin yazar. Bir ajan önc
 
 - Hepsi geçti, aynı gün eklenen `defender` dahil.
 - Temeldeki 15 ajan düz Claude ile kıyaslandı: 5'i daha iyi (`architect`, `lawyer`, `market-strategist`, `naming-strategist`, `research-practice`), 10'u aynı, çoğu 2-4 kat pahalı. Oyun stüdyosu kıyaslanmadı.
-- 29 Aralık 2026'da yazılan web stüdyosu henüz sınanmadı.
+- 29 Aralık 2026'da yazılan web, mobil ve masaüstü stüdyoları henüz sınanmadı.
 - Yani küçük ve net işleri beynin tek başına yapması daha iyi. Ajanlar uzun işler, özel programlar ve ikinci bir göz için.
 
 ## Kimin emeği
 
-Ajan metinleri bizim, büyük açık koleksiyonlar okunduktan sonra yazıldı. 250 skill'in 234'ü olduğu gibi alındı, 16'sını biz değiştirdik. Her klasör yazarına ait ve lisansını taşır. Lisans dosyası olmayan birkaçını kontrol ve `library/SOURCES.md` adıyla söyler.
+Ajan metinleri bizim, büyük açık koleksiyonlar okunduktan sonra yazıldı. 278 skill'in 261'i olduğu gibi alındı, 17'sini biz değiştirdik. Her klasör yazarına ait ve lisansını taşır. Lisans dosyası olmayan birkaçını kontrol ve `library/SOURCES.md` adıyla söyler.

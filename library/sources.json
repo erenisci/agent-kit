@@ -1431,5 +1431,167 @@
   "path": "engineering/mobile-release/skills/mobile-release",
   "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
   "kitCommit": "40b19f35dbeb989f87fae219f700cbc7af635a61"
+ },
+ "agents-inc--desktop-framework-tauri": {
+  "repo": "agents-inc/skills",
+  "path": "dist/plugins/desktop-framework-tauri/skills/desktop-framework-tauri",
+  "commit": "845a1f2833eedc494bb82e3172710c06cab547a1",
+  "kitCommit": "845a1f2833eedc494bb82e3172710c06cab547a1"
+ },
+ "agents-inc--desktop-backend-tauri": {
+  "repo": "agents-inc/skills",
+  "path": "dist/plugins/desktop-backend-tauri/skills/desktop-backend-tauri",
+  "commit": "845a1f2833eedc494bb82e3172710c06cab547a1",
+  "kitCommit": "845a1f2833eedc494bb82e3172710c06cab547a1"
+ },
+ "agents-inc--desktop-plugins-tauri": {
+  "repo": "agents-inc/skills",
+  "path": "dist/plugins/desktop-plugins-tauri/skills/desktop-plugins-tauri",
+  "commit": "845a1f2833eedc494bb82e3172710c06cab547a1",
+  "kitCommit": "845a1f2833eedc494bb82e3172710c06cab547a1"
+ },
+ "agents-inc--desktop-multiwindow-tauri": {
+  "repo": "agents-inc/skills",
+  "path": "dist/plugins/desktop-multiwindow-tauri/skills/desktop-multiwindow-tauri",
+  "commit": "845a1f2833eedc494bb82e3172710c06cab547a1",
+  "kitCommit": "845a1f2833eedc494bb82e3172710c06cab547a1"
+ },
+ "agents-inc--desktop-security-tauri": {
+  "repo": "agents-inc/skills",
+  "path": "dist/plugins/desktop-security-tauri/skills/desktop-security-tauri",
+  "commit": "845a1f2833eedc494bb82e3172710c06cab547a1",
+  "kitCommit": "845a1f2833eedc494bb82e3172710c06cab547a1"
+ },
+ "agents-inc--desktop-packaging-tauri": {
+  "repo": "agents-inc/skills",
+  "path": "dist/plugins/desktop-packaging-tauri/skills/desktop-packaging-tauri",
+  "commit": "845a1f2833eedc494bb82e3172710c06cab547a1",
+  "kitCommit": "845a1f2833eedc494bb82e3172710c06cab547a1"
+ },
+ "agents-inc--desktop-framework-electron": {
+  "repo": "agents-inc/skills",
+  "path": "dist/plugins/desktop-framework-electron/skills/desktop-framework-electron",
+  "commit": "845a1f2833eedc494bb82e3172710c06cab547a1",
+  "kitCommit": "845a1f2833eedc494bb82e3172710c06cab547a1"
+ },
+ "agents-inc--desktop-ui-electron": {
+  "repo": "agents-inc/skills",
+  "path": "dist/plugins/desktop-ui-electron/skills/desktop-ui-electron",
+  "commit": "845a1f2833eedc494bb82e3172710c06cab547a1",
+  "kitCommit": "845a1f2833eedc494bb82e3172710c06cab547a1"
+ },
+ "agents-inc--desktop-storage-electron": {
+  "repo": "agents-inc/skills",
+  "path": "dist/plugins/desktop-storage-electron/skills/desktop-storage-electron",
+  "commit": "845a1f2833eedc494bb82e3172710c06cab547a1",
+  "kitCommit": "845a1f2833eedc494bb82e3172710c06cab547a1"
+ },
+ "agents-inc--desktop-security-electron": {
+  "repo": "agents-inc/skills",
+  "path": "dist/plugins/desktop-security-electron/skills/desktop-security-electron",
+  "commit": "845a1f2833eedc494bb82e3172710c06cab547a1",
+  "kitCommit": "845a1f2833eedc494bb82e3172710c06cab547a1"
+ },
+ "agents-inc--desktop-testing-electron": {
+  "repo": "agents-inc/skills",
+  "path": "dist/plugins/desktop-testing-electron/skills/desktop-testing-electron",
+  "commit": "845a1f2833eedc494bb82e3172710c06cab547a1",
+  "kitCommit": "845a1f2833eedc494bb82e3172710c06cab547a1"
+ },
+ "agents-inc--desktop-packaging-electron-forge": {
+  "repo": "agents-inc/skills",
+  "path": "dist/plugins/desktop-packaging-electron-forge/skills/desktop-packaging-electron-forge",
+  "commit": "845a1f2833eedc494bb82e3172710c06cab547a1",
+  "kitCommit": "845a1f2833eedc494bb82e3172710c06cab547a1"
+ },
+ "agents-inc--desktop-updates-electron-updater": {
+  "repo": "agents-inc/skills",
+  "path": "dist/plugins/desktop-updates-electron-updater/skills/desktop-updates-electron-updater",
+  "commit": "845a1f2833eedc494bb82e3172710c06cab547a1",
+  "kitCommit": "845a1f2833eedc494bb82e3172710c06cab547a1"
+ },
+ "microsoft--winapp-ui-automation": {
+  "repo": "microsoft/winappCli",
+  "path": "plugins/winapp/skills/winapp-ui-automation",
+  "commit": "404b34813b870b20ea324b0376905bbb385270d3",
+  "kitCommit": "404b34813b870b20ea324b0376905bbb385270d3"
+ },
+ "microsoft--winapp-identity": {
+  "repo": "microsoft/winappCli",
+  "path": "plugins/winapp/skills/winapp-identity",
+  "commit": "404b34813b870b20ea324b0376905bbb385270d3",
+  "kitCommit": "404b34813b870b20ea324b0376905bbb385270d3"
+ },
+ "microsoft--winapp-package": {
+  "repo": "microsoft/winappCli",
+  "path": "plugins/winapp/skills/winapp-package",
+  "commit": "404b34813b870b20ea324b0376905bbb385270d3",
+  "kitCommit": "404b34813b870b20ea324b0376905bbb385270d3"
+ },
+ "microsoft--winapp-signing": {
+  "repo": "microsoft/winappCli",
+  "path": "plugins/winapp/skills/winapp-signing",
+  "commit": "404b34813b870b20ea324b0376905bbb385270d3",
+  "kitCommit": "404b34813b870b20ea324b0376905bbb385270d3"
+ },
+ "microsoft--winui-design": {
+  "repo": "microsoft/winappCli",
+  "path": "plugins/winui/agent-plugin/skills/winui-design",
+  "commit": "404b34813b870b20ea324b0376905bbb385270d3",
+  "kitCommit": "404b34813b870b20ea324b0376905bbb385270d3"
+ },
+ "microsoft--winui-dev-workflow": {
+  "repo": "microsoft/winappCli",
+  "path": "plugins/winui/agent-plugin/skills/winui-dev-workflow",
+  "commit": "404b34813b870b20ea324b0376905bbb385270d3",
+  "kitCommit": "404b34813b870b20ea324b0376905bbb385270d3"
+ },
+ "daveebbelaar--windows-design": {
+  "repo": "daveebbelaar/bawa",
+  "path": "skills/design/windows-design",
+  "commit": "54bb09a19cad751ed7e217477e81d5c7660221bd",
+  "kitCommit": "54bb09a19cad751ed7e217477e81d5c7660221bd"
+ },
+ "expo--eas-workflows": {
+  "repo": "expo/skills",
+  "path": "plugins/expo/skills/eas-workflows",
+  "commit": "759923e0f388dbdab41d014a47fbf87a74bf6621",
+  "kitCommit": "759923e0f388dbdab41d014a47fbf87a74bf6621"
+ },
+ "expo--expo-upgrade": {
+  "repo": "expo/skills",
+  "path": "plugins/expo/skills/expo-upgrade",
+  "commit": "759923e0f388dbdab41d014a47fbf87a74bf6621",
+  "kitCommit": "759923e0f388dbdab41d014a47fbf87a74bf6621"
+ },
+ "agents-inc--mobile-storage-sqlite-powersync": {
+  "repo": "agents-inc/skills",
+  "path": "dist/plugins/mobile-storage-sqlite-powersync/skills/mobile-storage-sqlite-powersync",
+  "commit": "845a1f2833eedc494bb82e3172710c06cab547a1",
+  "kitCommit": "845a1f2833eedc494bb82e3172710c06cab547a1"
+ },
+ "agents-inc--mobile-notifications-push": {
+  "repo": "agents-inc/skills",
+  "path": "dist/plugins/mobile-notifications-push/skills/mobile-notifications-push",
+  "commit": "845a1f2833eedc494bb82e3172710c06cab547a1",
+  "kitCommit": "845a1f2833eedc494bb82e3172710c06cab547a1"
+ },
+ "agents-inc--mobile-deep-linking-app-links": {
+  "repo": "agents-inc/skills",
+  "path": "dist/plugins/mobile-deep-linking-app-links/skills/mobile-deep-linking-app-links",
+  "commit": "845a1f2833eedc494bb82e3172710c06cab547a1",
+  "kitCommit": "845a1f2833eedc494bb82e3172710c06cab547a1"
+ },
+ "agents-inc--mobile-security-react-native": {
+  "repo": "agents-inc/skills",
+  "path": "dist/plugins/mobile-security-react-native/skills/mobile-security-react-native",
+  "commit": "845a1f2833eedc494bb82e3172710c06cab547a1",
+  "kitCommit": "845a1f2833eedc494bb82e3172710c06cab547a1"
+ },
+ "ceorkm--app-store-screenshots": {
+  "repo": "ceorkm/aso-shots",
+  "path": "skills/app-store-screenshots",
+  "commit": "1856b909bc8a521a80a98d50d44415b2eb28a12f",
+  "kitCommit": "1856b909bc8a521a80a98d50d44415b2eb28a12f"
  }
 }

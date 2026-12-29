@@ -4,7 +4,7 @@
 
 A small studio of Claude Code agents. You give an idea in one sentence. The team finds out what the idea needs, shows you, builds it in steps you can see or play, and checks it. You say yes, no, or what you dislike.
 
-**67 agents, 250 ready-made skills on 33 shelves, 5 skills of our own.** Installed once, it works in every project.
+**84 agents, 278 ready-made skills on 34 shelves, 5 skills of our own.** Installed once, it works in every project.
 
 ## Start
 
@@ -55,11 +55,19 @@ YOU  (idea, yes, no)
     │   ├── Quality    web-tester, web-performance
     │   └── Release    web-publisher, web-seo, web-growth, web-community, web-video
     │
-    └── MOBILE STUDIO, for iPhone and Android apps (8)
-        ├── Design     mobile-ui-designer
-        ├── Code       mobile-developer, mobile-native-developer, mobile-payments
-        ├── Quality    mobile-tester, mobile-performance
-        └── Release    mobile-publisher, mobile-growth
+    ├── MOBILE STUDIO, for iPhone and Android apps (13)
+    │   ├── Design     mobile-ux-designer, mobile-ui-designer, mobile-artist-2d, mobile-motion
+    │   ├── Code       mobile-platform-engineer, mobile-developer, mobile-data,
+    │   │              mobile-native-developer, mobile-payments
+    │   ├── Quality    mobile-tester, mobile-performance
+    │   └── Release    mobile-publisher, mobile-growth
+    │
+    └── DESKTOP STUDIO, for programs on Windows, macOS and Linux (12)
+        ├── Design     desktop-ux-designer, desktop-ui-designer, desktop-artist-2d
+        ├── Code       desktop-platform-engineer, desktop-developer, desktop-data,
+        │              desktop-native-developer, desktop-payments
+        ├── Quality    desktop-tester, desktop-performance
+        └── Release    desktop-publisher, desktop-growth
 ```
 
 ### Core
@@ -140,8 +148,13 @@ YOU  (idea, yes, no)
 
 | Agent | For |
 | - | - |
+| `mobile-ux-designer` | screens, first start, permissions, notifications |
 | `mobile-ui-designer` | screens that feel native |
+| `mobile-artist-2d` | app icon, pictures of the stores |
+| `mobile-motion` | gestures and movement |
+| `mobile-platform-engineer` | set-up, builds, newer Expo |
 | `mobile-developer` | the app itself, with Expo |
+| `mobile-data` | storage, without network, sync |
 | `mobile-native-developer` | Bluetooth, own devices, widgets, sensors |
 | `mobile-payments` | subscriptions and purchases through the stores |
 | `mobile-tester` | flows, interruptions, no network |
@@ -149,9 +162,26 @@ YOU  (idea, yes, no)
 | `mobile-publisher` | App Store and Google Play |
 | `mobile-growth` | why people stay or leave, store search |
 
-Direction, flows, words, drawings, server and tables come from the web studio.
+### Desktop studio
 
-All studios are installed together, and one project may use both: a game that needs a site gets the web studio for the site. The lead opens only the agents a job needs, and builds a small site itself.
+| Agent | For |
+| - | - |
+| `desktop-ux-designer` | windows, commands, menus, shortcuts |
+| `desktop-ui-designer` | windows that feel like a program |
+| `desktop-artist-2d` | program icon in all sizes, tray, file types |
+| `desktop-platform-engineer` | set-up, builds for Windows, macOS, Linux |
+| `desktop-developer` | the program itself, with Tauri or Electron |
+| `desktop-data` | files, own formats, backup, sync |
+| `desktop-native-developer` | tray, global shortcuts, devices, pure Windows |
+| `desktop-payments` | licence keys, trial, Microsoft Store |
+| `desktop-tester` | real clicks, files, update, removing |
+| `desktop-performance` | start, memory, quiet when idle, size |
+| `desktop-publisher` | installer, signature, stores, updates |
+| `desktop-growth` | first ten minutes, crashes, versions in use |
+
+What is the same everywhere comes from the web studio: direction, words, 3D, server, tables, AI, films.
+
+All studios are installed together, and one project may use several: a game that needs a site gets the web studio for the site. The lead opens only the agents a job needs, and builds a small site itself.
 
 Without a studio for a field, electronics for example, the lead works itself, with the core and the shelves.
 
@@ -175,7 +205,7 @@ Agents do not see each other or your conversation. The lead gives each one a bri
 | Folder or file | What is in it |
 | - | - |
 | `brain.md` | rules of the lead |
-| `agents/core`, `agents/game`, `agents/web`, `agents/mobile` | one file per agent |
+| `agents/core`, `agents/game`, `agents/web`, `agents/mobile`, `agents/desktop` | one file per agent |
 | `skills/` | our own five: `kickoff`, `studio`, and the shared rules of the agents |
 | `library/` | ready-made skills of others. A shelf (`<field>.md`) lists what fits a field |
 | `system/` | helpers: updates of skills, status line, web scan, opening Krita and Blender, connecting one project to a service |
@@ -191,9 +221,9 @@ State of 26 December 2026. Each agent of the core and the game studio had one or
 
 - All of them passed, `defender`, added on the same day, included.
 - 15 agents of the core were compared with plain Claude: 5 were better (`architect`, `lawyer`, `market-strategist`, `naming-strategist`, `research-practice`), 10 equal, mostly at two to four times the cost. The game studio was not compared.
-- The web studio, written on 29 December 2026, has not been examined yet.
+- The web, mobile and desktop studios, written on 29 December 2026, have not been examined yet.
 - So small, clear jobs are better done by the lead alone. Agents are for long work, special programs, and a second pair of eyes.
 
 ## Whose work
 
-The agents are our own texts, written after reading the large open collections. Of the 250 skills 234 are unchanged copies and 16 were changed by us. Each folder belongs to its author and keeps its licence; the few without a licence file are named by the check and in `library/SOURCES.md`.
+The agents are our own texts, written after reading the large open collections. Of the 278 skills 261 are unchanged copies and 17 were changed by us. Each folder belongs to its author and keeps its licence; the few without a licence file are named by the check and in `library/SOURCES.md`.

@@ -240,6 +240,33 @@ The ten rows just above `anthropics--frontend-design` came from design-skills-ki
 | callstackincubator--react-native-testing | callstackincubator/agent-skills | plugins/vendored/.agents/skills/react-native-testing |
 | tovimx--maestro-mobile-testing | tovimx/maestro-mobile-testing-skill | . |
 | alirezarezvani--mobile-release | alirezarezvani/claude-skills | engineering/mobile-release/skills/mobile-release |
+| agents-inc--desktop-framework-tauri | agents-inc/skills | dist/plugins/desktop-framework-tauri/skills/desktop-framework-tauri |
+| agents-inc--desktop-backend-tauri | agents-inc/skills | dist/plugins/desktop-backend-tauri/skills/desktop-backend-tauri |
+| agents-inc--desktop-plugins-tauri | agents-inc/skills | dist/plugins/desktop-plugins-tauri/skills/desktop-plugins-tauri |
+| agents-inc--desktop-multiwindow-tauri | agents-inc/skills | dist/plugins/desktop-multiwindow-tauri/skills/desktop-multiwindow-tauri |
+| agents-inc--desktop-security-tauri | agents-inc/skills | dist/plugins/desktop-security-tauri/skills/desktop-security-tauri |
+| agents-inc--desktop-packaging-tauri | agents-inc/skills | dist/plugins/desktop-packaging-tauri/skills/desktop-packaging-tauri |
+| agents-inc--desktop-framework-electron | agents-inc/skills | dist/plugins/desktop-framework-electron/skills/desktop-framework-electron |
+| agents-inc--desktop-ui-electron | agents-inc/skills | dist/plugins/desktop-ui-electron/skills/desktop-ui-electron |
+| agents-inc--desktop-storage-electron | agents-inc/skills | dist/plugins/desktop-storage-electron/skills/desktop-storage-electron |
+| agents-inc--desktop-security-electron | agents-inc/skills | dist/plugins/desktop-security-electron/skills/desktop-security-electron |
+| agents-inc--desktop-testing-electron | agents-inc/skills | dist/plugins/desktop-testing-electron/skills/desktop-testing-electron |
+| agents-inc--desktop-packaging-electron-forge | agents-inc/skills | dist/plugins/desktop-packaging-electron-forge/skills/desktop-packaging-electron-forge |
+| agents-inc--desktop-updates-electron-updater | agents-inc/skills | dist/plugins/desktop-updates-electron-updater/skills/desktop-updates-electron-updater |
+| microsoft--winapp-ui-automation | microsoft/winappCli | plugins/winapp/skills/winapp-ui-automation |
+| microsoft--winapp-identity | microsoft/winappCli | plugins/winapp/skills/winapp-identity |
+| microsoft--winapp-package | microsoft/winappCli | plugins/winapp/skills/winapp-package |
+| microsoft--winapp-signing | microsoft/winappCli | plugins/winapp/skills/winapp-signing |
+| microsoft--winui-design | microsoft/winappCli | plugins/winui/agent-plugin/skills/winui-design |
+| microsoft--winui-dev-workflow | microsoft/winappCli | plugins/winui/agent-plugin/skills/winui-dev-workflow |
+| daveebbelaar--windows-design | daveebbelaar/bawa | skills/design/windows-design |
+| expo--eas-workflows | expo/skills | plugins/expo/skills/eas-workflows |
+| expo--expo-upgrade | expo/skills | plugins/expo/skills/expo-upgrade |
+| agents-inc--mobile-storage-sqlite-powersync | agents-inc/skills | dist/plugins/mobile-storage-sqlite-powersync/skills/mobile-storage-sqlite-powersync |
+| agents-inc--mobile-notifications-push | agents-inc/skills | dist/plugins/mobile-notifications-push/skills/mobile-notifications-push |
+| agents-inc--mobile-deep-linking-app-links | agents-inc/skills | dist/plugins/mobile-deep-linking-app-links/skills/mobile-deep-linking-app-links |
+| agents-inc--mobile-security-react-native | agents-inc/skills | dist/plugins/mobile-security-react-native/skills/mobile-security-react-native |
+| ceorkm--app-store-screenshots | ceorkm/aso-shots | skills/app-store-screenshots |
 
 ## Shortened by us
 
@@ -269,3 +296,9 @@ Texts of agents, turned into skills on 29 December 2026 for the web studio (both
 Skills of WordPress are GPL-2.0-or-later: their folders keep that licence. The skills of Shopify were not taken: no licence file in that repository, and they send usage data unless switched off.
 
 `astrolicious--astro` says "license: MIT" in the skill itself, its repository has no licence file.
+
+Desktop studio, 29 December 2026. The program of Microsoft that the `microsoft--winapp-*` skills use sends anonymous usage data unless `WINAPP_CLI_TELEMETRY_OPTOUT=1` is set: the agents set it. `daveebbelaar--windows-design` names other skills of its collection (`design-system`, `layout-grid`, `ux-design`) that were not taken.
+
+Put together from two files on 29 December 2026 (CC BY 4.0, no entry in `sources.json`):
+
+- `owasp--mobile-code-review`: OWASP/secure-agent-playbook, `plugins/code-security-skills`, `skills/mobile-code-review/SKILL.md` and `plays/mobile-code-review.md`, commit 65d4efd2cd0b081d52101e9708792b944e4ddebb

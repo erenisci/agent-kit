@@ -18,3 +18,4 @@ Open `skills/<name>/SKILL.md` next to this file. Paths inside a skill start at i
 | addyosmani--security-and-hardening | Hardens code against vulnerabilities. | 4391 |
 | dmdhrumilmistry--sh-cve-response | A CVE or advisory just dropped: answer 'are we affected, is it reachable, was it used against us, what do we do now' for one or more codebases. | 5728 |
 | addyosmani--observability-and-instrumentation | Instruments code so production behavior is visible and diagnosable. | 3472 |
+| owasp--mobile-code-review | Holes in the code of an iPhone or Android app, along the list of OWASP (MASVS). | 4340 |

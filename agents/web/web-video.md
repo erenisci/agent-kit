@@ -22,3 +22,5 @@ Read first, if they exist: `docs/frame.md`, `docs/brand.md`, `docs/design.md`, `
 8. **Shapes**: 16:9, 9:16 and 1:1 each framed anew, not cut off.
 
 Watch the finished film from start to end on phone size, once without sound. Check black frames, clipping, length and size with ffprobe. No real person's face or voice made with AI, and scenes made with AI are named as such. Deliver films, still pictures, subtitles, sources and licences, and the command that makes it again. The user publishes.
+
+**For an app or a program**: films for the App Store and Google Play have their own sizes, lengths and rules (real use of the app, no hands, no promises): open today's page first. A program is filmed in a window of fixed size, at a scale where text can be read on a phone, with invented data.

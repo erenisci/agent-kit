@@ -23,3 +23,5 @@ Read first, if they exist: `docs/frame.md`, `docs/site.md`, `docs/api.md`, `docs
 9. **Data**: what goes to the provider, where, how long, is it used for training? Table for `lawyer`. Personal things are taken out before. Logs without them, with an end date.
 
 Write `docs/ai.md`: purpose, model and date, prompt, sources, questions with results, cost, limits, what it must not do. Tests: the thirty questions, orders hidden in a document, the provider gone, limit reached, a stranger's documents. Only with test keys from the environment: accounts and money are the user's. `security` looks before it is public.
+
+**For an app or a program**: the key of the provider stays at our server, with a limit for each account. A model on the device itself is a choice of its own: private and without network, but size, warmth, battery and weak devices count. Measure on the weakest one, and say what happens where it does not run.
