@@ -1,0 +1,1123 @@
+{
+ "2meterscale--translation": {
+  "repo": "2MeterScale/translation-craft",
+  "path": "skills/translation",
+  "commit": "86d943268691734fd13820042747037dfc464350",
+  "kitCommit": "86d943268691734fd13820042747037dfc464350"
+ },
+ "2meterscale--translation-drafting": {
+  "repo": "2MeterScale/translation-craft",
+  "path": "skills/translation-drafting",
+  "commit": "86d943268691734fd13820042747037dfc464350",
+  "kitCommit": "86d943268691734fd13820042747037dfc464350"
+ },
+ "2meterscale--translation-prose": {
+  "repo": "2MeterScale/translation-craft",
+  "path": "skills/translation-prose",
+  "commit": "86d943268691734fd13820042747037dfc464350",
+  "kitCommit": "86d943268691734fd13820042747037dfc464350"
+ },
+ "2meterscale--translation-reading": {
+  "repo": "2MeterScale/translation-craft",
+  "path": "skills/translation-reading",
+  "commit": "86d943268691734fd13820042747037dfc464350",
+  "kitCommit": "86d943268691734fd13820042747037dfc464350"
+ },
+ "2meterscale--translation-review": {
+  "repo": "2MeterScale/translation-craft",
+  "path": "skills/translation-review",
+  "commit": "86d943268691734fd13820042747037dfc464350",
+  "kitCommit": "86d943268691734fd13820042747037dfc464350"
+ },
+ "2meterscale--translation-revision": {
+  "repo": "2MeterScale/translation-craft",
+  "path": "skills/translation-revision",
+  "commit": "86d943268691734fd13820042747037dfc464350",
+  "kitCommit": "86d943268691734fd13820042747037dfc464350"
+ },
+ "2meterscale--translation-structured-docs": {
+  "repo": "2MeterScale/translation-craft",
+  "path": "skills/translation-structured-docs",
+  "commit": "86d943268691734fd13820042747037dfc464350",
+  "kitCommit": "86d943268691734fd13820042747037dfc464350"
+ },
+ "2meterscale--translation-terms": {
+  "repo": "2MeterScale/translation-craft",
+  "path": "skills/translation-terms",
+  "commit": "86d943268691734fd13820042747037dfc464350",
+  "kitCommit": "86d943268691734fd13820042747037dfc464350"
+ },
+ "2meterscale--translation-ui-strings": {
+  "repo": "2MeterScale/translation-craft",
+  "path": "skills/translation-ui-strings",
+  "commit": "86d943268691734fd13820042747037dfc464350",
+  "kitCommit": "86d943268691734fd13820042747037dfc464350"
+ },
+ "2meterscale--translation-voice": {
+  "repo": "2MeterScale/translation-craft",
+  "path": "skills/translation-voice",
+  "commit": "86d943268691734fd13820042747037dfc464350",
+  "kitCommit": "86d943268691734fd13820042747037dfc464350"
+ },
+ "addyosmani--accessibility-engineering": {
+  "repo": "addyosmani/agent-skills",
+  "path": "skills/accessibility-engineering",
+  "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+  "kitCommit": "702dac3bb2282d8c88c003acb15070e21331cd08"
+ },
+ "addyosmani--api-and-interface-design": {
+  "repo": "addyosmani/agent-skills",
+  "path": "skills/api-and-interface-design",
+  "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+  "kitCommit": "702dac3bb2282d8c88c003acb15070e21331cd08"
+ },
+ "addyosmani--browser-testing-with-devtools": {
+  "repo": "addyosmani/agent-skills",
+  "path": "skills/browser-testing-with-devtools",
+  "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+  "kitCommit": "702dac3bb2282d8c88c003acb15070e21331cd08"
+ },
+ "addyosmani--ci-cd-and-automation": {
+  "repo": "addyosmani/agent-skills",
+  "path": "skills/ci-cd-and-automation",
+  "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+  "kitCommit": "702dac3bb2282d8c88c003acb15070e21331cd08"
+ },
+ "addyosmani--deprecation-and-migration": {
+  "repo": "addyosmani/agent-skills",
+  "path": "skills/deprecation-and-migration",
+  "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+  "kitCommit": "702dac3bb2282d8c88c003acb15070e21331cd08"
+ },
+ "addyosmani--documentation-and-adrs": {
+  "repo": "addyosmani/agent-skills",
+  "path": "skills/documentation-and-adrs",
+  "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+  "kitCommit": "702dac3bb2282d8c88c003acb15070e21331cd08"
+ },
+ "addyosmani--observability-and-instrumentation": {
+  "repo": "addyosmani/agent-skills",
+  "path": "skills/observability-and-instrumentation",
+  "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+  "kitCommit": "702dac3bb2282d8c88c003acb15070e21331cd08"
+ },
+ "addyosmani--performance-optimization": {
+  "repo": "addyosmani/agent-skills",
+  "path": "skills/performance-optimization",
+  "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+  "kitCommit": "702dac3bb2282d8c88c003acb15070e21331cd08"
+ },
+ "addyosmani--security-and-hardening": {
+  "repo": "addyosmani/agent-skills",
+  "path": "skills/security-and-hardening",
+  "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+  "kitCommit": "702dac3bb2282d8c88c003acb15070e21331cd08"
+ },
+ "addyosmani--spec-driven-development": {
+  "repo": "addyosmani/agent-skills",
+  "path": "skills/spec-driven-development",
+  "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+  "kitCommit": "702dac3bb2282d8c88c003acb15070e21331cd08"
+ },
+ "affaan-m--dart-flutter-patterns": {
+  "repo": "affaan-m/ECC",
+  "path": "skills/dart-flutter-patterns",
+  "commit": "88e768f5966094ce7ee163d205ce61c0a566ae31",
+  "kitCommit": "88e768f5966094ce7ee163d205ce61c0a566ae31"
+ },
+ "affaan-m--mle-workflow": {
+  "repo": "affaan-m/ECC",
+  "path": "skills/mle-workflow",
+  "commit": "88e768f5966094ce7ee163d205ce61c0a566ae31",
+  "kitCommit": "88e768f5966094ce7ee163d205ce61c0a566ae31"
+ },
+ "agamm--owasp-security": {
+  "repo": "agamm/claude-code-owasp",
+  "path": ".claude/skills/owasp-security",
+  "commit": "1ae29cb22518560e3625d77f2ae64f61647d9201",
+  "kitCommit": "1ae29cb22518560e3625d77f2ae64f61647d9201"
+ },
+ "alexex1993--atmega328p-nano": {
+  "repo": "alexex1993/mcu-skills",
+  "path": "skills/avr/atmega328p-nano",
+  "commit": "816967f30a7dbdf4759ad585b822eda3575f720c",
+  "kitCommit": "816967f30a7dbdf4759ad585b822eda3575f720c"
+ },
+ "alexex1993--esp32-wroom-38pin": {
+  "repo": "alexex1993/mcu-skills",
+  "path": "skills/esp32/esp32-wroom-38pin",
+  "commit": "816967f30a7dbdf4759ad585b822eda3575f720c",
+  "kitCommit": "816967f30a7dbdf4759ad585b822eda3575f720c"
+ },
+ "alexex1993--rp2040-pico": {
+  "repo": "alexex1993/mcu-skills",
+  "path": "skills/rp2/rp2040-pico",
+  "commit": "816967f30a7dbdf4759ad585b822eda3575f720c",
+  "kitCommit": "816967f30a7dbdf4759ad585b822eda3575f720c"
+ },
+ "alexex1993--stm32f411-blackpill": {
+  "repo": "alexex1993/mcu-skills",
+  "path": "skills/stm32/stm32f411-blackpill",
+  "commit": "816967f30a7dbdf4759ad585b822eda3575f720c",
+  "kitCommit": "816967f30a7dbdf4759ad585b822eda3575f720c"
+ },
+ "anthropics--frontend-design": {
+  "repo": "anthropics/skills",
+  "path": "skills/frontend-design",
+  "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+  "kitCommit": "719bc4d770751e89b8937629f83a2f87bcdef070"
+ },
+ "anthropics--mcp-builder": {
+  "repo": "anthropics/skills",
+  "path": "skills/mcp-builder",
+  "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+  "kitCommit": "719bc4d770751e89b8937629f83a2f87bcdef070"
+ },
+ "anthropics--skill-creator": {
+  "repo": "anthropics/skills",
+  "path": "skills/skill-creator",
+  "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+  "kitCommit": "719bc4d770751e89b8937629f83a2f87bcdef070"
+ },
+ "anthropics--webapp-testing": {
+  "repo": "anthropics/skills",
+  "path": "skills/webapp-testing",
+  "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+  "kitCommit": "719bc4d770751e89b8937629f83a2f87bcdef070"
+ },
+ "arnabbagxd--brand-guidelines": {
+  "repo": "arnabbagxd/Brand-building-skills",
+  "path": "skills/brand-guidelines",
+  "commit": "4a0a8b5b7a0f64bf0fc551978a18a591670a5223",
+  "kitCommit": "4a0a8b5b7a0f64bf0fc551978a18a591670a5223"
+ },
+ "arnabbagxd--brand-identity": {
+  "repo": "arnabbagxd/Brand-building-skills",
+  "path": "skills/brand-identity",
+  "commit": "4a0a8b5b7a0f64bf0fc551978a18a591670a5223",
+  "kitCommit": "4a0a8b5b7a0f64bf0fc551978a18a591670a5223"
+ },
+ "arnabbagxd--brand-strategy": {
+  "repo": "arnabbagxd/Brand-building-skills",
+  "path": "skills/brand-strategy",
+  "commit": "4a0a8b5b7a0f64bf0fc551978a18a591670a5223",
+  "kitCommit": "4a0a8b5b7a0f64bf0fc551978a18a591670a5223"
+ },
+ "arnabbagxd--brand-voice": {
+  "repo": "arnabbagxd/Brand-building-skills",
+  "path": "skills/brand-voice",
+  "commit": "4a0a8b5b7a0f64bf0fc551978a18a591670a5223",
+  "kitCommit": "4a0a8b5b7a0f64bf0fc551978a18a591670a5223"
+ },
+ "axoineo--apple-style-web": {
+  "repo": "Axoineo/apple-style-web",
+  "path": "plugins/apple-style-web/skills/apple-style-web",
+  "commit": "0cfb7db55d6624df6271cf83241a2bc68e7faba6",
+  "kitCommit": "0cfb7db55d6624df6271cf83241a2bc68e7faba6"
+ },
+ "basitalisandhu--docs-truth-check": {
+  "repo": "basitalisandhu/repo-engineering-skills",
+  "path": "plugins/repo-engineering/skills/docs-truth-check",
+  "commit": "3a8505f3bf1a22395bfb31f3220c1ab6f4ed6406",
+  "kitCommit": "3a8505f3bf1a22395bfb31f3220c1ab6f4ed6406"
+ },
+ "basitalisandhu--release-notes-verifier": {
+  "repo": "basitalisandhu/repo-engineering-skills",
+  "path": "plugins/repo-engineering/skills/release-notes-verifier",
+  "commit": "3a8505f3bf1a22395bfb31f3220c1ab6f4ed6406",
+  "kitCommit": "3a8505f3bf1a22395bfb31f3220c1ab6f4ed6406"
+ },
+ "basitalisandhu--untested-entry-points": {
+  "repo": "basitalisandhu/repo-engineering-skills",
+  "path": "plugins/repo-engineering/skills/untested-entry-points",
+  "commit": "3a8505f3bf1a22395bfb31f3220c1ab6f4ed6406",
+  "kitCommit": "3a8505f3bf1a22395bfb31f3220c1ab6f4ed6406"
+ },
+ "cloudai-x--threejs-fundamentals": {
+  "repo": "CloudAI-X/threejs-skills",
+  "path": "skills/threejs-fundamentals",
+  "commit": "0e181866f095b5f06d005133876e926515390d95",
+  "kitCommit": "0e181866f095b5f06d005133876e926515390d95"
+ },
+ "cloudai-x--threejs-performance": {
+  "repo": "CloudAI-X/threejs-skills",
+  "path": "skills/threejs-performance",
+  "commit": "0e181866f095b5f06d005133876e926515390d95",
+  "kitCommit": "0e181866f095b5f06d005133876e926515390d95"
+ },
+ "cloudai-x--threejs-react-three-fiber": {
+  "repo": "CloudAI-X/threejs-skills",
+  "path": "skills/threejs-react-three-fiber",
+  "commit": "0e181866f095b5f06d005133876e926515390d95",
+  "kitCommit": "0e181866f095b5f06d005133876e926515390d95"
+ },
+ "cloudai-x--threejs-shaders": {
+  "repo": "CloudAI-X/threejs-skills",
+  "path": "skills/threejs-shaders",
+  "commit": "0e181866f095b5f06d005133876e926515390d95",
+  "kitCommit": "0e181866f095b5f06d005133876e926515390d95"
+ },
+ "coreyhaines31--ad-creative": {
+  "repo": "coreyhaines31/marketingskills",
+  "path": "skills/ad-creative",
+  "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+  "kitCommit": "52e78c716af775e50b80f72025413872aa0b09b5"
+ },
+ "coreyhaines31--ai-seo": {
+  "repo": "coreyhaines31/marketingskills",
+  "path": "skills/ai-seo",
+  "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+  "kitCommit": "52e78c716af775e50b80f72025413872aa0b09b5"
+ },
+ "coreyhaines31--aso": {
+  "repo": "coreyhaines31/marketingskills",
+  "path": "skills/aso",
+  "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+  "kitCommit": "52e78c716af775e50b80f72025413872aa0b09b5"
+ },
+ "coreyhaines31--community-marketing": {
+  "repo": "coreyhaines31/marketingskills",
+  "path": "skills/community-marketing",
+  "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+  "kitCommit": "52e78c716af775e50b80f72025413872aa0b09b5"
+ },
+ "coreyhaines31--copywriting": {
+  "repo": "coreyhaines31/marketingskills",
+  "path": "skills/copywriting",
+  "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+  "kitCommit": "52e78c716af775e50b80f72025413872aa0b09b5"
+ },
+ "coreyhaines31--launch": {
+  "repo": "coreyhaines31/marketingskills",
+  "path": "skills/launch",
+  "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+  "kitCommit": "52e78c716af775e50b80f72025413872aa0b09b5"
+ },
+ "coreyhaines31--pricing": {
+  "repo": "coreyhaines31/marketingskills",
+  "path": "skills/pricing",
+  "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+  "kitCommit": "52e78c716af775e50b80f72025413872aa0b09b5"
+ },
+ "coreyhaines31--product-marketing": {
+  "repo": "coreyhaines31/marketingskills",
+  "path": "skills/product-marketing",
+  "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+  "kitCommit": "52e78c716af775e50b80f72025413872aa0b09b5"
+ },
+ "coreyhaines31--seo-audit": {
+  "repo": "coreyhaines31/marketingskills",
+  "path": "skills/seo-audit",
+  "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+  "kitCommit": "52e78c716af775e50b80f72025413872aa0b09b5"
+ },
+ "coreyhaines31--video": {
+  "repo": "coreyhaines31/marketingskills",
+  "path": "skills/video",
+  "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+  "kitCommit": "52e78c716af775e50b80f72025413872aa0b09b5"
+ },
+ "davila7--docker-expert": {
+  "repo": "davila7/claude-code-templates",
+  "path": "cli-tool/components/skills/development/docker-expert",
+  "commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
+  "kitCommit": "2d26f609423074c07bcc5efa5c67e76a331f93de"
+ },
+ "davila7--electron-development": {
+  "repo": "davila7/claude-code-templates",
+  "path": "cli-tool/components/skills/web-development/electron-development",
+  "commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
+  "kitCommit": "2d26f609423074c07bcc5efa5c67e76a331f93de"
+ },
+ "davila7--github-actions-templates": {
+  "repo": "davila7/claude-code-templates",
+  "path": "cli-tool/components/skills/workflow-automation/github-actions-templates",
+  "commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
+  "kitCommit": "2d26f609423074c07bcc5efa5c67e76a331f93de"
+ },
+ "davila7--jupyter-notebook": {
+  "repo": "davila7/claude-code-templates",
+  "path": "cli-tool/components/skills/development/jupyter-notebook",
+  "commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
+  "kitCommit": "2d26f609423074c07bcc5efa5c67e76a331f93de"
+ },
+ "davila7--matplotlib": {
+  "repo": "davila7/claude-code-templates",
+  "path": "cli-tool/components/skills/scientific/matplotlib",
+  "commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
+  "kitCommit": "2d26f609423074c07bcc5efa5c67e76a331f93de"
+ },
+ "davila7--multimodal-whisper": {
+  "repo": "davila7/claude-code-templates",
+  "path": "cli-tool/components/skills/ai-research/multimodal-whisper",
+  "commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
+  "kitCommit": "2d26f609423074c07bcc5efa5c67e76a331f93de"
+ },
+ "davila7--statistical-analysis": {
+  "repo": "davila7/claude-code-templates",
+  "path": "cli-tool/components/skills/scientific/statistical-analysis",
+  "commit": "2d26f609423074c07bcc5efa5c67e76a331f93de",
+  "kitCommit": "2d26f609423074c07bcc5efa5c67e76a331f93de"
+ },
+ "devmartinese--awwwards-animations": {
+  "repo": "devmartinese/awwwards-animations-skill",
+  "path": ".",
+  "commit": "c92d00b1e09a510120f6d61957ab7cb10d82c14f",
+  "kitCommit": "c92d00b1e09a510120f6d61957ab7cb10d82c14f"
+ },
+ "dmdhrumilmistry--sh-attack-surface": {
+  "repo": "dmdhrumilmistry/indra",
+  "path": "skills/sh-attack-surface",
+  "commit": "ecdbf0c912642afd3ede5bffd03dd37253ee607a",
+  "kitCommit": "ecdbf0c912642afd3ede5bffd03dd37253ee607a"
+ },
+ "dmdhrumilmistry--sh-authz-matrix": {
+  "repo": "dmdhrumilmistry/indra",
+  "path": "skills/sh-authz-matrix",
+  "commit": "ecdbf0c912642afd3ede5bffd03dd37253ee607a",
+  "kitCommit": "ecdbf0c912642afd3ede5bffd03dd37253ee607a"
+ },
+ "dmdhrumilmistry--sh-cve-response": {
+  "repo": "dmdhrumilmistry/indra",
+  "path": "skills/sh-cve-response",
+  "commit": "ecdbf0c912642afd3ede5bffd03dd37253ee607a",
+  "kitCommit": "ecdbf0c912642afd3ede5bffd03dd37253ee607a"
+ },
+ "dmdhrumilmistry--sh-dependency-audit": {
+  "repo": "dmdhrumilmistry/indra",
+  "path": "skills/sh-dependency-audit",
+  "commit": "ecdbf0c912642afd3ede5bffd03dd37253ee607a",
+  "kitCommit": "ecdbf0c912642afd3ede5bffd03dd37253ee607a"
+ },
+ "dmdhrumilmistry--sh-incident-response": {
+  "repo": "dmdhrumilmistry/indra",
+  "path": "skills/sh-incident-response",
+  "commit": "ecdbf0c912642afd3ede5bffd03dd37253ee607a",
+  "kitCommit": "ecdbf0c912642afd3ede5bffd03dd37253ee607a"
+ },
+ "dmdhrumilmistry--sh-kb-access-control": {
+  "repo": "dmdhrumilmistry/indra",
+  "path": "skills/sh-kb-access-control",
+  "commit": "ecdbf0c912642afd3ede5bffd03dd37253ee607a",
+  "kitCommit": "ecdbf0c912642afd3ede5bffd03dd37253ee607a"
+ },
+ "dmdhrumilmistry--sh-kb-auth": {
+  "repo": "dmdhrumilmistry/indra",
+  "path": "skills/sh-kb-auth",
+  "commit": "ecdbf0c912642afd3ede5bffd03dd37253ee607a",
+  "kitCommit": "ecdbf0c912642afd3ede5bffd03dd37253ee607a"
+ },
+ "dmdhrumilmistry--sh-kb-ci-cd": {
+  "repo": "dmdhrumilmistry/indra",
+  "path": "skills/sh-kb-ci-cd",
+  "commit": "ecdbf0c912642afd3ede5bffd03dd37253ee607a",
+  "kitCommit": "ecdbf0c912642afd3ede5bffd03dd37253ee607a"
+ },
+ "dmdhrumilmistry--sh-kb-prompt-injection": {
+  "repo": "dmdhrumilmistry/indra",
+  "path": "skills/sh-kb-prompt-injection",
+  "commit": "ecdbf0c912642afd3ede5bffd03dd37253ee607a",
+  "kitCommit": "ecdbf0c912642afd3ede5bffd03dd37253ee607a"
+ },
+ "dmdhrumilmistry--sh-kb-secrets": {
+  "repo": "dmdhrumilmistry/indra",
+  "path": "skills/sh-kb-secrets",
+  "commit": "ecdbf0c912642afd3ede5bffd03dd37253ee607a",
+  "kitCommit": "ecdbf0c912642afd3ede5bffd03dd37253ee607a"
+ },
+ "dmdhrumilmistry--sh-threat-model": {
+  "repo": "dmdhrumilmistry/indra",
+  "path": "skills/sh-threat-model",
+  "commit": "ecdbf0c912642afd3ede5bffd03dd37253ee607a",
+  "kitCommit": "ecdbf0c912642afd3ede5bffd03dd37253ee607a"
+ },
+ "efeketket--turkish-kvkk": {
+  "repo": "efeketket/Turkish-Legal-Skills",
+  "path": "skills/turkish-kvkk",
+  "commit": "95f511a0287a68a1ed82c7620fa4d0b7be931828",
+  "kitCommit": "95f511a0287a68a1ed82c7620fa4d0b7be931828"
+ },
+ "el4cteo--blender-skills": {
+  "repo": "EL4CTEO/blender-skills",
+  "path": "skills",
+  "commit": "04fbfe6f4e93a9c9df623144e4ba64e43645a58b",
+  "kitCommit": "04fbfe6f4e93a9c9df623144e4ba64e43645a58b"
+ },
+ "emilkowalski--emil-design-eng": {
+  "repo": "emilkowalski/skills",
+  "path": "skills/emil-design-eng",
+  "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+  "kitCommit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c"
+ },
+ "erkamyaman--unslop-anything": {
+  "repo": "erkamyaman/unslop-anything",
+  "path": "skills/unslop-anything",
+  "commit": "5c8aebe7aaebf969d330429d0495ee28d3b15683",
+  "kitCommit": "5c8aebe7aaebf969d330429d0495ee28d3b15683"
+ },
+ "full-stack-skills--esp32-debug": {
+  "repo": "full-stack-skills/firmware-skills",
+  "path": "skills/esp32-debug",
+  "commit": "1bac1a62ce39e5ba9d2fb3fc830647272b6a5750",
+  "kitCommit": "1bac1a62ce39e5ba9d2fb3fc830647272b6a5750"
+ },
+ "full-stack-skills--esp32-freertos": {
+  "repo": "full-stack-skills/firmware-skills",
+  "path": "skills/esp32-freertos",
+  "commit": "1bac1a62ce39e5ba9d2fb3fc830647272b6a5750",
+  "kitCommit": "1bac1a62ce39e5ba9d2fb3fc830647272b6a5750"
+ },
+ "full-stack-skills--esp32-idf": {
+  "repo": "full-stack-skills/firmware-skills",
+  "path": "skills/esp32-idf",
+  "commit": "1bac1a62ce39e5ba9d2fb3fc830647272b6a5750",
+  "kitCommit": "1bac1a62ce39e5ba9d2fb3fc830647272b6a5750"
+ },
+ "full-stack-skills--esp32-lowpower": {
+  "repo": "full-stack-skills/firmware-skills",
+  "path": "skills/esp32-lowpower",
+  "commit": "1bac1a62ce39e5ba9d2fb3fc830647272b6a5750",
+  "kitCommit": "1bac1a62ce39e5ba9d2fb3fc830647272b6a5750"
+ },
+ "full-stack-skills--esp32-ota": {
+  "repo": "full-stack-skills/firmware-skills",
+  "path": "skills/esp32-ota",
+  "commit": "1bac1a62ce39e5ba9d2fb3fc830647272b6a5750",
+  "kitCommit": "1bac1a62ce39e5ba9d2fb3fc830647272b6a5750"
+ },
+ "full-stack-skills--esp32-peripherals": {
+  "repo": "full-stack-skills/firmware-skills",
+  "path": "skills/esp32-peripherals",
+  "commit": "1bac1a62ce39e5ba9d2fb3fc830647272b6a5750",
+  "kitCommit": "1bac1a62ce39e5ba9d2fb3fc830647272b6a5750"
+ },
+ "full-stack-skills--esp32-variants": {
+  "repo": "full-stack-skills/firmware-skills",
+  "path": "skills/esp32-variants",
+  "commit": "1bac1a62ce39e5ba9d2fb3fc830647272b6a5750",
+  "kitCommit": "1bac1a62ce39e5ba9d2fb3fc830647272b6a5750"
+ },
+ "full-stack-skills--esp32-wifi-provision": {
+  "repo": "full-stack-skills/firmware-skills",
+  "path": "skills/esp32-wifi-provision",
+  "commit": "1bac1a62ce39e5ba9d2fb3fc830647272b6a5750",
+  "kitCommit": "1bac1a62ce39e5ba9d2fb3fc830647272b6a5750"
+ },
+ "gamedev-skills--ai-behavior-trees-utility-ai": {
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "path": "skills/disciplines/ai-behavior-trees-utility-ai",
+  "commit": "2edd54a2af7234030770e862b155057df79988be",
+  "kitCommit": "2edd54a2af7234030770e862b155057df79988be"
+ },
+ "gamedev-skills--audio-design": {
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "path": "skills/disciplines/audio-design",
+  "commit": "2edd54a2af7234030770e862b155057df79988be",
+  "kitCommit": "2edd54a2af7234030770e862b155057df79988be"
+ },
+ "gamedev-skills--camera-systems": {
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "path": "skills/disciplines/camera-systems",
+  "commit": "2edd54a2af7234030770e862b155057df79988be",
+  "kitCommit": "2edd54a2af7234030770e862b155057df79988be"
+ },
+ "gamedev-skills--card-game": {
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "path": "skills/genres/card-game",
+  "commit": "2edd54a2af7234030770e862b155057df79988be",
+  "kitCommit": "2edd54a2af7234030770e862b155057df79988be"
+ },
+ "gamedev-skills--create-game-assets": {
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "path": "skills/disciplines/create-game-assets",
+  "commit": "2edd54a2af7234030770e862b155057df79988be",
+  "kitCommit": "2edd54a2af7234030770e862b155057df79988be"
+ },
+ "gamedev-skills--dialogue-systems": {
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "path": "skills/disciplines/dialogue-systems",
+  "commit": "2edd54a2af7234030770e862b155057df79988be",
+  "kitCommit": "2edd54a2af7234030770e862b155057df79988be"
+ },
+ "gamedev-skills--game-ai": {
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "path": "skills/disciplines/game-ai",
+  "commit": "2edd54a2af7234030770e862b155057df79988be",
+  "kitCommit": "2edd54a2af7234030770e862b155057df79988be"
+ },
+ "gamedev-skills--game-feel": {
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "path": "skills/disciplines/game-feel",
+  "commit": "2edd54a2af7234030770e862b155057df79988be",
+  "kitCommit": "2edd54a2af7234030770e862b155057df79988be"
+ },
+ "gamedev-skills--game-ui-ux": {
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "path": "skills/disciplines/game-ui-ux",
+  "commit": "2edd54a2af7234030770e862b155057df79988be",
+  "kitCommit": "2edd54a2af7234030770e862b155057df79988be"
+ },
+ "gamedev-skills--game-visuals": {
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "path": "skills/disciplines/game-visuals",
+  "commit": "2edd54a2af7234030770e862b155057df79988be",
+  "kitCommit": "2edd54a2af7234030770e862b155057df79988be"
+ },
+ "gamedev-skills--godot-3d-essentials": {
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "path": "skills/godot/godot-3d-essentials",
+  "commit": "2edd54a2af7234030770e862b155057df79988be",
+  "kitCommit": "2edd54a2af7234030770e862b155057df79988be"
+ },
+ "gamedev-skills--godot-animation": {
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "path": "skills/godot/godot-animation",
+  "commit": "2edd54a2af7234030770e862b155057df79988be",
+  "kitCommit": "2edd54a2af7234030770e862b155057df79988be"
+ },
+ "gamedev-skills--godot-audio": {
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "path": "skills/godot/godot-audio",
+  "commit": "2edd54a2af7234030770e862b155057df79988be",
+  "kitCommit": "2edd54a2af7234030770e862b155057df79988be"
+ },
+ "gamedev-skills--godot-export": {
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "path": "skills/godot/godot-export",
+  "commit": "2edd54a2af7234030770e862b155057df79988be",
+  "kitCommit": "2edd54a2af7234030770e862b155057df79988be"
+ },
+ "gamedev-skills--godot-gdscript": {
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "path": "skills/godot/godot-gdscript",
+  "commit": "2edd54a2af7234030770e862b155057df79988be",
+  "kitCommit": "2edd54a2af7234030770e862b155057df79988be"
+ },
+ "gamedev-skills--godot-gdscript-headless-testing": {
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "path": "skills/godot/godot-gdscript-headless-testing",
+  "commit": "2edd54a2af7234030770e862b155057df79988be",
+  "kitCommit": "2edd54a2af7234030770e862b155057df79988be"
+ },
+ "gamedev-skills--godot-multiplayer": {
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "path": "skills/godot/godot-multiplayer",
+  "commit": "2edd54a2af7234030770e862b155057df79988be",
+  "kitCommit": "2edd54a2af7234030770e862b155057df79988be"
+ },
+ "gamedev-skills--godot-nodes-scenes": {
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "path": "skills/godot/godot-nodes-scenes",
+  "commit": "2edd54a2af7234030770e862b155057df79988be",
+  "kitCommit": "2edd54a2af7234030770e862b155057df79988be"
+ },
+ "gamedev-skills--godot-physics": {
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "path": "skills/godot/godot-physics",
+  "commit": "2edd54a2af7234030770e862b155057df79988be",
+  "kitCommit": "2edd54a2af7234030770e862b155057df79988be"
+ },
+ "gamedev-skills--godot-resources": {
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "path": "skills/godot/godot-resources",
+  "commit": "2edd54a2af7234030770e862b155057df79988be",
+  "kitCommit": "2edd54a2af7234030770e862b155057df79988be"
+ },
+ "gamedev-skills--godot-shaders": {
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "path": "skills/godot/godot-shaders",
+  "commit": "2edd54a2af7234030770e862b155057df79988be",
+  "kitCommit": "2edd54a2af7234030770e862b155057df79988be"
+ },
+ "gamedev-skills--godot-signals-groups": {
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "path": "skills/godot/godot-signals-groups",
+  "commit": "2edd54a2af7234030770e862b155057df79988be",
+  "kitCommit": "2edd54a2af7234030770e862b155057df79988be"
+ },
+ "gamedev-skills--godot-ui-control": {
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "path": "skills/godot/godot-ui-control",
+  "commit": "2edd54a2af7234030770e862b155057df79988be",
+  "kitCommit": "2edd54a2af7234030770e862b155057df79988be"
+ },
+ "gamedev-skills--input-systems": {
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "path": "skills/disciplines/input-systems",
+  "commit": "2edd54a2af7234030770e862b155057df79988be",
+  "kitCommit": "2edd54a2af7234030770e862b155057df79988be"
+ },
+ "gamedev-skills--itch-publish": {
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "path": "skills/workflows/itch-publish",
+  "commit": "2edd54a2af7234030770e862b155057df79988be",
+  "kitCommit": "2edd54a2af7234030770e862b155057df79988be"
+ },
+ "gamedev-skills--level-design": {
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "path": "skills/disciplines/level-design",
+  "commit": "2edd54a2af7234030770e862b155057df79988be",
+  "kitCommit": "2edd54a2af7234030770e862b155057df79988be"
+ },
+ "gamedev-skills--performance-optimization": {
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "path": "skills/disciplines/performance-optimization",
+  "commit": "2edd54a2af7234030770e862b155057df79988be",
+  "kitCommit": "2edd54a2af7234030770e862b155057df79988be"
+ },
+ "gamedev-skills--physics-tuning": {
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "path": "skills/disciplines/physics-tuning",
+  "commit": "2edd54a2af7234030770e862b155057df79988be",
+  "kitCommit": "2edd54a2af7234030770e862b155057df79988be"
+ },
+ "gamedev-skills--procedural-gen": {
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "path": "skills/disciplines/procedural-gen",
+  "commit": "2edd54a2af7234030770e862b155057df79988be",
+  "kitCommit": "2edd54a2af7234030770e862b155057df79988be"
+ },
+ "gamedev-skills--roguelike": {
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "path": "skills/genres/roguelike",
+  "commit": "2edd54a2af7234030770e862b155057df79988be",
+  "kitCommit": "2edd54a2af7234030770e862b155057df79988be"
+ },
+ "gamedev-skills--save-systems": {
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "path": "skills/disciplines/save-systems",
+  "commit": "2edd54a2af7234030770e862b155057df79988be",
+  "kitCommit": "2edd54a2af7234030770e862b155057df79988be"
+ },
+ "gamedev-skills--shader-programming": {
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "path": "skills/disciplines/shader-programming",
+  "commit": "2edd54a2af7234030770e862b155057df79988be",
+  "kitCommit": "2edd54a2af7234030770e862b155057df79988be"
+ },
+ "gamedev-skills--steam-publish": {
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "path": "skills/workflows/steam-publish",
+  "commit": "2edd54a2af7234030770e862b155057df79988be",
+  "kitCommit": "2edd54a2af7234030770e862b155057df79988be"
+ },
+ "gamedev-skills--threejs-gltf-loading": {
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "path": "skills/web-engines/threejs-gltf-loading",
+  "commit": "2edd54a2af7234030770e862b155057df79988be",
+  "kitCommit": "2edd54a2af7234030770e862b155057df79988be"
+ },
+ "gamedev-skills--unity-animation": {
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "path": "skills/unity/unity-animation",
+  "commit": "2edd54a2af7234030770e862b155057df79988be",
+  "kitCommit": "2edd54a2af7234030770e862b155057df79988be"
+ },
+ "gamedev-skills--unity-build-pipeline": {
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "path": "skills/unity/unity-build-pipeline",
+  "commit": "2edd54a2af7234030770e862b155057df79988be",
+  "kitCommit": "2edd54a2af7234030770e862b155057df79988be"
+ },
+ "gamedev-skills--unity-csharp-scripting": {
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "path": "skills/unity/unity-csharp-scripting",
+  "commit": "2edd54a2af7234030770e862b155057df79988be",
+  "kitCommit": "2edd54a2af7234030770e862b155057df79988be"
+ },
+ "gamedev-skills--unity-input-system": {
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "path": "skills/unity/unity-input-system",
+  "commit": "2edd54a2af7234030770e862b155057df79988be",
+  "kitCommit": "2edd54a2af7234030770e862b155057df79988be"
+ },
+ "gamedev-skills--unity-navmesh": {
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "path": "skills/unity/unity-navmesh",
+  "commit": "2edd54a2af7234030770e862b155057df79988be",
+  "kitCommit": "2edd54a2af7234030770e862b155057df79988be"
+ },
+ "gamedev-skills--unity-physics": {
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "path": "skills/unity/unity-physics",
+  "commit": "2edd54a2af7234030770e862b155057df79988be",
+  "kitCommit": "2edd54a2af7234030770e862b155057df79988be"
+ },
+ "gamedev-skills--unity-scriptableobjects": {
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "path": "skills/unity/unity-scriptableobjects",
+  "commit": "2edd54a2af7234030770e862b155057df79988be",
+  "kitCommit": "2edd54a2af7234030770e862b155057df79988be"
+ },
+ "gamedev-skills--web-game-playtest": {
+  "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+  "path": "skills/web-engines/web-game-playtest",
+  "commit": "2edd54a2af7234030770e862b155057df79988be",
+  "kitCommit": "2edd54a2af7234030770e862b155057df79988be"
+ },
+ "glacierphonk--naming": {
+  "repo": "glacierphonk/naming",
+  "path": ".",
+  "commit": "e7af8a5d014a330ead84421274178e36e72ecd5f",
+  "kitCommit": "e7af8a5d014a330ead84421274178e36e72ecd5f"
+ },
+ "greensock--gsap-core": {
+  "repo": "greensock/gsap-skills",
+  "path": "skills/gsap-core",
+  "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+  "kitCommit": "aed9cfd3277740755f6bfc1155c7aa645403b760"
+ },
+ "greensock--gsap-performance": {
+  "repo": "greensock/gsap-skills",
+  "path": "skills/gsap-performance",
+  "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+  "kitCommit": "aed9cfd3277740755f6bfc1155c7aa645403b760"
+ },
+ "greensock--gsap-react": {
+  "repo": "greensock/gsap-skills",
+  "path": "skills/gsap-react",
+  "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+  "kitCommit": "aed9cfd3277740755f6bfc1155c7aa645403b760"
+ },
+ "greensock--gsap-scrolltrigger": {
+  "repo": "greensock/gsap-skills",
+  "path": "skills/gsap-scrolltrigger",
+  "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+  "kitCommit": "aed9cfd3277740755f6bfc1155c7aa645403b760"
+ },
+ "greensock--gsap-timeline": {
+  "repo": "greensock/gsap-skills",
+  "path": "skills/gsap-timeline",
+  "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+  "kitCommit": "aed9cfd3277740755f6bfc1155c7aa645403b760"
+ },
+ "huggingface--hf-mem": {
+  "repo": "huggingface/skills",
+  "path": "skills/hf-mem",
+  "commit": "a36995947892afcd42e27f168c9d9962f54ff273",
+  "kitCommit": "a36995947892afcd42e27f168c9d9962f54ff273"
+ },
+ "huggingface--huggingface-datasets": {
+  "repo": "huggingface/skills",
+  "path": "skills/huggingface-datasets",
+  "commit": "a36995947892afcd42e27f168c9d9962f54ff273",
+  "kitCommit": "a36995947892afcd42e27f168c9d9962f54ff273"
+ },
+ "huggingface--huggingface-gradio": {
+  "repo": "huggingface/skills",
+  "path": "skills/huggingface-gradio",
+  "commit": "a36995947892afcd42e27f168c9d9962f54ff273",
+  "kitCommit": "a36995947892afcd42e27f168c9d9962f54ff273"
+ },
+ "huggingface--huggingface-vision-trainer": {
+  "repo": "huggingface/skills",
+  "path": "skills/huggingface-vision-trainer",
+  "commit": "a36995947892afcd42e27f168c9d9962f54ff273",
+  "kitCommit": "a36995947892afcd42e27f168c9d9962f54ff273"
+ },
+ "huggingface--train-sentence-transformers": {
+  "repo": "huggingface/skills",
+  "path": "skills/train-sentence-transformers",
+  "commit": "a36995947892afcd42e27f168c9d9962f54ff273",
+  "kitCommit": "a36995947892afcd42e27f168c9d9962f54ff273"
+ },
+ "huggingface--trl-training": {
+  "repo": "huggingface/skills",
+  "path": "skills/trl-training",
+  "commit": "a36995947892afcd42e27f168c9d9962f54ff273",
+  "kitCommit": "a36995947892afcd42e27f168c9d9962f54ff273"
+ },
+ "kaankiziltug--logo-design": {
+  "repo": "kaankiziltug/logo-design-skill",
+  "path": "skills/logo-design",
+  "commit": "9e92d677c1c4b971c13f492d62d81a3de7d27442",
+  "kitCommit": "9e92d677c1c4b971c13f492d62d81a3de7d27442"
+ },
+ "kajisho5--ffmpeg-skill": {
+  "repo": "kajisho5/ffmpeg-skill",
+  "path": ".",
+  "commit": "1613a319640d3c7795ead88772e50317bb980723",
+  "kitCommit": "1613a319640d3c7795ead88772e50317bb980723",
+  "without": [
+   "bin/install.js",
+   "AGENTS.md",
+   "CONTRIBUTING.md",
+   "references/process-pitfalls.md",
+   "references/ci-platform-pitfalls.md"
+  ]
+ },
+ "leonxlnx--design-taste-frontend": {
+  "repo": "Leonxlnx/taste-skill",
+  "path": "skills/taste-skill",
+  "commit": "f6b76575f949707b4e3c37cd86cb44b0b98643e8",
+  "kitCommit": "f6b76575f949707b4e3c37cd86cb44b0b98643e8"
+ },
+ "majidmanzarpour--blender-image-to-3d": {
+  "repo": "majidmanzarpour/blender-game-skills",
+  "path": "skills/blender-image-to-3d",
+  "commit": "f5a1a73aad4a75911185df76dcafd60b1a506c6d",
+  "kitCommit": "f5a1a73aad4a75911185df76dcafd60b1a506c6d"
+ },
+ "majidmanzarpour--threejs-debug-profiler": {
+  "repo": "majidmanzarpour/threejs-game-skills",
+  "path": "skills/threejs-debug-profiler",
+  "commit": "def2d5b2525bde4cfc1a4f4be33049f7a09c60c9",
+  "kitCommit": "def2d5b2525bde4cfc1a4f4be33049f7a09c60c9"
+ },
+ "majidmanzarpour--threejs-game-ui-designer": {
+  "repo": "majidmanzarpour/threejs-game-skills",
+  "path": "skills/threejs-game-ui-designer",
+  "commit": "def2d5b2525bde4cfc1a4f4be33049f7a09c60c9",
+  "kitCommit": "def2d5b2525bde4cfc1a4f4be33049f7a09c60c9"
+ },
+ "maled1kt--game-localization": {
+  "repo": "Maled1kt/Game-Localization",
+  "path": "game-localization",
+  "commit": "33dd916aa914639e7f18bab69c14ffc5e1b70128",
+  "kitCommit": "33dd916aa914639e7f18bab69c14ffc5e1b70128"
+ },
+ "mattpocock--codebase-design": {
+  "repo": "mattpocock/skills",
+  "path": "skills/engineering/codebase-design",
+  "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+  "kitCommit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194"
+ },
+ "microsoft--playwright-cli": {
+  "repo": "microsoft/playwright-cli",
+  "path": "skills/playwright-cli",
+  "commit": "faf6bc58769f524fb8f1c9c1e38e36c9c00cfc1b",
+  "kitCommit": "faf6bc58769f524fb8f1c9c1e38e36c9c00cfc1b"
+ },
+ "ndragun92--gamedev-craft-audio": {
+  "repo": "ndragun92/gamedev-craft",
+  "path": "skills/gamedev-craft-audio",
+  "commit": "7a85bc13fb0fb1f7b204b708a34e40b99a67e4a5",
+  "kitCommit": "7a85bc13fb0fb1f7b204b708a34e40b99a67e4a5"
+ },
+ "ndragun92--gamedev-craft-audit": {
+  "repo": "ndragun92/gamedev-craft",
+  "path": "skills/gamedev-craft-audit",
+  "commit": "7a85bc13fb0fb1f7b204b708a34e40b99a67e4a5",
+  "kitCommit": "7a85bc13fb0fb1f7b204b708a34e40b99a67e4a5"
+ },
+ "ndragun92--gamedev-craft-character-animation": {
+  "repo": "ndragun92/gamedev-craft",
+  "path": "skills/gamedev-craft-character-animation",
+  "commit": "7a85bc13fb0fb1f7b204b708a34e40b99a67e4a5",
+  "kitCommit": "7a85bc13fb0fb1f7b204b708a34e40b99a67e4a5"
+ },
+ "ndragun92--gamedev-craft-coop": {
+  "repo": "ndragun92/gamedev-craft",
+  "path": "skills/gamedev-craft-coop",
+  "commit": "7a85bc13fb0fb1f7b204b708a34e40b99a67e4a5",
+  "kitCommit": "7a85bc13fb0fb1f7b204b708a34e40b99a67e4a5"
+ },
+ "ndragun92--gamedev-craft-encounters": {
+  "repo": "ndragun92/gamedev-craft",
+  "path": "skills/gamedev-craft-encounters",
+  "commit": "7a85bc13fb0fb1f7b204b708a34e40b99a67e4a5",
+  "kitCommit": "7a85bc13fb0fb1f7b204b708a34e40b99a67e4a5"
+ },
+ "ndragun92--gamedev-craft-frame-pacing": {
+  "repo": "ndragun92/gamedev-craft",
+  "path": "skills/gamedev-craft-frame-pacing",
+  "commit": "7a85bc13fb0fb1f7b204b708a34e40b99a67e4a5",
+  "kitCommit": "7a85bc13fb0fb1f7b204b708a34e40b99a67e4a5"
+ },
+ "ndragun92--gamedev-craft-loading": {
+  "repo": "ndragun92/gamedev-craft",
+  "path": "skills/gamedev-craft-loading",
+  "commit": "7a85bc13fb0fb1f7b204b708a34e40b99a67e4a5",
+  "kitCommit": "7a85bc13fb0fb1f7b204b708a34e40b99a67e4a5"
+ },
+ "ndragun92--gamedev-craft-movement": {
+  "repo": "ndragun92/gamedev-craft",
+  "path": "skills/gamedev-craft-movement",
+  "commit": "7a85bc13fb0fb1f7b204b708a34e40b99a67e4a5",
+  "kitCommit": "7a85bc13fb0fb1f7b204b708a34e40b99a67e4a5"
+ },
+ "ndragun92--gamedev-craft-onboarding": {
+  "repo": "ndragun92/gamedev-craft",
+  "path": "skills/gamedev-craft-onboarding",
+  "commit": "7a85bc13fb0fb1f7b204b708a34e40b99a67e4a5",
+  "kitCommit": "7a85bc13fb0fb1f7b204b708a34e40b99a67e4a5"
+ },
+ "ndragun92--gamedev-craft-playtesting": {
+  "repo": "ndragun92/gamedev-craft",
+  "path": "skills/gamedev-craft-playtesting",
+  "commit": "7a85bc13fb0fb1f7b204b708a34e40b99a67e4a5",
+  "kitCommit": "7a85bc13fb0fb1f7b204b708a34e40b99a67e4a5"
+ },
+ "ndragun92--gamedev-craft-visual-readability": {
+  "repo": "ndragun92/gamedev-craft",
+  "path": "skills/gamedev-craft-visual-readability",
+  "commit": "7a85bc13fb0fb1f7b204b708a34e40b99a67e4a5",
+  "kitCommit": "7a85bc13fb0fb1f7b204b708a34e40b99a67e4a5"
+ },
+ "nextlevelbuilder--ui-ux-pro-max": {
+  "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "path": ".claude/skills/ui-ux-pro-max",
+  "commit": "5d580c32798bb449a667760551e4aeec8c257093",
+  "kitCommit": "5d580c32798bb449a667760551e4aeec8c257093"
+ },
+ "obra--systematic-debugging": {
+  "repo": "obra/superpowers",
+  "path": "skills/systematic-debugging",
+  "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+  "kitCommit": "522986dabe61efd8bee711a6ffe30df679cf6195"
+ },
+ "obra--test-driven-development": {
+  "repo": "obra/superpowers",
+  "path": "skills/test-driven-development",
+  "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+  "kitCommit": "522986dabe61efd8bee711a6ffe30df679cf6195"
+ },
+ "oguzhankayan--turkish-native": {
+  "repo": "oguzhankayan/turkish-native",
+  "path": ".",
+  "commit": "6c25f8cbed384763abd33cfa94110ccb8d96d349",
+  "kitCommit": "6c25f8cbed384763abd33cfa94110ccb8d96d349",
+  "without": [
+   ".claude-plugin",
+   ".gitignore",
+   "AGENTS.md",
+   "CHANGELOG.md",
+   "CITATION.cff",
+   "CODE_OF_CONDUCT.md",
+   "CONTRIBUTING.md",
+   "README.md",
+   "README.tr.md",
+   "RELEASE_CHECKLIST.md",
+   "ROADMAP.md",
+   "SECURITY.md",
+   "agents",
+   "docs",
+   "requirements-dev.txt",
+   "scripts"
+  ]
+ },
+ "owoevan-dev--music-production": {
+  "repo": "owoevan-dev/music-skill",
+  "path": "skills/music-production",
+  "commit": "a1ac2f3688aad82f15b09450b843ba782cbcf656",
+  "kitCommit": "a1ac2f3688aad82f15b09450b843ba782cbcf656",
+  "without": [
+   "scripts/selfcheck.py",
+   "scripts/selfchecks"
+  ]
+ },
+ "owoevan-dev--sound-effects": {
+  "repo": "owoevan-dev/sfx-skill",
+  "path": "skills/sound-effects",
+  "commit": "c28bc08c4242a95b73c959f5f8fca47b953f7ab7",
+  "kitCommit": "c28bc08c4242a95b73c959f5f8fca47b953f7ab7"
+ },
+ "pbakaus--impeccable": {
+  "repo": "pbakaus/impeccable",
+  "path": ".claude/skills/impeccable",
+  "commit": "d6b483b8a53d48b1df8397bac117201d7f165ad6",
+  "kitCommit": "d6b483b8a53d48b1df8397bac117201d7f165ad6"
+ },
+ "shepsci--kaggle": {
+  "repo": "shepsci/kaggle-skill",
+  "path": "skills/kaggle",
+  "commit": "783cdd0166541bb0c26f377f9153b76053812c35",
+  "kitCommit": "783cdd0166541bb0c26f377f9153b76053812c35"
+ },
+ "trailofbits--open-sourcing": {
+  "repo": "trailofbits/skills",
+  "path": "plugins/open-sourcing/skills/open-sourcing",
+  "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+  "kitCommit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5"
+ },
+ "vercel-labs--react-best-practices": {
+  "repo": "vercel-labs/agent-skills",
+  "path": "skills/react-best-practices",
+  "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+  "kitCommit": "18e8440f8e9eebe072fe1617bf19af957e942a97"
+ },
+ "vercel-labs--react-view-transitions": {
+  "repo": "vercel-labs/agent-skills",
+  "path": "skills/react-view-transitions",
+  "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+  "kitCommit": "18e8440f8e9eebe072fe1617bf19af957e942a97"
+ },
+ "vercel-labs--web-design-guidelines": {
+  "repo": "vercel-labs/agent-skills",
+  "path": "skills/web-design-guidelines",
+  "commit": "1a2c79d4e6c4a2283dc2c614b6538cbe1ed5ca62",
+  "kitCommit": "1a2c79d4e6c4a2283dc2c614b6538cbe1ed5ca62"
+ },
+ "vincentwei1021--video-shotcraft": {
+  "repo": "Vincentwei1021/video-shotcraft",
+  "path": ".",
+  "commit": "ab34074c46f78e9bce3ea8455203d5c684f136eb",
+  "kitCommit": "ab34074c46f78e9bce3ea8455203d5c684f136eb"
+ },
+ "vinyxsoftware--steam-release": {
+  "repo": "Vinyxsoftware/steam-release-skill",
+  "path": "skills/steam-release",
+  "commit": "ecb565c836b649819bf2c4626ee18ffb4a08a23f",
+  "kitCommit": "ecb565c836b649819bf2c4626ee18ffb4a08a23f"
+ },
+ "whanoftheworld--design-routes": {
+  "repo": "whanoftheworld/graphic-skills",
+  "path": "skills/design-routes",
+  "commit": "a8e31f2afd2933c6ac92bd4d17b6ab9e2c57b124",
+  "kitCommit": "a8e31f2afd2933c6ac92bd4d17b6ab9e2c57b124"
+ },
+ "whanoftheworld--logo-lab": {
+  "repo": "whanoftheworld/graphic-skills",
+  "path": "skills/logo-lab",
+  "commit": "a8e31f2afd2933c6ac92bd4d17b6ab9e2c57b124",
+  "kitCommit": "a8e31f2afd2933c6ac92bd4d17b6ab9e2c57b124"
+ },
+ "wshobson--data-storytelling": {
+  "repo": "wshobson/agents",
+  "path": "plugins/business-analytics/skills/data-storytelling",
+  "commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
+  "kitCommit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5"
+ },
+ "wshobson--mobile-android-design": {
+  "repo": "wshobson/agents",
+  "path": "plugins/ui-design/skills/mobile-android-design",
+  "commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
+  "kitCommit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5"
+ },
+ "wshobson--mobile-ios-design": {
+  "repo": "wshobson/agents",
+  "path": "plugins/ui-design/skills/mobile-ios-design",
+  "commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
+  "kitCommit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5"
+ },
+ "wshobson--nextjs-app-router-patterns": {
+  "repo": "wshobson/agents",
+  "path": "plugins/frontend-mobile-development/skills/nextjs-app-router-patterns",
+  "commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
+  "kitCommit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5"
+ },
+ "wshobson--postgresql-table-design": {
+  "repo": "wshobson/agents",
+  "path": "plugins/database-design/skills/postgresql-table-design",
+  "commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
+  "kitCommit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5"
+ },
+ "wshobson--react-native-architecture": {
+  "repo": "wshobson/agents",
+  "path": "plugins/frontend-mobile-development/skills/react-native-architecture",
+  "commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
+  "kitCommit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5"
+ },
+ "wshobson--sql-optimization-patterns": {
+  "repo": "wshobson/agents",
+  "path": "plugins/developer-essentials/skills/sql-optimization-patterns",
+  "commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
+  "kitCommit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5"
+ },
+ "wshobson--tailwind-design-system": {
+  "repo": "wshobson/agents",
+  "path": "plugins/frontend-mobile-development/skills/tailwind-design-system",
+  "commit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5",
+  "kitCommit": "a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5"
+ }
+}

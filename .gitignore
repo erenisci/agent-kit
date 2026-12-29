@@ -1,0 +1,17 @@
+# Private: notes of jobs, exam results, everything about one person or one computer
+work/
+tests/core/
+docs/private/
+.claude/
+*.local.*
+rules/me.md
+rules/git-identity.md
+
+# Never
+.env*
+*.bak
+*.log
+node_modules/
+__pycache__/
+.DS_Store
+Thumbs.db

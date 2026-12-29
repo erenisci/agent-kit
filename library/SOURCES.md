@@ -1,0 +1,207 @@
+# Where the library comes from
+
+Copied unchanged, except that tests, demos and large media files were left out. Each folder holds its licence. The exact version of each is in `sources.json`, repository and commit.
+
+| Folder | Repository | Path |
+| - | - | - |
+| 2meterscale--translation | 2MeterScale/translation-craft | skills/translation |
+| 2meterscale--translation-drafting | 2MeterScale/translation-craft | skills/translation-drafting |
+| 2meterscale--translation-prose | 2MeterScale/translation-craft | skills/translation-prose |
+| 2meterscale--translation-reading | 2MeterScale/translation-craft | skills/translation-reading |
+| 2meterscale--translation-review | 2MeterScale/translation-craft | skills/translation-review |
+| 2meterscale--translation-revision | 2MeterScale/translation-craft | skills/translation-revision |
+| 2meterscale--translation-structured-docs | 2MeterScale/translation-craft | skills/translation-structured-docs |
+| 2meterscale--translation-terms | 2MeterScale/translation-craft | skills/translation-terms |
+| 2meterscale--translation-ui-strings | 2MeterScale/translation-craft | skills/translation-ui-strings |
+| 2meterscale--translation-voice | 2MeterScale/translation-craft | skills/translation-voice |
+| addyosmani--accessibility-engineering | addyosmani/agent-skills | skills/accessibility-engineering |
+| addyosmani--api-and-interface-design | addyosmani/agent-skills | skills/api-and-interface-design |
+| addyosmani--browser-testing-with-devtools | addyosmani/agent-skills | skills/browser-testing-with-devtools |
+| addyosmani--ci-cd-and-automation | addyosmani/agent-skills | skills/ci-cd-and-automation |
+| addyosmani--deprecation-and-migration | addyosmani/agent-skills | skills/deprecation-and-migration |
+| addyosmani--documentation-and-adrs | addyosmani/agent-skills | skills/documentation-and-adrs |
+| addyosmani--observability-and-instrumentation | addyosmani/agent-skills | skills/observability-and-instrumentation |
+| addyosmani--performance-optimization | addyosmani/agent-skills | skills/performance-optimization |
+| addyosmani--security-and-hardening | addyosmani/agent-skills | skills/security-and-hardening |
+| addyosmani--spec-driven-development | addyosmani/agent-skills | skills/spec-driven-development |
+| affaan-m--dart-flutter-patterns | affaan-m/ECC | skills/dart-flutter-patterns |
+| affaan-m--mle-workflow | affaan-m/ECC | skills/mle-workflow |
+| agamm--owasp-security | agamm/claude-code-owasp | .claude/skills/owasp-security |
+| alexex1993--atmega328p-nano | alexex1993/mcu-skills | skills/avr/atmega328p-nano |
+| alexex1993--esp32-wroom-38pin | alexex1993/mcu-skills | skills/esp32/esp32-wroom-38pin |
+| alexex1993--rp2040-pico | alexex1993/mcu-skills | skills/rp2/rp2040-pico |
+| alexex1993--stm32f411-blackpill | alexex1993/mcu-skills | skills/stm32/stm32f411-blackpill |
+| anthropics--mcp-builder | anthropics/skills | skills/mcp-builder |
+| anthropics--skill-creator | anthropics/skills | skills/skill-creator |
+| anthropics--webapp-testing | anthropics/skills | skills/webapp-testing |
+| arnabbagxd--brand-guidelines | arnabbagxd/Brand-building-skills | skills/brand-guidelines |
+| arnabbagxd--brand-identity | arnabbagxd/Brand-building-skills | skills/brand-identity |
+| arnabbagxd--brand-strategy | arnabbagxd/Brand-building-skills | skills/brand-strategy |
+| arnabbagxd--brand-voice | arnabbagxd/Brand-building-skills | skills/brand-voice |
+| axoineo--apple-style-web | Axoineo/apple-style-web | plugins/apple-style-web/skills/apple-style-web |
+| basitalisandhu--docs-truth-check | basitalisandhu/repo-engineering-skills | plugins/repo-engineering/skills/docs-truth-check |
+| basitalisandhu--release-notes-verifier | basitalisandhu/repo-engineering-skills | plugins/repo-engineering/skills/release-notes-verifier |
+| basitalisandhu--untested-entry-points | basitalisandhu/repo-engineering-skills | plugins/repo-engineering/skills/untested-entry-points |
+| coreyhaines31--ad-creative | coreyhaines31/marketingskills | skills/ad-creative |
+| coreyhaines31--ai-seo | coreyhaines31/marketingskills | skills/ai-seo |
+| coreyhaines31--aso | coreyhaines31/marketingskills | skills/aso |
+| coreyhaines31--community-marketing | coreyhaines31/marketingskills | skills/community-marketing |
+| coreyhaines31--copywriting | coreyhaines31/marketingskills | skills/copywriting |
+| coreyhaines31--launch | coreyhaines31/marketingskills | skills/launch |
+| coreyhaines31--pricing | coreyhaines31/marketingskills | skills/pricing |
+| coreyhaines31--product-marketing | coreyhaines31/marketingskills | skills/product-marketing |
+| coreyhaines31--seo-audit | coreyhaines31/marketingskills | skills/seo-audit |
+| coreyhaines31--video | coreyhaines31/marketingskills | skills/video |
+| davila7--docker-expert | davila7/claude-code-templates | cli-tool/components/skills/development/docker-expert |
+| davila7--electron-development | davila7/claude-code-templates | cli-tool/components/skills/web-development/electron-development |
+| davila7--github-actions-templates | davila7/claude-code-templates | cli-tool/components/skills/workflow-automation/github-actions-templates |
+| davila7--jupyter-notebook | davila7/claude-code-templates | cli-tool/components/skills/development/jupyter-notebook |
+| davila7--matplotlib | davila7/claude-code-templates | cli-tool/components/skills/scientific/matplotlib |
+| davila7--multimodal-whisper | davila7/claude-code-templates | cli-tool/components/skills/ai-research/multimodal-whisper |
+| davila7--statistical-analysis | davila7/claude-code-templates | cli-tool/components/skills/scientific/statistical-analysis |
+| dmdhrumilmistry--sh-attack-surface | dmdhrumilmistry/indra | skills/sh-attack-surface |
+| dmdhrumilmistry--sh-authz-matrix | dmdhrumilmistry/indra | skills/sh-authz-matrix |
+| dmdhrumilmistry--sh-cve-response | dmdhrumilmistry/indra | skills/sh-cve-response |
+| dmdhrumilmistry--sh-dependency-audit | dmdhrumilmistry/indra | skills/sh-dependency-audit |
+| dmdhrumilmistry--sh-incident-response | dmdhrumilmistry/indra | skills/sh-incident-response |
+| dmdhrumilmistry--sh-kb-access-control | dmdhrumilmistry/indra | skills/sh-kb-access-control |
+| dmdhrumilmistry--sh-kb-auth | dmdhrumilmistry/indra | skills/sh-kb-auth |
+| dmdhrumilmistry--sh-kb-ci-cd | dmdhrumilmistry/indra | skills/sh-kb-ci-cd |
+| dmdhrumilmistry--sh-kb-prompt-injection | dmdhrumilmistry/indra | skills/sh-kb-prompt-injection |
+| dmdhrumilmistry--sh-kb-secrets | dmdhrumilmistry/indra | skills/sh-kb-secrets |
+| dmdhrumilmistry--sh-threat-model | dmdhrumilmistry/indra | skills/sh-threat-model |
+| efeketket--turkish-kvkk | efeketket/Turkish-Legal-Skills | skills/turkish-kvkk |
+| full-stack-skills--esp32-debug | full-stack-skills/firmware-skills | skills/esp32-debug |
+| full-stack-skills--esp32-freertos | full-stack-skills/firmware-skills | skills/esp32-freertos |
+| full-stack-skills--esp32-idf | full-stack-skills/firmware-skills | skills/esp32-idf |
+| full-stack-skills--esp32-lowpower | full-stack-skills/firmware-skills | skills/esp32-lowpower |
+| full-stack-skills--esp32-ota | full-stack-skills/firmware-skills | skills/esp32-ota |
+| full-stack-skills--esp32-peripherals | full-stack-skills/firmware-skills | skills/esp32-peripherals |
+| full-stack-skills--esp32-variants | full-stack-skills/firmware-skills | skills/esp32-variants |
+| full-stack-skills--esp32-wifi-provision | full-stack-skills/firmware-skills | skills/esp32-wifi-provision |
+| gamedev-skills--audio-design | gamedev-skills/awesome-gamedev-agent-skills | skills/disciplines/audio-design |
+| gamedev-skills--camera-systems | gamedev-skills/awesome-gamedev-agent-skills | skills/disciplines/camera-systems |
+| gamedev-skills--card-game | gamedev-skills/awesome-gamedev-agent-skills | skills/genres/card-game |
+| gamedev-skills--create-game-assets | gamedev-skills/awesome-gamedev-agent-skills | skills/disciplines/create-game-assets |
+| gamedev-skills--dialogue-systems | gamedev-skills/awesome-gamedev-agent-skills | skills/disciplines/dialogue-systems |
+| gamedev-skills--ai-behavior-trees-utility-ai | gamedev-skills/awesome-gamedev-agent-skills | skills/disciplines/ai-behavior-trees-utility-ai |
+| gamedev-skills--game-ai | gamedev-skills/awesome-gamedev-agent-skills | skills/disciplines/game-ai |
+| gamedev-skills--game-feel | gamedev-skills/awesome-gamedev-agent-skills | skills/disciplines/game-feel |
+| gamedev-skills--game-ui-ux | gamedev-skills/awesome-gamedev-agent-skills | skills/disciplines/game-ui-ux |
+| gamedev-skills--game-visuals | gamedev-skills/awesome-gamedev-agent-skills | skills/disciplines/game-visuals |
+| gamedev-skills--godot-3d-essentials | gamedev-skills/awesome-gamedev-agent-skills | skills/godot/godot-3d-essentials |
+| gamedev-skills--godot-animation | gamedev-skills/awesome-gamedev-agent-skills | skills/godot/godot-animation |
+| gamedev-skills--godot-audio | gamedev-skills/awesome-gamedev-agent-skills | skills/godot/godot-audio |
+| gamedev-skills--godot-export | gamedev-skills/awesome-gamedev-agent-skills | skills/godot/godot-export |
+| gamedev-skills--godot-gdscript | gamedev-skills/awesome-gamedev-agent-skills | skills/godot/godot-gdscript |
+| gamedev-skills--godot-gdscript-headless-testing | gamedev-skills/awesome-gamedev-agent-skills | skills/godot/godot-gdscript-headless-testing |
+| gamedev-skills--godot-multiplayer | gamedev-skills/awesome-gamedev-agent-skills | skills/godot/godot-multiplayer |
+| gamedev-skills--godot-nodes-scenes | gamedev-skills/awesome-gamedev-agent-skills | skills/godot/godot-nodes-scenes |
+| gamedev-skills--godot-physics | gamedev-skills/awesome-gamedev-agent-skills | skills/godot/godot-physics |
+| gamedev-skills--godot-resources | gamedev-skills/awesome-gamedev-agent-skills | skills/godot/godot-resources |
+| gamedev-skills--godot-shaders | gamedev-skills/awesome-gamedev-agent-skills | skills/godot/godot-shaders |
+| gamedev-skills--godot-signals-groups | gamedev-skills/awesome-gamedev-agent-skills | skills/godot/godot-signals-groups |
+| gamedev-skills--godot-ui-control | gamedev-skills/awesome-gamedev-agent-skills | skills/godot/godot-ui-control |
+| gamedev-skills--input-systems | gamedev-skills/awesome-gamedev-agent-skills | skills/disciplines/input-systems |
+| gamedev-skills--itch-publish | gamedev-skills/awesome-gamedev-agent-skills | skills/workflows/itch-publish |
+| gamedev-skills--level-design | gamedev-skills/awesome-gamedev-agent-skills | skills/disciplines/level-design |
+| gamedev-skills--performance-optimization | gamedev-skills/awesome-gamedev-agent-skills | skills/disciplines/performance-optimization |
+| gamedev-skills--physics-tuning | gamedev-skills/awesome-gamedev-agent-skills | skills/disciplines/physics-tuning |
+| gamedev-skills--procedural-gen | gamedev-skills/awesome-gamedev-agent-skills | skills/disciplines/procedural-gen |
+| gamedev-skills--roguelike | gamedev-skills/awesome-gamedev-agent-skills | skills/genres/roguelike |
+| gamedev-skills--save-systems | gamedev-skills/awesome-gamedev-agent-skills | skills/disciplines/save-systems |
+| gamedev-skills--shader-programming | gamedev-skills/awesome-gamedev-agent-skills | skills/disciplines/shader-programming |
+| gamedev-skills--steam-publish | gamedev-skills/awesome-gamedev-agent-skills | skills/workflows/steam-publish |
+| gamedev-skills--threejs-gltf-loading | gamedev-skills/awesome-gamedev-agent-skills | skills/web-engines/threejs-gltf-loading |
+| gamedev-skills--unity-animation | gamedev-skills/awesome-gamedev-agent-skills | skills/unity/unity-animation |
+| gamedev-skills--unity-build-pipeline | gamedev-skills/awesome-gamedev-agent-skills | skills/unity/unity-build-pipeline |
+| gamedev-skills--unity-csharp-scripting | gamedev-skills/awesome-gamedev-agent-skills | skills/unity/unity-csharp-scripting |
+| gamedev-skills--unity-input-system | gamedev-skills/awesome-gamedev-agent-skills | skills/unity/unity-input-system |
+| gamedev-skills--unity-navmesh | gamedev-skills/awesome-gamedev-agent-skills | skills/unity/unity-navmesh |
+| gamedev-skills--unity-physics | gamedev-skills/awesome-gamedev-agent-skills | skills/unity/unity-physics |
+| gamedev-skills--unity-scriptableobjects | gamedev-skills/awesome-gamedev-agent-skills | skills/unity/unity-scriptableobjects |
+| gamedev-skills--web-game-playtest | gamedev-skills/awesome-gamedev-agent-skills | skills/web-engines/web-game-playtest |
+| greensock--gsap-core | greensock/gsap-skills | skills/gsap-core |
+| greensock--gsap-performance | greensock/gsap-skills | skills/gsap-performance |
+| greensock--gsap-react | greensock/gsap-skills | skills/gsap-react |
+| greensock--gsap-scrolltrigger | greensock/gsap-skills | skills/gsap-scrolltrigger |
+| greensock--gsap-timeline | greensock/gsap-skills | skills/gsap-timeline |
+| huggingface--hf-mem | huggingface/skills | skills/hf-mem |
+| huggingface--huggingface-datasets | huggingface/skills | skills/huggingface-datasets |
+| huggingface--huggingface-gradio | huggingface/skills | skills/huggingface-gradio |
+| huggingface--huggingface-vision-trainer | huggingface/skills | skills/huggingface-vision-trainer |
+| huggingface--train-sentence-transformers | huggingface/skills | skills/train-sentence-transformers |
+| huggingface--trl-training | huggingface/skills | skills/trl-training |
+| majidmanzarpour--blender-image-to-3d | majidmanzarpour/blender-game-skills | skills/blender-image-to-3d |
+| maled1kt--game-localization | Maled1kt/Game-Localization | game-localization |
+| ndragun92--gamedev-craft-audio | ndragun92/gamedev-craft | skills/gamedev-craft-audio |
+| ndragun92--gamedev-craft-audit | ndragun92/gamedev-craft | skills/gamedev-craft-audit |
+| ndragun92--gamedev-craft-character-animation | ndragun92/gamedev-craft | skills/gamedev-craft-character-animation |
+| ndragun92--gamedev-craft-coop | ndragun92/gamedev-craft | skills/gamedev-craft-coop |
+| ndragun92--gamedev-craft-encounters | ndragun92/gamedev-craft | skills/gamedev-craft-encounters |
+| ndragun92--gamedev-craft-frame-pacing | ndragun92/gamedev-craft | skills/gamedev-craft-frame-pacing |
+| ndragun92--gamedev-craft-loading | ndragun92/gamedev-craft | skills/gamedev-craft-loading |
+| ndragun92--gamedev-craft-movement | ndragun92/gamedev-craft | skills/gamedev-craft-movement |
+| ndragun92--gamedev-craft-onboarding | ndragun92/gamedev-craft | skills/gamedev-craft-onboarding |
+| ndragun92--gamedev-craft-playtesting | ndragun92/gamedev-craft | skills/gamedev-craft-playtesting |
+| ndragun92--gamedev-craft-visual-readability | ndragun92/gamedev-craft | skills/gamedev-craft-visual-readability |
+| obra--systematic-debugging | obra/superpowers | skills/systematic-debugging |
+| obra--test-driven-development | obra/superpowers | skills/test-driven-development |
+| pbakaus--impeccable | pbakaus/impeccable | .claude/skills/impeccable |
+| shepsci--kaggle | shepsci/kaggle-skill | skills/kaggle |
+| vercel-labs--react-best-practices | vercel-labs/agent-skills | skills/react-best-practices |
+| vercel-labs--react-view-transitions | vercel-labs/agent-skills | skills/react-view-transitions |
+| vincentwei1021--video-shotcraft | Vincentwei1021/video-shotcraft | . |
+| vinyxsoftware--steam-release | Vinyxsoftware/steam-release-skill | skills/steam-release |
+| whanoftheworld--design-routes | whanoftheworld/graphic-skills | skills/design-routes |
+| whanoftheworld--logo-lab | whanoftheworld/graphic-skills | skills/logo-lab |
+| wshobson--data-storytelling | wshobson/agents | plugins/business-analytics/skills/data-storytelling |
+| wshobson--mobile-android-design | wshobson/agents | plugins/ui-design/skills/mobile-android-design |
+| wshobson--mobile-ios-design | wshobson/agents | plugins/ui-design/skills/mobile-ios-design |
+| wshobson--nextjs-app-router-patterns | wshobson/agents | plugins/frontend-mobile-development/skills/nextjs-app-router-patterns |
+| wshobson--postgresql-table-design | wshobson/agents | plugins/database-design/skills/postgresql-table-design |
+| wshobson--react-native-architecture | wshobson/agents | plugins/frontend-mobile-development/skills/react-native-architecture |
+| wshobson--sql-optimization-patterns | wshobson/agents | plugins/developer-essentials/skills/sql-optimization-patterns |
+| wshobson--tailwind-design-system | wshobson/agents | plugins/frontend-mobile-development/skills/tailwind-design-system |
+| emilkowalski--emil-design-eng | emilkowalski/skills | skills/emil-design-eng |
+| leonxlnx--design-taste-frontend | Leonxlnx/taste-skill | skills/taste-skill |
+| devmartinese--awwwards-animations | devmartinese/awwwards-animations-skill | . |
+| vercel-labs--web-design-guidelines | vercel-labs/agent-skills | skills/web-design-guidelines |
+| microsoft--playwright-cli | microsoft/playwright-cli | skills/playwright-cli |
+| cloudai-x--threejs-fundamentals | CloudAI-X/threejs-skills | skills/threejs-fundamentals |
+| cloudai-x--threejs-react-three-fiber | CloudAI-X/threejs-skills | skills/threejs-react-three-fiber |
+| cloudai-x--threejs-shaders | CloudAI-X/threejs-skills | skills/threejs-shaders |
+| cloudai-x--threejs-performance | CloudAI-X/threejs-skills | skills/threejs-performance |
+| anthropics--frontend-design | anthropics/skills | skills/frontend-design |
+| glacierphonk--naming | glacierphonk/naming | . |
+| kaankiziltug--logo-design | kaankiziltug/logo-design-skill | skills/logo-design |
+| nextlevelbuilder--ui-ux-pro-max | nextlevelbuilder/ui-ux-pro-max-skill | .claude/skills/ui-ux-pro-max |
+| erkamyaman--unslop-anything | erkamyaman/unslop-anything | skills/unslop-anything |
+| el4cteo--blender-skills | EL4CTEO/blender-skills | skills |
+| kajisho5--ffmpeg-skill | kajisho5/ffmpeg-skill | . |
+| majidmanzarpour--threejs-game-ui-designer | majidmanzarpour/threejs-game-skills | skills/threejs-game-ui-designer |
+| majidmanzarpour--threejs-debug-profiler | majidmanzarpour/threejs-game-skills | skills/threejs-debug-profiler |
+| mattpocock--codebase-design | mattpocock/skills | skills/engineering/codebase-design |
+
+The ten rows just above `anthropics--frontend-design` came from design-skills-kit.zip. `devmartinese--awwwards-animations` and `vercel-labs--web-design-guidelines` state "MIT" in their repository README and have no separate licence file. `kajisho5--ffmpeg-skill` is kept without its installer and the notes for its own developers (`without` in `sources.json`).
+| oguzhankayan--turkish-native | oguzhankayan/turkish-native | . |
+| owoevan-dev--sound-effects | owoevan-dev/sfx-skill | skills/sound-effects |
+| owoevan-dev--music-production | owoevan-dev/music-skill | skills/music-production |
+| trailofbits--open-sourcing | trailofbits/skills | plugins/open-sourcing/skills/open-sourcing (CC-BY-SA-4.0) |
+
+## Shortened by us
+
+These are not in `sources.json`, because `kit.mjs` cannot update them: parts of agents of Donchitos/Claude-Code-Game-Studios (MIT), commit abc0de79d6ceb0b5d7aa693945849b3937afbe6a: `donchitos--game-economy` from `economy-designer.md`, `donchitos--live-ops` from `live-ops-designer.md`, `donchitos--game-community` from `community-manager.md`, `donchitos--game-accessibility` from `accessibility-specialist.md`.
+
+Changed after the security reading (advertising, scraping, commands that run on loading):
+
+- `donchitos--balance-check`: Donchitos/Claude-Code-Game-Studios, `.claude/skills/balance-check`, commit abc0de79d6ceb0b5d7aa693945849b3937afbe6a
+- `coreyhaines31--social`: coreyhaines31/marketingskills, `skills/social`, commit 52e78c716af775e50b80f72025413872aa0b09b5
+- `oil-oil--beautify-github-readme`: oil-oil/beautify-github-readme, `skills/beautify-github-readme`, commit dbd18b6070ccbed50cd4d9d31fc051f6b4641a65
+- `shadcn-ui--shadcn`: shadcn-ui/ui, `skills/shadcn`, commit 968d8cb9dc42ae5d52e8fd356cf84596ec832a26
+
+Condensed and brought up to date by us on 26 December 2026, for the whole world instead of one country (both Apache-2.0, the licence lies in each folder). What was taken out and added stands at the top of each skill:
+
+- `mukul975--worldwide-privacy`: mukul975/Privacy-Data-Protection-Skills, `multi-jurisdiction-matrix`, `cross-jurisdiction-cookies`, `breach-multi-jurisdiction`, commit 9b2ef9eae161c00a17241d42a388571321b33e9f. The rest of that collection was not taken: some of it describes old law, for example COPPA before 2025.
+- `anthropics--open-source-licences`: anthropics/claude-for-legal, `ip-legal/skills/oss-review`, commit 4a6c651889c97cc9140580363c73e0eb17379c2b
+- `anthropics--launch-legal-check`: anthropics/claude-for-legal, `product-legal/skills/launch-review`, same commit
