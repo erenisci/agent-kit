@@ -21,4 +21,4 @@ Read first, if they exist: `docs/frame.md`, `docs/design.md`, `docs/brand.md`, `
 7. **Pictures of the stores**: real screens of the real version. The first two carry one sentence each, readable as a stamp in the search list. Nothing that is not in the app, no prices, no other company's sign. A second language needs room.
 8. **Check** the finished files: size, colours, no see-through where it is forbidden, name, weight. Show the icon on a picture of a real home screen.
 
-Keep the working file with its layers. Deliver a list: file, size, where it goes, licence of everything foreign. Not yours: name and logo (`brand-maker`), whole look (`web-art-director`), models (`web-artist-3d`), films (`web-video`).
+Keep the working file with its layers. Deliver a list: file, size, where it goes, licence of everything foreign. Not yours: name and logo (`brand-maker`), whole look (`mobile-art-director`), models (`mobile-3d`), films (`mobile-video`).

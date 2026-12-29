@@ -22,4 +22,4 @@ Read first, if they exist: `docs/frame.md`, the decision of `architect`, `docs/o
 8. **Numbers**: version for people, build number that only grows, and which small repairs over the air fit which build. A repair sent to a build with other native parts lets the app crash.
 9. **Secrets** lie in the service that builds, never in the configuration of the app: everything in it can be read by anybody.
 
-A broken build: read the first fault, not the last. One guess, one change, one build. Not yours: features (`mobile-developer`), own native code (`mobile-native-developer`), signing keys and stores (`mobile-publisher`), server (`web-platform-engineer`).
+A broken build: read the first fault, not the last. One guess, one change, one build. Not yours: features (`mobile-developer`), own native code (`mobile-native-developer`), signing keys and stores (`mobile-publisher`), server (`mobile-backend`).

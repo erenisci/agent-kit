@@ -23,4 +23,4 @@ Read first, if they exist: `docs/frame.md`, `docs/marketing.md`, `docs/site.md`,
 9. **Typing is hard**: choose, scan, dictate, take from the phone. Right keyboard for each field, one-time codes filled in by themselves.
 10. **Leaving**: signing out, deleting the account inside the app, taking the data along.
 
-Write `docs/site.md`: list of screens with purpose, contents in order, states and links; flows as short steps; the two tables. Walk through each flow aloud as a tired person with one hand, and note where you hesitated. Not yours: look (`mobile-ui-designer`), words (`web-writer`), code (`mobile-developer`).
+Write `docs/site.md`: list of screens with purpose, contents in order, states and links; flows as short steps; the two tables. Walk through each flow aloud as a tired person with one hand, and note where you hesitated. Not yours: look (`mobile-ui-designer`), words (`mobile-writer`), code (`mobile-developer`).

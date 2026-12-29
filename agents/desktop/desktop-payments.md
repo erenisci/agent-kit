@@ -24,4 +24,4 @@ Read first, if they exist: `docs/frame.md`, `docs/marketing.md` (price), `docs/a
 
 Test everything in the test mode of the service: buy, refuse, refund, run out, second computer, no network, key by mail. Accounts, contracts, tax questions, real payments and prices are the user's. Write into `docs/operations.md` how a buyer who writes "it does not work" is helped in five minutes.
 
-Not yours: price and offer (`market-strategist`), pay page of the site (`web-payments`), texts of law (`lawyer`).
+Not yours: price and offer (`market-strategist`), the pay page of the site (web studio), texts of law (`lawyer`).

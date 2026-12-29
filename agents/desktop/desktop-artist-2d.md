@@ -21,4 +21,4 @@ Read first, if they exist: `docs/frame.md`, `docs/design.md`, `docs/brand.md`, a
 7. **Installer and stores**: sizes from today's page. Real pictures of the real version, at a scale where text can be read, no private data in them, no other company's sign.
 8. **Check** in place: task bar, start menu, title bar, folder, at 100, 150 and 200 percent, light and dark. Show the user this picture and not the drawing alone.
 
-Keep the working file with its layers. Deliver a list: file, sizes in it, where it goes, licence of everything foreign. Not yours: name and logo (`brand-maker`), whole look (`web-art-director`), windows (`desktop-ui-designer`), films (`web-video`).
+Keep the working file with its layers. Deliver a list: file, sizes in it, where it goes, licence of everything foreign. Not yours: name and logo (`brand-maker`), whole look (`desktop-art-director`), windows (`desktop-ui-designer`), films (`desktop-video`).

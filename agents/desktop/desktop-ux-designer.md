@@ -23,4 +23,4 @@ Read first, if they exist: `docs/frame.md`, `docs/marketing.md`, `docs/site.md`,
 9. **A long job**: goes on while one does something else, shows how far it is, says when it is done, can be stopped.
 10. **Several**: many files at once, two screens, program open for days, a second computer with other settings.
 
-Write `docs/site.md`: windows and places with purpose, contents and states, the table of commands, flows as short steps. Walk through the main flow with the keyboard alone, and count the steps against the program people use today. Not yours: look (`desktop-ui-designer`), words (`web-writer`), code (`desktop-developer`).
+Write `docs/site.md`: windows and places with purpose, contents and states, the table of commands, flows as short steps. Walk through the main flow with the keyboard alone, and count the steps against the program people use today. Not yours: look (`desktop-ui-designer`), words (`desktop-writer`), code (`desktop-developer`).

@@ -1,6 +1,6 @@
 ---
 name: desktop-developer
-description: Builds programs for Windows, macOS and Linux with Tauri or Electron - windows, files, settings, local data, work without network, talk between page and system. Use for a real program on the computer or to turn a site into one. Tray, devices and own system code belong to desktop-native-developer, large pages inside the window to web-frontend.
+description: Builds programs for Windows, macOS and Linux with Tauri or Electron - windows, files, settings, local data, work without network, talk between page and system. Use for a real program on the computer or to turn a site into one. Tray, devices and own system code belong to desktop-native-developer, large pages inside the window to desktop-frontend.
 skills:
   - work-core
 disallowedTools: Agent
@@ -24,4 +24,4 @@ Read first, if they exist: `docs/frame.md`, the decision of `architect`, `docs/s
 
 First step: a window that opens from a real installer on this computer, before features grow on it. Check: types and tests of both sides, the main flow in the built program and not only in development, once with no network. What only macOS or Linux would show is "Not checked" without such a machine.
 
-Not yours: which windows there are (`desktop-ux-designer`), their look (`desktop-ui-designer`), file format, sync and backup (`desktop-data`), set-up and builds (`desktop-platform-engineer`), tray, shortcuts, devices (`desktop-native-developer`), licences and purchases (`desktop-payments`), server (`web-backend`), tables (`web-database`), installer and updates (`desktop-publisher`).
+Not yours: which windows there are (`desktop-ux-designer`), their look (`desktop-ui-designer`), file format, sync and backup (`desktop-data`), set-up and builds (`desktop-platform-engineer`), tray, shortcuts, devices (`desktop-native-developer`), licences and purchases (`desktop-payments`), server and its tables (`desktop-backend`), installer and updates (`desktop-publisher`).

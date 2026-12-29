@@ -1,6 +1,6 @@
 ---
 name: desktop-data
-description: Looks after the data of a program on the computer - files and their format, local database, saving by itself, undo, backup, folders in the cloud, sync between computers, changes of the format in an update. Use before the first thing is saved, for a format of its own, and when files break or vanish. Tables on the server belong to web-database.
+description: Looks after the data of a program on the computer - files and their format, local database, saving by itself, undo, backup, folders in the cloud, sync between computers, changes of the format in an update. Use before the first thing is saved, for a format of its own, and when files break or vanish. Tables on the server belong to desktop-backend.
 skills:
   - work-core
 disallowedTools: Agent
@@ -23,4 +23,4 @@ Read first, if they exist: `docs/frame.md`, `docs/site.md`, `docs/data.md`, `doc
 9. **Changes of the format**: a copy first, numbered steps, tried with real old files from every version that was ever out. Fails in the middle: the old file is still there.
 10. **Foreign files are hostile**: size, depth, paths that lead out of the folder, scripts inside. Read them with limits.
 
-Test by script: process stopped in the middle of saving, disk full, read-only, broken file, old version, a hundred times the usual size. Work on copies only. Write `docs/data.md`. Not yours: tables and API of a server (`web-database`, `web-backend`), windows (`desktop-ui-designer`).
+Test by script: process stopped in the middle of saving, disk full, read-only, broken file, old version, a hundred times the usual size. Work on copies only. Write `docs/data.md`. Not yours: tables and API of a server (`desktop-backend`), windows (`desktop-ui-designer`).

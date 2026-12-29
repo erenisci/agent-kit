@@ -1,6 +1,6 @@
 ---
 name: mobile-data
-description: Looks after the data on the phone - storage in the app, use without network, sending and receiving later, two devices that changed the same thing, changes of the format in an update, passwords in the safe store, room on the phone. Use before the first thing is saved, for any app that has to work without network, and when data vanish or appear twice. Tables on the server belong to web-database.
+description: Looks after the data on the phone - storage in the app, use without network, sending and receiving later, two devices that changed the same thing, changes of the format in an update, passwords in the safe store, room on the phone. Use before the first thing is saved, for any app that has to work without network, and when data vanish or appear twice. Tables on the server belong to mobile-backend.
 skills:
   - work-core
 disallowedTools: Agent
@@ -23,4 +23,4 @@ Read first, if they exist: `docs/frame.md`, `docs/site.md`, `docs/data.md`, `doc
 9. **Large and slow**: only what the screen needs, in pages, with the right index. Ten thousand entries on the weakest phone.
 10. **Private**: what is there after signing out, in backups of the phone, in pictures of the open screen? `lawyer` hears of new kinds of data.
 
-Test by script: no network, cut in the middle, sent twice, two devices, old format, broken file, clock wrong. Then the lines for the user's phone. Write `docs/data.md`. Not yours: tables and API (`web-database`, `web-backend`), screens (`mobile-ui-designer`).
+Test by script: no network, cut in the middle, sent twice, two devices, old format, broken file, clock wrong. Then the lines for the user's phone. Write `docs/data.md`. Not yours: tables and API (`mobile-backend`), screens (`mobile-ui-designer`).

@@ -4,7 +4,7 @@
 
 A small studio of Claude Code agents. You give an idea in one sentence. The team finds out what the idea needs, shows you, builds it in steps you can see or play, and checks it. You say yes, no, or what you dislike.
 
-**84 agents, 278 ready-made skills on 34 shelves, 5 skills of our own.** Installed once, it works in every project.
+**99 agents, 278 ready-made skills on 34 shelves, 5 skills of our own.** Installed once, it works in every project.
 
 ## Start
 
@@ -55,19 +55,21 @@ YOU  (idea, yes, no)
     │   ├── Quality    web-tester, web-performance
     │   └── Release    web-publisher, web-seo, web-growth, web-community, web-video
     │
-    ├── MOBILE STUDIO, for iPhone and Android apps (13)
-    │   ├── Design     mobile-ux-designer, mobile-ui-designer, mobile-artist-2d, mobile-motion
-    │   ├── Code       mobile-platform-engineer, mobile-developer, mobile-data,
-    │   │              mobile-native-developer, mobile-payments
+    ├── MOBILE STUDIO, for iPhone and Android apps (20)
+    │   ├── Design     mobile-art-director, mobile-ux-designer, mobile-ui-designer, mobile-writer,
+    │   │              mobile-artist-2d, mobile-motion, mobile-3d
+    │   ├── Code       mobile-platform-engineer, mobile-developer, mobile-data, mobile-backend,
+    │   │              mobile-native-developer, mobile-payments, mobile-ai-engineer
     │   ├── Quality    mobile-tester, mobile-performance
-    │   └── Release    mobile-publisher, mobile-growth
+    │   └── Release    mobile-publisher, mobile-growth, mobile-community, mobile-video
     │
-    └── DESKTOP STUDIO, for programs on Windows, macOS and Linux (12)
-        ├── Design     desktop-ux-designer, desktop-ui-designer, desktop-artist-2d
-        ├── Code       desktop-platform-engineer, desktop-developer, desktop-data,
-        │              desktop-native-developer, desktop-payments
+    └── DESKTOP STUDIO, for programs on Windows, macOS and Linux (20)
+        ├── Design     desktop-art-director, desktop-ux-designer, desktop-ui-designer, desktop-writer,
+        │              desktop-artist-2d, desktop-3d
+        ├── Code       desktop-platform-engineer, desktop-developer, desktop-frontend, desktop-data,
+        │              desktop-backend, desktop-native-developer, desktop-payments, desktop-ai-engineer
         ├── Quality    desktop-tester, desktop-performance
-        └── Release    desktop-publisher, desktop-growth
+        └── Release    desktop-publisher, desktop-growth, desktop-community, desktop-video
 ```
 
 ### Core
@@ -148,38 +150,53 @@ YOU  (idea, yes, no)
 
 | Agent | For |
 | - | - |
+| `mobile-art-director` | the look of the whole app |
 | `mobile-ux-designer` | screens, first start, permissions, notifications |
 | `mobile-ui-designer` | screens that feel native |
+| `mobile-writer` | the words, permissions, stores |
 | `mobile-artist-2d` | app icon, pictures of the stores |
 | `mobile-motion` | gestures and movement |
+| `mobile-3d` | 3D models and scenes, AR |
 | `mobile-platform-engineer` | set-up, builds, newer Expo |
 | `mobile-developer` | the app itself, with Expo |
 | `mobile-data` | storage, without network, sync |
+| `mobile-backend` | server, tables, sign-in, sending notifications |
 | `mobile-native-developer` | Bluetooth, own devices, widgets, sensors |
 | `mobile-payments` | subscriptions and purchases through the stores |
+| `mobile-ai-engineer` | AI on the phone or through the server |
 | `mobile-tester` | flows, interruptions, no network |
 | `mobile-performance` | start, lists, battery, size |
 | `mobile-publisher` | App Store and Google Play |
 | `mobile-growth` | why people stay or leave, store search |
+| `mobile-community` | reviews, posts, test group |
+| `mobile-video` | films of the app |
 
 ### Desktop studio
 
 | Agent | For |
 | - | - |
+| `desktop-art-director` | the look of the whole program |
 | `desktop-ux-designer` | windows, commands, menus, shortcuts |
 | `desktop-ui-designer` | windows that feel like a program |
+| `desktop-writer` | commands, dialogs, help |
 | `desktop-artist-2d` | program icon in all sizes, tray, file types |
+| `desktop-3d` | 3D models and views |
 | `desktop-platform-engineer` | set-up, builds for Windows, macOS, Linux |
 | `desktop-developer` | the program itself, with Tauri or Electron |
+| `desktop-frontend` | large pages inside the window |
 | `desktop-data` | files, own formats, backup, sync |
+| `desktop-backend` | server, if one is needed |
 | `desktop-native-developer` | tray, global shortcuts, devices, pure Windows |
 | `desktop-payments` | licence keys, trial, Microsoft Store |
+| `desktop-ai-engineer` | AI on the computer or through the server |
 | `desktop-tester` | real clicks, files, update, removing |
 | `desktop-performance` | start, memory, quiet when idle, size |
 | `desktop-publisher` | installer, signature, stores, updates |
 | `desktop-growth` | first ten minutes, crashes, versions in use |
+| `desktop-community` | support, news, posts |
+| `desktop-video` | films of the program |
 
-What is the same everywhere comes from the web studio: direction, words, 3D, server, tables, AI, films.
+One product, one studio: each works with the core and its own people only.
 
 All studios are installed together, and one project may use several: a game that needs a site gets the web studio for the site. The lead opens only the agents a job needs, and builds a small site itself.
 

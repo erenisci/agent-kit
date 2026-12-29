@@ -5,6 +5,8 @@ date: 2026-12-29
 ---
 # A mobile studio that borrows from the web studio
 
+**The borrowing from the web studio ended on the same day: decision 0015.** The rest holds.
+
 ## Decision
 
 `agents/mobile/` holds only what is different on a phone: flows, screens, icon and store pictures, gestures, set-up and builds, app code, data without network, code for the hardware, purchases through the stores, tests, speed, stores, and why people stay. Direction, words, 3D, server, tables, AI and films come from the web studio. The usual base is Expo.

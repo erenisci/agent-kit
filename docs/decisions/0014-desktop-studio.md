@@ -5,6 +5,8 @@ date: 2026-12-29
 ---
 # A desktop studio
 
+**The borrowing from the web studio ended on the same day: decision 0015.** The rest holds.
+
 ## Decision
 
 `agents/desktop/` holds what is different on the computer: commands and windows, icon, set-up and builds for three systems, code, files, own system code, licences, tests, speed, signature and updates, and why people stay. Direction, words, 3D, server, tables, AI, films, large pages and movement come from the web studio. `architect` chooses between Tauri, Electron and pure Windows; Tauri is the usual one for something small.

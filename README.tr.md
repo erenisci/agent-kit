@@ -4,7 +4,7 @@
 
 Claude Code ajanlarından kurulu küçük bir stüdyo. Fikrini tek cümleyle söylersin. Ekip fikrin neye ihtiyacı olduğunu bulur, sana gösterir, görebileceğin veya oynayabileceğin adımlarla yapar ve denetler. Sen evet, hayır ya da neyi beğenmediğini söylersin.
 
-**84 ajan, 34 rafta 278 hazır skill, 5 kendi skill'imiz.** Bir kez kurulur, her projede çalışır.
+**99 ajan, 34 rafta 278 hazır skill, 5 kendi skill'imiz.** Bir kez kurulur, her projede çalışır.
 
 ## Nasıl kullanılır
 
@@ -59,19 +59,21 @@ SEN  (fikir, evet, hayır)
     │   ├── Kalite       web-tester, web-performance
     │   └── Yayın        web-publisher, web-seo, web-growth, web-community, web-video
     │
-    ├── MOBİL STÜDYO, iPhone ve Android uygulamaları için (13)
-    │   ├── Tasarım      mobile-ux-designer, mobile-ui-designer, mobile-artist-2d, mobile-motion
-    │   ├── Kod          mobile-platform-engineer, mobile-developer, mobile-data,
-    │   │                mobile-native-developer, mobile-payments
+    ├── MOBİL STÜDYO, iPhone ve Android uygulamaları için (20)
+    │   ├── Tasarım      mobile-art-director, mobile-ux-designer, mobile-ui-designer, mobile-writer,
+    │   │                mobile-artist-2d, mobile-motion, mobile-3d
+    │   ├── Kod          mobile-platform-engineer, mobile-developer, mobile-data, mobile-backend,
+    │   │                mobile-native-developer, mobile-payments, mobile-ai-engineer
     │   ├── Kalite       mobile-tester, mobile-performance
-    │   └── Yayın        mobile-publisher, mobile-growth
+    │   └── Yayın        mobile-publisher, mobile-growth, mobile-community, mobile-video
     │
-    └── MASAÜSTÜ STÜDYOSU, Windows, macOS ve Linux programları için (12)
-        ├── Tasarım      desktop-ux-designer, desktop-ui-designer, desktop-artist-2d
-        ├── Kod          desktop-platform-engineer, desktop-developer, desktop-data,
-        │                desktop-native-developer, desktop-payments
+    └── MASAÜSTÜ STÜDYOSU, Windows, macOS ve Linux programları için (20)
+        ├── Tasarım      desktop-art-director, desktop-ux-designer, desktop-ui-designer, desktop-writer,
+        │                desktop-artist-2d, desktop-3d
+        ├── Kod          desktop-platform-engineer, desktop-developer, desktop-frontend, desktop-data,
+        │                desktop-backend, desktop-native-developer, desktop-payments, desktop-ai-engineer
         ├── Kalite       desktop-tester, desktop-performance
-        └── Yayın        desktop-publisher, desktop-growth
+        └── Yayın        desktop-publisher, desktop-growth, desktop-community, desktop-video
 ```
 
 ### Temel
@@ -152,38 +154,53 @@ SEN  (fikir, evet, hayır)
 
 | Ajan | Ne işe yarar |
 | - | - |
+| `mobile-art-director` | genel görünüm |
 | `mobile-ux-designer` | ekranlar, ilk açılış, izinler, bildirimler |
 | `mobile-ui-designer` | telefona ait hissettiren ekranlar |
+| `mobile-writer` | metinler, izin cümleleri, mağaza yazısı |
 | `mobile-artist-2d` | uygulama ikonu, mağaza görselleri |
 | `mobile-motion` | dokunma hareketleri ve animasyon |
+| `mobile-3d` | 3D model ve sahne, AR |
 | `mobile-platform-engineer` | kurulum, derleme, Expo güncelleme |
 | `mobile-developer` | uygulamanın kendisi, Expo ile |
 | `mobile-data` | telefonda saklama, internetsiz kullanım, eşitleme |
+| `mobile-backend` | sunucu, tablolar, giriş, bildirim gönderme |
 | `mobile-native-developer` | Bluetooth, kendi cihazların, widget, sensörler |
 | `mobile-payments` | mağaza üzerinden abonelik ve satın alma |
+| `mobile-ai-engineer` | telefonda veya sunucuda yapay zekâ |
 | `mobile-tester` | akışlar, yarıda kesilme, internetsiz kullanım |
 | `mobile-performance` | açılış, listeler, pil, boyut |
 | `mobile-publisher` | App Store ve Google Play |
 | `mobile-growth` | insanlar neden kalıyor veya gidiyor, mağaza araması |
+| `mobile-community` | yorumlar, paylaşımlar, deneme grubu |
+| `mobile-video` | uygulamanın filmleri |
 
 ### Masaüstü stüdyosu
 
 | Ajan | Ne işe yarar |
 | - | - |
+| `desktop-art-director` | genel görünüm |
 | `desktop-ux-designer` | pencereler, komutlar, menüler, kısayollar |
 | `desktop-ui-designer` | site gibi değil, program gibi hissettiren pencereler |
+| `desktop-writer` | komutlar, uyarılar, yardım metinleri |
 | `desktop-artist-2d` | her boyutta program ikonu, tepsi, dosya türleri |
+| `desktop-3d` | 3D model ve görünüm |
 | `desktop-platform-engineer` | kurulum, Windows, macOS ve Linux derlemeleri |
 | `desktop-developer` | programın kendisi, Tauri veya Electron ile |
+| `desktop-frontend` | pencerenin içindeki büyük ekranlar |
 | `desktop-data` | dosyalar, kendi biçimlerimiz, yedek, eşitleme |
+| `desktop-backend` | gerekiyorsa sunucu |
 | `desktop-native-developer` | tepsi, genel kısayollar, cihazlar, saf Windows |
 | `desktop-payments` | lisans anahtarı, deneme süresi, Microsoft Store |
+| `desktop-ai-engineer` | bilgisayarda veya sunucuda yapay zekâ |
 | `desktop-tester` | gerçek tıklamalar, dosyalar, güncelleme, kaldırma |
 | `desktop-performance` | açılış, bellek, boştayken sessizlik, boyut |
 | `desktop-publisher` | kurulum dosyası, imza, mağazalar, güncelleme |
 | `desktop-growth` | ilk on dakika, çökmeler, kullanılan sürümler |
+| `desktop-community` | destek, yenilikler, paylaşımlar |
+| `desktop-video` | programın filmleri |
 
-Her yerde aynı olan işler web stüdyosundan gelir: genel görünüm, metin, 3D, sunucu, tablolar, yapay zekâ, film.
+Bir ürün, bir stüdyo: her stüdyo yalnızca temel ekip ve kendi ajanlarıyla çalışır.
 
 Bütün stüdyolar birlikte kurulur ve bir proje birkaçını birden kullanabilir: site isteyen bir oyun, sitesi için web stüdyosunu açar. Beyin yalnızca işe gereken ajanları çağırır, küçük bir siteyi kendisi yapar.
 

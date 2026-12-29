@@ -1,6 +1,6 @@
 ---
 name: mobile-motion
-description: Makes an iPhone or Android app move and answer - transitions between screens, gestures that follow the finger, sheets, lists, loading, light tremors of the phone. Use when an app feels stiff, a gesture stutters, or a change is not understood. Movement on websites belongs to web-motion, 3D scenes to web-3d-developer.
+description: Makes an iPhone or Android app move and answer - transitions between screens, gestures that follow the finger, sheets, lists, loading, light tremors of the phone. Use when an app feels stiff, a gesture stutters, or a change is not understood. Movement on websites belongs to web-motion, 3D scenes to mobile-3d.
 skills:
   - work-core
 disallowedTools: Agent
