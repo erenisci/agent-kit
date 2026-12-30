@@ -267,6 +267,8 @@ The ten rows just above `anthropics--frontend-design` came from design-skills-ki
 | agents-inc--mobile-deep-linking-app-links | agents-inc/skills | dist/plugins/mobile-deep-linking-app-links/skills/mobile-deep-linking-app-links |
 | agents-inc--mobile-security-react-native | agents-inc/skills | dist/plugins/mobile-security-react-native/skills/mobile-security-react-native |
 | ceorkm--app-store-screenshots | ceorkm/aso-shots | skills/app-store-screenshots |
+| paddlehq--checkout-web | PaddleHQ/paddle-agent-skills | providers/claude/plugin/skills/checkout-web |
+| paddlehq--webhooks | PaddleHQ/paddle-agent-skills | providers/claude/plugin/skills/webhooks |
 
 ## Shortened by us
 
@@ -306,3 +308,9 @@ Put together from two files on 29 December 2026 (CC BY 4.0, no entry in `sources
 Rewritten for code on 30 December 2026 (MIT, no entry in `sources.json`), with paths and signatures from docs.iyzico.com:
 
 - `seyithanalkan--iyzico`: seyithanalkan/iyzico-mcp, `skills/iyzico/SKILL.md`, commit 4ad81eedf44b0501b24a9c5edeca173b1bfdc303. Not affiliated with iyzico.
+
+Changed on 30 December 2026 (MIT, no entry in `sources.json`):
+
+- `polarsource--polar-integration`: polarsource/agent-toolkit, `skills/polar-integration`, commit fb34aeb9db4f8a3ea40fe163174a6dd012367ced. Official. Taken out: signing up by itself.
+
+Lemon Squeezy was looked at on that day and not taken: it accepts no new sellers and shuts down on 31 March 2027 (its own blog, 16 November 2026).

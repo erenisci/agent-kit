@@ -4,7 +4,7 @@
 
 Claude Code ajanlarından kurulu küçük bir stüdyo. Fikrini tek cümleyle söylersin. Ekip fikrin neye ihtiyacı olduğunu bulur, sana gösterir, görebileceğin veya oynayabileceğin adımlarla yapar ve denetler. Sen evet, hayır ya da neyi beğenmediğini söylersin.
 
-**99 ajan, 34 rafta 279 hazır skill, 5 kendi skill'imiz.** Bir kez kurulur, her projede çalışır.
+**99 ajan, 34 rafta 282 hazır skill, 5 kendi skill'imiz.** Bir kez kurulur, her projede çalışır.
 
 ## Nasıl kullanılır
 
@@ -247,4 +247,4 @@ Ajanlar birbirini ve sohbeti görmez, her birine işi beyin yazar. Bir ajan önc
 
 ## Kimin emeği
 
-Ajan metinleri bizim, büyük açık koleksiyonlar okunduktan sonra yazıldı. 279 skill'in 261'i olduğu gibi alındı, 18'ini biz değiştirdik. Her klasör yazarına ait ve lisansını taşır. Lisans dosyası olmayan birkaçını kontrol ve `library/SOURCES.md` adıyla söyler.
+Ajan metinleri bizim, büyük açık koleksiyonlar okunduktan sonra yazıldı. 282 skill'in 263'ü olduğu gibi alındı, 19'unu biz değiştirdik. Her klasör yazarına ait ve lisansını taşır. Lisans dosyası olmayan birkaçını kontrol ve `library/SOURCES.md` adıyla söyler.

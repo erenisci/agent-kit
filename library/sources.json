@@ -1593,5 +1593,17 @@
   "path": "skills/app-store-screenshots",
   "commit": "1856b909bc8a521a80a98d50d44415b2eb28a12f",
   "kitCommit": "1856b909bc8a521a80a98d50d44415b2eb28a12f"
+ },
+ "paddlehq--checkout-web": {
+  "repo": "PaddleHQ/paddle-agent-skills",
+  "path": "providers/claude/plugin/skills/checkout-web",
+  "commit": "26447d6b3047df10ff32e2fc1699b112ebbead7a",
+  "kitCommit": "26447d6b3047df10ff32e2fc1699b112ebbead7a"
+ },
+ "paddlehq--webhooks": {
+  "repo": "PaddleHQ/paddle-agent-skills",
+  "path": "providers/claude/plugin/skills/webhooks",
+  "commit": "26447d6b3047df10ff32e2fc1699b112ebbead7a",
+  "kitCommit": "26447d6b3047df10ff32e2fc1699b112ebbead7a"
  }
 }

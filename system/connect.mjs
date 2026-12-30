@@ -28,6 +28,8 @@ const servers = {
   // your own account
   supabase: { for: "web-database, web-backend, mobile-backend, desktop-backend", does: "tables, logs and documentation of one Supabase project. Reading only", need: "login, value = project reference", value: /^[a-z0-9]{15,30}$/, url: "https://mcp.supabase.com/mcp?project_ref={value}&read_only=true" },
   stripe: { for: "web-payments", does: "Stripe's documentation and your account. Choose the sandbox when you sign in", need: "login", ...online("https://mcp.stripe.com") },
+  polar: { for: "web-payments, desktop-payments", does: "Polar's sandbox: products, orders, licence keys. No real money", need: "login", ...online("https://mcp.polar.sh/mcp/polar-sandbox") },
+  paddle: { for: "web-payments, desktop-payments", does: "the live Paddle account, reading only unless you allow more in Paddle", need: "login", ...online("https://mcp.paddle.com/mcp") },
   paypal: { for: "web-payments", does: "PayPal account", need: "login", ...online("https://mcp.paypal.com/mcp") },
   resend: { for: "web-payments, web-community", does: "mail of the site: domains, deliveries. It can send", need: "login", ...online("https://mcp.resend.com/mcp") },
   sanity: { for: "web-cms", does: "content in Sanity", need: "login", ...online("https://mcp.sanity.io") },

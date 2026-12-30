@@ -11,7 +11,7 @@ license: MIT
 **Read the source first.** Index: `https://docs.iyzico.com/llms.txt`. Every page can be read as text with `.md` at its end. Context7: `/websites/iyzico`, `/iyzico/iyzipay-node`. Official packages: `iyzipay` for Node, also PHP, Python, Java, .NET. Prices, limits and fields change: look before you build.
 
 ## Does it fit?
-- For a business that sells from Türkiye and is a merchant at iyzico; what is needed for the account, and the commission, stand on their pages: ask the user, do not guess. The seller stays the seller: tax and invoice are theirs. Whoever sells worldwide should compare a service that sells in its own name (Paddle, Polar, Lemon Squeezy).
+- For a business that sells from Türkiye and is a merchant at iyzico; what is needed for the account, and the commission, stand on their pages: ask the user, do not guess. The seller stays the seller: tax and invoice are theirs. Whoever sells worldwide should compare a service that sells in its own name (Polar, Paddle).
 - Subscriptions are an **add-on with a fee** and must be bought in the panel. It cannot be used together with the add-on for stored cards.
 
 ## Set up

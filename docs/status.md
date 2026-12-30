@@ -7,7 +7,7 @@ updated: 2026-12-29
 ## Now
 
 - Core (17 agents) and game studio (20) are written, installed and examined, each with one or two short tasks.
-- Web studio (22 agents, 56 new skills, 30 connections for single projects) is written and installed (decision 0011). It has **not been examined**; the technical checks passed on 29 December 2026.
+- Web studio (22 agents, 60 new skills, 32 connections for single projects) is written and installed (decision 0011). It has **not been examined**; the technical checks passed on 29 December 2026.
 - Mobile studio (20 agents, 24 new skills) for iPhone and Android apps (decision 0012), and desktop studio (20 agents, 20 new skills) for programs on Windows, macOS and Linux (decision 0014). Not examined. No phone or emulator has been connected yet; the tools of the desktop tester were tried with a small Electron program.
 - Skills that no agent used (training models, data analysis, desktop programs, tools for building skills) left the kit on 29 December 2026: 16 skills, four shelves.
 - The kit is being made ready for its first public commit. Everything personal was moved out (decision 0010).

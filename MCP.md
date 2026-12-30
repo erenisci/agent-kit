@@ -35,6 +35,7 @@ Then open Claude Code again. A service with an account: type `/mcp` and sign in,
 | `shopify` | no | `web-cms` | Sends usage data, also your last message, unless `OPT_OUT_INSTRUMENTATION=true`. The command sets it |
 | `supabase` | yes | `web-database`, `web-backend` | One project, reading only. Use a project for development, not the live one |
 | `stripe`, `paypal`, `resend` | yes | `web-payments`, `web-community` | They can move money or send mail: sign in to the test account |
+| `polar`, `paddle` | yes | `web-payments`, `desktop-payments` | `polar` goes to the sandbox, no real money. `paddle` opens the live account; when you sign in it may only read, leave it so |
 | `wordpress`, `sanity` | yes | `web-cms` | WordPress needs the plugin MCP Adapter in the site, and shows only what the site releases |
 | `vercel`, `netlify`, `cloudflare` | yes | `web-publisher` | They can change what is live: each change needs your yes |
 | `mobile` | no | `mobile-tester` | mobile-mcp. Needs `adb` (https://developer.android.com/tools/releases/platform-tools, unpacked, folder in `PATH`, `ANDROID_HOME` set to the folder above it) and an Android phone with USB debugging, or an emulator. An iPhone on the cable needs a signed helper app from an Apple developer account: without it, open the app on the iPhone by hand. Usage data is switched off by the command |
