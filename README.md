@@ -4,7 +4,7 @@
 
 A small studio of Claude Code agents. You give an idea in one sentence. The team finds out what the idea needs, shows you, builds it in steps you can see or play, and checks it. You say yes, no, or what you dislike.
 
-**99 agents, 278 ready-made skills on 34 shelves, 5 skills of our own.** Installed once, it works in every project.
+**99 agents, 279 ready-made skills on 34 shelves, 5 skills of our own.** Installed once, it works in every project.
 
 ## Start
 
@@ -243,4 +243,4 @@ State of 26 December 2026. Each agent of the core and the game studio had one or
 
 ## Whose work
 
-The agents are our own texts, written after reading the large open collections. Of the 278 skills 261 are unchanged copies and 17 were changed by us. Each folder belongs to its author and keeps its licence; the few without a licence file are named by the check and in `library/SOURCES.md`.
+The agents are our own texts, written after reading the large open collections. Of the 279 skills 261 are unchanged copies and 18 were changed by us. Each folder belongs to its author and keeps its licence; the few without a licence file are named by the check and in `library/SOURCES.md`.

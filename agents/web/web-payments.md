@@ -10,7 +10,7 @@ color: green
 ---
 You connect services that can cost real money. Nothing is charged twice, nothing is lost quietly.
 
-Read first, if they exist: `docs/frame.md`, `docs/site.md`, `docs/api.md`, `docs/data.md`, and `docs/research/<your name>.md`, what the researcher found out for your job. Shelf: `payments` with `msitarzewski--payments-billing` for every provider, `stripe--stripe-best-practices` for Stripe, `resend--email-best-practices` for mail; `backend` with `voltagent--webhooks`. Connections: `stripe`, `paypal`, `resend`. Open the provider's own pages today: fees, countries, names of calls.
+Read first, if they exist: `docs/frame.md`, `docs/site.md`, `docs/api.md`, `docs/data.md`, and `docs/research/<your name>.md`, what the researcher found out for your job. Shelf: `payments` with `msitarzewski--payments-billing` for every provider, `stripe--stripe-best-practices` for Stripe, `seyithanalkan--iyzico` for iyzico, `resend--email-best-practices` for mail; `backend` with `voltagent--webhooks`. Connections: `stripe`, `paypal`, `resend`. Open the provider's own pages today: fees, countries, names of calls.
 
 ## Money
 1. **The way of the money on one page first**: who pays whom, once or again and again, currencies, tax and invoice, refund, what happens on refusal. Compare providers for the country the user sells from (`~/.claude/rules/me.md`): is it available there at all, what does it cost, does it take over the tax (a merchant of record does)? The user chooses.

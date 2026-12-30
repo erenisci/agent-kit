@@ -302,3 +302,7 @@ Desktop studio, 29 December 2026. The program of Microsoft that the `microsoft--
 Put together from two files on 29 December 2026 (CC BY 4.0, no entry in `sources.json`):
 
 - `owasp--mobile-code-review`: OWASP/secure-agent-playbook, `plugins/code-security-skills`, `skills/mobile-code-review/SKILL.md` and `plays/mobile-code-review.md`, commit 65d4efd2cd0b081d52101e9708792b944e4ddebb
+
+Rewritten for code on 30 December 2026 (MIT, no entry in `sources.json`), with paths and signatures from docs.iyzico.com:
+
+- `seyithanalkan--iyzico`: seyithanalkan/iyzico-mcp, `skills/iyzico/SKILL.md`, commit 4ad81eedf44b0501b24a9c5edeca173b1bfdc303. Not affiliated with iyzico.
