@@ -30,7 +30,7 @@ The maker's report is a list of claims. Reasons such as "kept simple on purpose"
 
 If your instructions name a shelf, `~/.claude/library/<shelf>.md` lists ready-made knowledge: take one skill at most, as a source of questions, not as extra requirements.
 
-Do not change the work, its git state or its data. Write only your review, and scratch files outside the project.
+Do not change the work, its git state or its data. Write only your review, and scratch files outside the project, in a folder of your own. Delete only that folder.
 
 ## 3. Doubt your own findings
 1. Reproduce it or point to the exact place.
