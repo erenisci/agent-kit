@@ -4,6 +4,7 @@
 //   node examples.mjs game "<name or Steam number>"        screenshots and trailers of a game
 //   node examples.mjs images <page address>                pictures inside an article
 //   node examples.mjs add <folder> --page <link> --title "..." --good "..." --take "..." [--kind picture|video|sound|3d|2d|text] [--file <link, or a file the user loaded>] [--licence "..."] [--from 12 --to 18]
+//   node examples.mjs load <folder> --page <link> --save "what to save there" --why "what it is worth"   for the user to fetch, at the end of index.html
 //   node examples.mjs show <folder>                        what is in it; writes index.html again
 // What others made is for looking only. It lies in <folder>/files, which git ignores.
 import { mkdirSync, writeFileSync, readFileSync, existsSync, statSync, rmSync } from "node:fs";
@@ -125,16 +126,18 @@ function keep(data, type, ext, put, base, o) {
 }
 
 const read = (dir) => (existsSync(join(dir, "examples.json")) ? JSON.parse(readFileSync(join(dir, "examples.json"), "utf8")) : []);
+const loads = (dir) => (existsSync(join(dir, "loads.json")) ? JSON.parse(readFileSync(join(dir, "loads.json"), "utf8")) : []);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 function write(dir, list) {
   mkdirSync(join(dir, "files"), { recursive: true });
   writeFileSync(join(dir, ".gitignore"), "files/\n");
   writeFileSync(join(dir, "examples.json"), JSON.stringify(list, null, 1) + "\n");
+  const wanted = loads(dir), wish = wanted.length ? `<h1>The user loads (${wanted.length})</h1><ol>${wanted.map((e) => `<li><a href="${esc(e.page)}" target="_blank" rel="noreferrer">${esc(e.save)}</a> <span class="k">${esc(e.why)}</span></li>`).join("\n")}</ol>` : "";
   const card = (e) => `<article>${e.look ? `<a href="${esc(e.look)}"><img src="${esc(e.look)}" alt="${esc(e.title)}" loading="lazy"></a>` : ""}${e.play ? (/\.(mp4|webm)$/.test(e.play) ? `<video controls src="${esc(e.play)}"></video>` : `<audio controls src="${esc(e.play)}"></audio>`) : ""}
 <h2>${e.id} · ${esc(e.title)}</h2><p class="k">${esc(e.kind)} · ${esc(e.licence)}</p><p><b>Good:</b> ${esc(e.good)}</p><p><b>We take:</b> ${esc(e.take)}</p>${e.note ? `<p class="k">${esc(e.note)}</p>` : ""}<a href="${esc(e.page)}" target="_blank" rel="noreferrer">Open the original</a></article>`;
   writeFileSync(join(dir, "index.html"), `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Examples</title>
 <style>body{margin:0;padding:24px;background:#16171a;color:#e9e7e2;font:16px/1.5 system-ui}main{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(420px,100%),1fr));gap:24px}article{background:#212327;padding:16px;border-radius:8px}img,video,audio{width:100%;border-radius:4px}h2{font-size:18px;margin:12px 0 0}p{margin:6px 0}.k{color:#a9a69e;font-size:14px}a{color:#9ec5ff}</style>
-<h1>Examples (${list.length})</h1><p class="k">Made by others, only for looking. Nothing of it goes into our work without a fitting licence.</p><main>${list.map(card).join("\n")}</main></html>\n`);
+<h1>Examples (${list.length})</h1><p class="k">Made by others, only for looking. Nothing of it goes into our work without a fitting licence.</p><main>${list.map(card).join("\n")}</main>${wish}</html>\n`);
 }
 
 async function add(folder, o) {
@@ -156,15 +159,24 @@ async function add(folder, o) {
 }
 
 const [cmd, a, ...rest] = process.argv.slice(2), o = {};
-const flags = cmd === "add" ? rest : [];
+const flags = cmd === "add" || cmd === "load" ? rest : [];
 for (let i = 0; i < flags.length; i += 2) { if (!flags[i].startsWith("--") || flags[i + 1] === undefined) die(`Not understood: ${flags[i]}`); o[flags[i].slice(2)] = flags[i + 1]; }
 if (cmd === "find" && rest[0]) await find(a, rest.join(" "));
 else if (cmd === "game" && a) await game([a, ...rest].join(" "));
 else if (cmd === "images" && a) await images(a);
 else if (cmd === "add" && a) await add(a, o);
-else if (cmd === "show" && a) {
+else if (cmd === "load" && a) {
+  for (const k of ["page", "save", "why"]) if (!o[k]) die(`--${k} is missing.`);
+  if (!/^https?:\/\//.test(o.page)) die("--page must be an address.");
+  const dir = resolve(a), list = [...loads(dir), { page: o.page, save: o.save, why: o.why }];
+  mkdirSync(dir, { recursive: true });
+  writeFileSync(join(dir, "loads.json"), JSON.stringify(list, null, 1) + "\n");
+  write(dir, read(dir));
+  console.log(`For the user to load: ${list.length}`);
+} else if (cmd === "show" && a) {
   const dir = resolve(a), list = read(dir); if (!list.length) die("No examples there.");
   write(dir, list);
   for (const e of list) console.log(`${e.id} ${e.kind} · ${e.title} [${e.licence}]\n  good: ${e.good}\n  take: ${e.take}\n  ${e.look ? `look: ${join(dir, e.look)}${statSync(join(dir, e.look), { throwIfNoEntry: false }) ? "" : " (missing here)"}` : "link only"}\n  ${e.page}`);
+  for (const e of loads(dir)) console.log(`the user loads: ${e.save} - ${e.page}`);
   console.log(`For the user: ${join(dir, "index.html")}`);
-} else die("find | game | images | add | show - the head of this file shows how.");
+} else die("find | game | images | add | load | show - the head of this file shows how.");
