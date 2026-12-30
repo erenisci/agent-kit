@@ -41,6 +41,8 @@ Then open Claude Code again. A service with an account: type `/mcp` and sign in,
 | `mobile` | no | `mobile-tester` | mobile-mcp. Needs `adb` (https://developer.android.com/tools/releases/platform-tools, unpacked, folder in `PATH`, `ANDROID_HOME` set to the folder above it) and an Android phone with USB debugging, or an emulator. An iPhone on the cable needs a signed helper app from an Apple developer account: without it, open the app on the iPhone by hand. Usage data is switched off by the command |
 | `tauri` | no | `desktop-tester`, `desktop-developer` | Needs Rust and the plugin `tauri-plugin-mcp-bridge` in the project, in the development build only: in a release anybody on the computer could steer the program |
 | `microsoft-learn` | no | `desktop-native-developer`, `desktop-publisher` | Documentation of Microsoft |
+| `zotero` | no | `academic-source-keeper`, `academic-literature` | Zotero 7 or newer has to be open, with Settings, Advanced, "Allow other applications on this computer". Reading; writing only with your yes |
+| `anki` | no | `academic-exam-maker`, `academic-tutor` | Anki has to be open, with the add-on AnkiConnect. Without it the cards come as a text file that Anki imports |
 | `appllama` | yes | `mobile-ui-designer`, `mobile-ux-designer` | Screens of successful apps: to learn from, not to copy |
 | `revenuecat` | yes | `mobile-payments`, `mobile-growth` | Can change products and prices: each change needs your yes |
 | `expo` | yes | `mobile-developer`, `mobile-publisher` | Builds in the cloud: free up to a limit, then paid. Each build needs your yes |

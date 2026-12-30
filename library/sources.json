@@ -1605,5 +1605,305 @@
   "path": "providers/claude/plugin/skills/webhooks",
   "commit": "26447d6b3047df10ff32e2fc1699b112ebbead7a",
   "kitCommit": "26447d6b3047df10ff32e2fc1699b112ebbead7a"
+ },
+ "alterlab--academic-career": {
+  "repo": "AlterLab-IEU/AlterLab-Academic-Skills",
+  "path": "skills/writing-tools/alterlab-academic-career",
+  "commit": "ef837de0630953922228d16e20f41ca160a8c187",
+  "kitCommit": "ef837de0630953922228d16e20f41ca160a8c187"
+ },
+ "alterlab--ai-use-disclosure": {
+  "repo": "AlterLab-IEU/AlterLab-Academic-Skills",
+  "path": "skills/writing-tools/alterlab-ai-use-disclosure",
+  "commit": "ef837de0630953922228d16e20f41ca160a8c187",
+  "kitCommit": "ef837de0630953922228d16e20f41ca160a8c187"
+ },
+ "alterlab--citation-mgmt": {
+  "repo": "AlterLab-IEU/AlterLab-Academic-Skills",
+  "path": "skills/writing-tools/alterlab-citation-mgmt",
+  "commit": "ef837de0630953922228d16e20f41ca160a8c187",
+  "kitCommit": "ef837de0630953922228d16e20f41ca160a8c187"
+ },
+ "alterlab--citation-verifier": {
+  "repo": "AlterLab-IEU/AlterLab-Academic-Skills",
+  "path": "skills/core/alterlab-citation-verifier",
+  "commit": "ef837de0630953922228d16e20f41ca160a8c187",
+  "kitCommit": "ef837de0630953922228d16e20f41ca160a8c187"
+ },
+ "alterlab--dergipark": {
+  "repo": "AlterLab-IEU/AlterLab-Academic-Skills",
+  "path": "skills/turkish-academia/alterlab-dergipark",
+  "commit": "ef837de0630953922228d16e20f41ca160a8c187",
+  "kitCommit": "ef837de0630953922228d16e20f41ca160a8c187"
+ },
+ "alterlab--figure-qa": {
+  "repo": "AlterLab-IEU/AlterLab-Academic-Skills",
+  "path": "skills/visualization/alterlab-figure-qa",
+  "commit": "ef837de0630953922228d16e20f41ca160a8c187",
+  "kitCommit": "ef837de0630953922228d16e20f41ca160a8c187"
+ },
+ "alterlab--hypothesis-gen": {
+  "repo": "AlterLab-IEU/AlterLab-Academic-Skills",
+  "path": "skills/writing-tools/alterlab-hypothesis-gen",
+  "commit": "ef837de0630953922228d16e20f41ca160a8c187",
+  "kitCommit": "ef837de0630953922228d16e20f41ca160a8c187"
+ },
+ "alterlab--kvkk-dmp": {
+  "repo": "AlterLab-IEU/AlterLab-Academic-Skills",
+  "path": "skills/turkish-academia/alterlab-kvkk-dmp",
+  "commit": "ef837de0630953922228d16e20f41ca160a8c187",
+  "kitCommit": "ef837de0630953922228d16e20f41ca160a8c187"
+ },
+ "alterlab--literature-review": {
+  "repo": "AlterLab-IEU/AlterLab-Academic-Skills",
+  "path": "skills/writing-tools/alterlab-literature-review",
+  "commit": "ef837de0630953922228d16e20f41ca160a8c187",
+  "kitCommit": "ef837de0630953922228d16e20f41ca160a8c187"
+ },
+ "alterlab--meta-analysis": {
+  "repo": "AlterLab-IEU/AlterLab-Academic-Skills",
+  "path": "skills/social-science-workflow/alterlab-meta-analysis",
+  "commit": "ef837de0630953922228d16e20f41ca160a8c187",
+  "kitCommit": "ef837de0630953922228d16e20f41ca160a8c187"
+ },
+ "alterlab--missing-data": {
+  "repo": "AlterLab-IEU/AlterLab-Academic-Skills",
+  "path": "skills/social-science-workflow/alterlab-missing-data",
+  "commit": "ef837de0630953922228d16e20f41ca160a8c187",
+  "kitCommit": "ef837de0630953922228d16e20f41ca160a8c187"
+ },
+ "alterlab--mixed-methods": {
+  "repo": "AlterLab-IEU/AlterLab-Academic-Skills",
+  "path": "skills/research-tools/alterlab-mixed-methods",
+  "commit": "ef837de0630953922228d16e20f41ca160a8c187",
+  "kitCommit": "ef837de0630953922228d16e20f41ca160a8c187"
+ },
+ "alterlab--pdf-extract": {
+  "repo": "AlterLab-IEU/AlterLab-Academic-Skills",
+  "path": "skills/research-tools/alterlab-pdf-extract",
+  "commit": "ef837de0630953922228d16e20f41ca160a8c187",
+  "kitCommit": "ef837de0630953922228d16e20f41ca160a8c187"
+ },
+ "alterlab--pptx-posters": {
+  "repo": "AlterLab-IEU/AlterLab-Academic-Skills",
+  "path": "skills/writing-tools/alterlab-pptx-posters",
+  "commit": "ef837de0630953922228d16e20f41ca160a8c187",
+  "kitCommit": "ef837de0630953922228d16e20f41ca160a8c187"
+ },
+ "alterlab--qualitative-analysis": {
+  "repo": "AlterLab-IEU/AlterLab-Academic-Skills",
+  "path": "skills/social-science-workflow/alterlab-qualitative-analysis",
+  "commit": "ef837de0630953922228d16e20f41ca160a8c187",
+  "kitCommit": "ef837de0630953922228d16e20f41ca160a8c187"
+ },
+ "alterlab--qualitative-methods": {
+  "repo": "AlterLab-IEU/AlterLab-Academic-Skills",
+  "path": "skills/research-tools/alterlab-qualitative-methods",
+  "commit": "ef837de0630953922228d16e20f41ca160a8c187",
+  "kitCommit": "ef837de0630953922228d16e20f41ca160a8c187"
+ },
+ "alterlab--research-ethics": {
+  "repo": "AlterLab-IEU/AlterLab-Academic-Skills",
+  "path": "skills/research-tools/alterlab-research-ethics",
+  "commit": "ef837de0630953922228d16e20f41ca160a8c187",
+  "kitCommit": "ef837de0630953922228d16e20f41ca160a8c187"
+ },
+ "alterlab--results-transparency": {
+  "repo": "AlterLab-IEU/AlterLab-Academic-Skills",
+  "path": "skills/methodology/alterlab-results-transparency",
+  "commit": "ef837de0630953922228d16e20f41ca160a8c187",
+  "kitCommit": "ef837de0630953922228d16e20f41ca160a8c187"
+ },
+ "alterlab--scholar-eval": {
+  "repo": "AlterLab-IEU/AlterLab-Academic-Skills",
+  "path": "skills/writing-tools/alterlab-scholar-eval",
+  "commit": "ef837de0630953922228d16e20f41ca160a8c187",
+  "kitCommit": "ef837de0630953922228d16e20f41ca160a8c187"
+ },
+ "alterlab--scientific-slides": {
+  "repo": "AlterLab-IEU/AlterLab-Academic-Skills",
+  "path": "skills/writing-tools/alterlab-scientific-slides",
+  "commit": "ef837de0630953922228d16e20f41ca160a8c187",
+  "kitCommit": "ef837de0630953922228d16e20f41ca160a8c187"
+ },
+ "alterlab--scientific-viz": {
+  "repo": "AlterLab-IEU/AlterLab-Academic-Skills",
+  "path": "skills/visualization/alterlab-scientific-viz",
+  "commit": "ef837de0630953922228d16e20f41ca160a8c187",
+  "kitCommit": "ef837de0630953922228d16e20f41ca160a8c187"
+ },
+ "alterlab--scientific-writing": {
+  "repo": "AlterLab-IEU/AlterLab-Academic-Skills",
+  "path": "skills/writing-tools/alterlab-scientific-writing",
+  "commit": "ef837de0630953922228d16e20f41ca160a8c187",
+  "kitCommit": "ef837de0630953922228d16e20f41ca160a8c187"
+ },
+ "alterlab--sem-psychometrics": {
+  "repo": "AlterLab-IEU/AlterLab-Academic-Skills",
+  "path": "skills/social-science-workflow/alterlab-sem-psychometrics",
+  "commit": "ef837de0630953922228d16e20f41ca160a8c187",
+  "kitCommit": "ef837de0630953922228d16e20f41ca160a8c187"
+ },
+ "alterlab--statistical-analysis": {
+  "repo": "AlterLab-IEU/AlterLab-Academic-Skills",
+  "path": "skills/data-science/alterlab-statistical-analysis",
+  "commit": "ef837de0630953922228d16e20f41ca160a8c187",
+  "kitCommit": "ef837de0630953922228d16e20f41ca160a8c187"
+ },
+ "alterlab--survey-design": {
+  "repo": "AlterLab-IEU/AlterLab-Academic-Skills",
+  "path": "skills/research-tools/alterlab-survey-design",
+  "commit": "ef837de0630953922228d16e20f41ca160a8c187",
+  "kitCommit": "ef837de0630953922228d16e20f41ca160a8c187"
+ },
+ "alterlab--test-selection-guard": {
+  "repo": "AlterLab-IEU/AlterLab-Academic-Skills",
+  "path": "skills/methodology/alterlab-test-selection-guard",
+  "commit": "ef837de0630953922228d16e20f41ca160a8c187",
+  "kitCommit": "ef837de0630953922228d16e20f41ca160a8c187"
+ },
+ "alterlab--thesis-supervisor": {
+  "repo": "AlterLab-IEU/AlterLab-Academic-Skills",
+  "path": "skills/core/alterlab-thesis-supervisor",
+  "commit": "ef837de0630953922228d16e20f41ca160a8c187",
+  "kitCommit": "ef837de0630953922228d16e20f41ca160a8c187"
+ },
+ "alterlab--tr-academic-style": {
+  "repo": "AlterLab-IEU/AlterLab-Academic-Skills",
+  "path": "skills/turkish-academia/alterlab-tr-academic-style",
+  "commit": "ef837de0630953922228d16e20f41ca160a8c187",
+  "kitCommit": "ef837de0630953922228d16e20f41ca160a8c187"
+ },
+ "alterlab--tr-research-ethics": {
+  "repo": "AlterLab-IEU/AlterLab-Academic-Skills",
+  "path": "skills/turkish-academia/alterlab-tr-research-ethics",
+  "commit": "ef837de0630953922228d16e20f41ca160a8c187",
+  "kitCommit": "ef837de0630953922228d16e20f41ca160a8c187"
+ },
+ "alterlab--trdizin": {
+  "repo": "AlterLab-IEU/AlterLab-Academic-Skills",
+  "path": "skills/turkish-academia/alterlab-trdizin",
+  "commit": "ef837de0630953922228d16e20f41ca160a8c187",
+  "kitCommit": "ef837de0630953922228d16e20f41ca160a8c187"
+ },
+ "alterlab--tubitak-bideb": {
+  "repo": "AlterLab-IEU/AlterLab-Academic-Skills",
+  "path": "skills/turkish-academia/alterlab-tubitak-bideb",
+  "commit": "ef837de0630953922228d16e20f41ca160a8c187",
+  "kitCommit": "ef837de0630953922228d16e20f41ca160a8c187"
+ },
+ "alterlab--tubitak-proposal": {
+  "repo": "AlterLab-IEU/AlterLab-Academic-Skills",
+  "path": "skills/turkish-academia/alterlab-tubitak-proposal",
+  "commit": "ef837de0630953922228d16e20f41ca160a8c187",
+  "kitCommit": "ef837de0630953922228d16e20f41ca160a8c187"
+ },
+ "alterlab--venue-templates": {
+  "repo": "AlterLab-IEU/AlterLab-Academic-Skills",
+  "path": "skills/writing-tools/alterlab-venue-templates",
+  "commit": "ef837de0630953922228d16e20f41ca160a8c187",
+  "kitCommit": "ef837de0630953922228d16e20f41ca160a8c187"
+ },
+ "alterlab--yok-akademik": {
+  "repo": "AlterLab-IEU/AlterLab-Academic-Skills",
+  "path": "skills/turkish-academia/alterlab-yok-akademik",
+  "commit": "ef837de0630953922228d16e20f41ca160a8c187",
+  "kitCommit": "ef837de0630953922228d16e20f41ca160a8c187"
+ },
+ "alterlab--yok-tez": {
+  "repo": "AlterLab-IEU/AlterLab-Academic-Skills",
+  "path": "skills/turkish-academia/alterlab-yok-tez",
+  "commit": "ef837de0630953922228d16e20f41ca160a8c187",
+  "kitCommit": "ef837de0630953922228d16e20f41ca160a8c187"
+ },
+ "anthropics--docx": {
+  "repo": "anthropics/skills",
+  "path": "skills/docx",
+  "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+  "kitCommit": "719bc4d770751e89b8937629f83a2f87bcdef070"
+ },
+ "anthropics--pdf": {
+  "repo": "anthropics/skills",
+  "path": "skills/pdf",
+  "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+  "kitCommit": "719bc4d770751e89b8937629f83a2f87bcdef070"
+ },
+ "anthropics--pptx": {
+  "repo": "anthropics/skills",
+  "path": "skills/pptx",
+  "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+  "kitCommit": "719bc4d770751e89b8937629f83a2f87bcdef070"
+ },
+ "anthropics--xlsx": {
+  "repo": "anthropics/skills",
+  "path": "skills/xlsx",
+  "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+  "kitCommit": "719bc4d770751e89b8937629f83a2f87bcdef070"
+ },
+ "bevibing--tutor": {
+  "repo": "bevibing/tutor-skills",
+  "path": "skills/tutor",
+  "commit": "397110c9fefbc6bd5444277686600aec28063c05",
+  "kitCommit": "397110c9fefbc6bd5444277686600aec28063c05"
+ },
+ "bevibing--tutor-setup": {
+  "repo": "bevibing/tutor-skills",
+  "path": "skills/tutor-setup",
+  "commit": "397110c9fefbc6bd5444277686600aec28063c05",
+  "kitCommit": "397110c9fefbc6bd5444277686600aec28063c05"
+ },
+ "galaxy-dawn--paper-self-review": {
+  "repo": "Galaxy-Dawn/claude-scholar",
+  "path": "skills/paper-self-review",
+  "commit": "74244bc3279ed5448d815dc1e4202499932b0419",
+  "kitCommit": "74244bc3279ed5448d815dc1e4202499932b0419"
+ },
+ "galaxy-dawn--review-response": {
+  "repo": "Galaxy-Dawn/claude-scholar",
+  "path": "skills/review-response",
+  "commit": "74244bc3279ed5448d815dc1e4202499932b0419",
+  "kitCommit": "74244bc3279ed5448d815dc1e4202499932b0419"
+ },
+ "github--exam-ready": {
+  "repo": "github/awesome-copilot",
+  "path": "skills/exam-ready",
+  "commit": "ea868734db309b254d2aad21a2e6bc04b71f2304",
+  "kitCommit": "ea868734db309b254d2aad21a2e6bc04b71f2304"
+ },
+ "jellypod--concept-map": {
+  "repo": "Jellypod-Inc/school-skills",
+  "path": "skills/concept-map",
+  "commit": "cd484795e924e454caafd13ddc25c1ec76c48718",
+  "kitCommit": "cd484795e924e454caafd13ddc25c1ec76c48718"
+ },
+ "jellypod--lecture-to-study-guide": {
+  "repo": "Jellypod-Inc/school-skills",
+  "path": "skills/lecture-to-study-guide",
+  "commit": "cd484795e924e454caafd13ddc25c1ec76c48718",
+  "kitCommit": "cd484795e924e454caafd13ddc25c1ec76c48718"
+ },
+ "jellypod--rubric": {
+  "repo": "Jellypod-Inc/school-skills",
+  "path": "skills/rubric",
+  "commit": "cd484795e924e454caafd13ddc25c1ec76c48718",
+  "kitCommit": "cd484795e924e454caafd13ddc25c1ec76c48718"
+ },
+ "jellypod--socratic-tutor": {
+  "repo": "Jellypod-Inc/school-skills",
+  "path": "skills/socratic-tutor",
+  "commit": "cd484795e924e454caafd13ddc25c1ec76c48718",
+  "kitCommit": "cd484795e924e454caafd13ddc25c1ec76c48718"
+ },
+ "optimeta--answer-processing": {
+  "repo": "OPTIMETA/PAIDEIA",
+  "path": "plugins/paideia/skills/answer-processing",
+  "commit": "e31672fd03302e815645cdb8d18a5436fba78b0a",
+  "kitCommit": "e31672fd03302e815645cdb8d18a5436fba78b0a"
+ },
+ "optimeta--course-builder": {
+  "repo": "OPTIMETA/PAIDEIA",
+  "path": "plugins/paideia/skills/course-builder",
+  "commit": "e31672fd03302e815645cdb8d18a5436fba78b0a",
+  "kitCommit": "e31672fd03302e815645cdb8d18a5436fba78b0a"
  }
 }

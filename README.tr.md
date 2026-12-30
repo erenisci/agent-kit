@@ -4,7 +4,7 @@
 
 Claude Code ajanlarından kurulu küçük bir stüdyo. Fikrini tek cümleyle söylersin. Ekip fikrin neye ihtiyacı olduğunu bulur, sana gösterir, görebileceğin veya oynayabileceğin adımlarla yapar ve denetler. Sen evet, hayır ya da neyi beğenmediğini söylersin.
 
-**99 ajan, 34 rafta 282 hazır skill, 5 kendi skill'imiz.** Bir kez kurulur, her projede çalışır.
+**122 ajan, 38 rafta 335 hazır skill, 5 kendi skill'imiz.** Bir kez kurulur, her projede çalışır.
 
 ## Nasıl kullanılır
 
@@ -67,13 +67,22 @@ SEN  (fikir, evet, hayır)
     │   ├── Kalite       mobile-tester, mobile-performance
     │   └── Yayın        mobile-publisher, mobile-growth, mobile-community, mobile-video
     │
-    └── MASAÜSTÜ STÜDYOSU, Windows, macOS ve Linux programları için (20)
-        ├── Tasarım      desktop-art-director, desktop-ux-designer, desktop-ui-designer, desktop-writer,
-        │                desktop-artist-2d, desktop-3d
-        ├── Kod          desktop-platform-engineer, desktop-developer, desktop-frontend, desktop-data,
-        │                desktop-backend, desktop-native-developer, desktop-payments, desktop-ai-engineer
-        ├── Kalite       desktop-tester, desktop-performance
-        └── Yayın        desktop-publisher, desktop-growth, desktop-community, desktop-video
+    ├── MASAÜSTÜ STÜDYOSU, Windows, macOS ve Linux programları için (20)
+    │   ├── Tasarım      desktop-art-director, desktop-ux-designer, desktop-ui-designer, desktop-writer,
+    │   │                desktop-artist-2d, desktop-3d
+    │   ├── Kod          desktop-platform-engineer, desktop-developer, desktop-frontend, desktop-data,
+    │   │                desktop-backend, desktop-native-developer, desktop-payments, desktop-ai-engineer
+    │   ├── Kalite       desktop-tester, desktop-performance
+    │   └── Yayın        desktop-publisher, desktop-growth, desktop-community, desktop-video
+    │
+    └── AKADEMİK, okul, üniversite ve araştırma için (23)
+        ├── Dersler      academic-course-keeper, academic-transcriber, academic-note-maker, academic-tutor,
+        │                academic-problem-solver, academic-exam-maker, academic-planner
+        ├── Araştırma    academic-paper-reader, academic-literature, academic-method, academic-data-analyst,
+        │                academic-interview-analyst, academic-ethics
+        ├── Yazım        academic-writer, academic-editor, academic-source-keeper, academic-figure-maker,
+        │                academic-application-writer, academic-thesis-guide
+        └── Teslim       academic-document-maker, academic-presenter, academic-journal-publisher, academic-examiner
 ```
 
 ### Temel
@@ -200,6 +209,36 @@ SEN  (fikir, evet, hayır)
 | `desktop-community` | destek, yenilikler, paylaşımlar |
 | `desktop-video` | programın filmleri |
 
+### Akademik
+
+Dersler, ödevler, makaleler ve tezler için. Önce Türkiye'deki üniversitelere göre yapıldı (YÖK, TR Dizin, DergiPark, TÜBİTAK, Türkçe APA 7), Avrupa ve Amerika için de çalışır. Her şey kişinin kendi bilgisayarındaki tek bir okul klasöründe durur.
+
+| Ajan | Ne işe yarar |
+| - | - |
+| `academic-course-keeper` | okul klasörünü kurar; tarih, ödev ve hocanın sözünü unutmaz |
+| `academic-transcriber` | ders kaydını bu bilgisayarda yazıya döker |
+| `academic-note-maker` | ders notu ve özet |
+| `academic-tutor` | anlatır, soru sorar, zamanı gelince tekrar ettirir |
+| `academic-problem-solver` | soruları adım adım çözer, ikinci yoldan denetler |
+| `academic-exam-maker` | hocanın tarzında deneme sınavı, puanlama, kartlar |
+| `academic-planner` | çalışma planı, takvim |
+| `academic-paper-reader` | bir makaleyi veya kitabı baştan sona okur, sayfa numarasıyla |
+| `academic-literature` | YÖK Tez Merkezi, TR Dizin, DergiPark, sonra dünya |
+| `academic-method` | araştırma sorusu, desen, örneklem, anket |
+| `academic-data-analyst` | sayısal veriler ve testler |
+| `academic-interview-analyst` | görüşmeler ve açık uçlu yanıtlar |
+| `academic-ethics` | etik kurul, KVKK, izinler, benzerlik, yapay zekâ beyanı |
+| `academic-writer` | kullanıcının kendi üslubuyla taslak yazar |
+| `academic-editor` | metni düzeltir, üslubu korur |
+| `academic-source-keeper` | her kaynağın gerçekten var olduğunu denetler; APA 7, Türkçe APA ve diğerleri |
+| `academic-figure-maker` | baskıya uygun grafik ve çizimler |
+| `academic-application-writer` | TÜBİTAK, burs, niyet mektubu, özgeçmiş |
+| `academic-thesis-guide` | konudan savunmaya kadar tez |
+| `academic-document-maker` | şablona uygun Word ve PDF |
+| `academic-presenter` | sunum, konuşma notu, poster |
+| `academic-journal-publisher` | dergi seçimi, hakemlere yanıt |
+| `academic-examiner` | titiz bir hoca gibi denetler, düzeltmez |
+
 Bir ürün, bir stüdyo: her stüdyo yalnızca temel ekip ve kendi ajanlarıyla çalışır.
 
 Bütün stüdyolar birlikte kurulur ve bir proje birkaçını birden kullanabilir: site isteyen bir oyun, sitesi için web stüdyosunu açar. Beyin yalnızca işe gereken ajanları çağırır, küçük bir siteyi kendisi yapar.
@@ -226,7 +265,7 @@ Ajanlar birbirini ve sohbeti görmez, her birine işi beyin yazar. Bir ajan önc
 | Klasör veya dosya | İçinde ne var |
 | - | - |
 | `brain.md` | beynin kuralları |
-| `agents/core`, `agents/game`, `agents/web`, `agents/mobile`, `agents/desktop` | her ajan bir dosya |
+| `agents/core`, `agents/game`, `agents/web`, `agents/mobile`, `agents/desktop`, `agents/academic` | her ajan bir dosya |
 | `skills/` | kendi beş skill'imiz: `kickoff`, `studio` ve ajanların ortak kuralları |
 | `library/` | başkalarının hazır skill'leri. Raf (`<alan>.md`) o alana uyanları listeler |
 | `system/` | yardımcılar: skill güncelleme, durum satırı, site taraması, Krita ve Blender'ı açma, bir projeyi bir servise bağlama |
@@ -247,4 +286,4 @@ Ajanlar birbirini ve sohbeti görmez, her birine işi beyin yazar. Bir ajan önc
 
 ## Kimin emeği
 
-Ajan metinleri bizim, büyük açık koleksiyonlar okunduktan sonra yazıldı. 282 skill'in 263'ü olduğu gibi alındı, 19'unu biz değiştirdik. Her klasör yazarına ait ve lisansını taşır. Lisans dosyası olmayan birkaçını kontrol ve `library/SOURCES.md` adıyla söyler.
+Ajan metinleri bizim, büyük açık koleksiyonlar okunduktan sonra yazıldı. 335 skill'in 313'ü olduğu gibi alındı, 22'sini biz değiştirdik. Her klasör yazarına ait ve lisansını taşır. Lisans dosyası olmayan birkaçını kontrol ve `library/SOURCES.md` adıyla söyler.

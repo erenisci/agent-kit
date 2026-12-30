@@ -269,6 +269,56 @@ The ten rows just above `anthropics--frontend-design` came from design-skills-ki
 | ceorkm--app-store-screenshots | ceorkm/aso-shots | skills/app-store-screenshots |
 | paddlehq--checkout-web | PaddleHQ/paddle-agent-skills | providers/claude/plugin/skills/checkout-web |
 | paddlehq--webhooks | PaddleHQ/paddle-agent-skills | providers/claude/plugin/skills/webhooks |
+| alterlab--academic-career | AlterLab-IEU/AlterLab-Academic-Skills | skills/writing-tools/alterlab-academic-career |
+| alterlab--ai-use-disclosure | AlterLab-IEU/AlterLab-Academic-Skills | skills/writing-tools/alterlab-ai-use-disclosure |
+| alterlab--citation-mgmt | AlterLab-IEU/AlterLab-Academic-Skills | skills/writing-tools/alterlab-citation-mgmt |
+| alterlab--citation-verifier | AlterLab-IEU/AlterLab-Academic-Skills | skills/core/alterlab-citation-verifier |
+| alterlab--dergipark | AlterLab-IEU/AlterLab-Academic-Skills | skills/turkish-academia/alterlab-dergipark |
+| alterlab--figure-qa | AlterLab-IEU/AlterLab-Academic-Skills | skills/visualization/alterlab-figure-qa |
+| alterlab--hypothesis-gen | AlterLab-IEU/AlterLab-Academic-Skills | skills/writing-tools/alterlab-hypothesis-gen |
+| alterlab--kvkk-dmp | AlterLab-IEU/AlterLab-Academic-Skills | skills/turkish-academia/alterlab-kvkk-dmp |
+| alterlab--literature-review | AlterLab-IEU/AlterLab-Academic-Skills | skills/writing-tools/alterlab-literature-review |
+| alterlab--meta-analysis | AlterLab-IEU/AlterLab-Academic-Skills | skills/social-science-workflow/alterlab-meta-analysis |
+| alterlab--missing-data | AlterLab-IEU/AlterLab-Academic-Skills | skills/social-science-workflow/alterlab-missing-data |
+| alterlab--mixed-methods | AlterLab-IEU/AlterLab-Academic-Skills | skills/research-tools/alterlab-mixed-methods |
+| alterlab--pdf-extract | AlterLab-IEU/AlterLab-Academic-Skills | skills/research-tools/alterlab-pdf-extract |
+| alterlab--pptx-posters | AlterLab-IEU/AlterLab-Academic-Skills | skills/writing-tools/alterlab-pptx-posters |
+| alterlab--qualitative-analysis | AlterLab-IEU/AlterLab-Academic-Skills | skills/social-science-workflow/alterlab-qualitative-analysis |
+| alterlab--qualitative-methods | AlterLab-IEU/AlterLab-Academic-Skills | skills/research-tools/alterlab-qualitative-methods |
+| alterlab--research-ethics | AlterLab-IEU/AlterLab-Academic-Skills | skills/research-tools/alterlab-research-ethics |
+| alterlab--results-transparency | AlterLab-IEU/AlterLab-Academic-Skills | skills/methodology/alterlab-results-transparency |
+| alterlab--scholar-eval | AlterLab-IEU/AlterLab-Academic-Skills | skills/writing-tools/alterlab-scholar-eval |
+| alterlab--scientific-slides | AlterLab-IEU/AlterLab-Academic-Skills | skills/writing-tools/alterlab-scientific-slides |
+| alterlab--scientific-viz | AlterLab-IEU/AlterLab-Academic-Skills | skills/visualization/alterlab-scientific-viz |
+| alterlab--scientific-writing | AlterLab-IEU/AlterLab-Academic-Skills | skills/writing-tools/alterlab-scientific-writing |
+| alterlab--sem-psychometrics | AlterLab-IEU/AlterLab-Academic-Skills | skills/social-science-workflow/alterlab-sem-psychometrics |
+| alterlab--statistical-analysis | AlterLab-IEU/AlterLab-Academic-Skills | skills/data-science/alterlab-statistical-analysis |
+| alterlab--survey-design | AlterLab-IEU/AlterLab-Academic-Skills | skills/research-tools/alterlab-survey-design |
+| alterlab--test-selection-guard | AlterLab-IEU/AlterLab-Academic-Skills | skills/methodology/alterlab-test-selection-guard |
+| alterlab--thesis-supervisor | AlterLab-IEU/AlterLab-Academic-Skills | skills/core/alterlab-thesis-supervisor |
+| alterlab--tr-academic-style | AlterLab-IEU/AlterLab-Academic-Skills | skills/turkish-academia/alterlab-tr-academic-style |
+| alterlab--tr-research-ethics | AlterLab-IEU/AlterLab-Academic-Skills | skills/turkish-academia/alterlab-tr-research-ethics |
+| alterlab--trdizin | AlterLab-IEU/AlterLab-Academic-Skills | skills/turkish-academia/alterlab-trdizin |
+| alterlab--tubitak-bideb | AlterLab-IEU/AlterLab-Academic-Skills | skills/turkish-academia/alterlab-tubitak-bideb |
+| alterlab--tubitak-proposal | AlterLab-IEU/AlterLab-Academic-Skills | skills/turkish-academia/alterlab-tubitak-proposal |
+| alterlab--venue-templates | AlterLab-IEU/AlterLab-Academic-Skills | skills/writing-tools/alterlab-venue-templates |
+| alterlab--yok-akademik | AlterLab-IEU/AlterLab-Academic-Skills | skills/turkish-academia/alterlab-yok-akademik |
+| alterlab--yok-tez | AlterLab-IEU/AlterLab-Academic-Skills | skills/turkish-academia/alterlab-yok-tez |
+| anthropics--docx | anthropics/skills | skills/docx |
+| anthropics--pdf | anthropics/skills | skills/pdf |
+| anthropics--pptx | anthropics/skills | skills/pptx |
+| anthropics--xlsx | anthropics/skills | skills/xlsx |
+| bevibing--tutor | bevibing/tutor-skills | skills/tutor |
+| bevibing--tutor-setup | bevibing/tutor-skills | skills/tutor-setup |
+| galaxy-dawn--paper-self-review | Galaxy-Dawn/claude-scholar | skills/paper-self-review |
+| galaxy-dawn--review-response | Galaxy-Dawn/claude-scholar | skills/review-response |
+| github--exam-ready | github/awesome-copilot | skills/exam-ready |
+| jellypod--concept-map | Jellypod-Inc/school-skills | skills/concept-map |
+| jellypod--lecture-to-study-guide | Jellypod-Inc/school-skills | skills/lecture-to-study-guide |
+| jellypod--rubric | Jellypod-Inc/school-skills | skills/rubric |
+| jellypod--socratic-tutor | Jellypod-Inc/school-skills | skills/socratic-tutor |
+| optimeta--answer-processing | OPTIMETA/PAIDEIA | plugins/paideia/skills/answer-processing |
+| optimeta--course-builder | OPTIMETA/PAIDEIA | plugins/paideia/skills/course-builder |
 
 ## Shortened by us
 
@@ -314,3 +364,11 @@ Changed on 30 December 2026 (MIT, no entry in `sources.json`):
 - `polarsource--polar-integration`: polarsource/agent-toolkit, `skills/polar-integration`, commit fb34aeb9db4f8a3ea40fe163174a6dd012367ced. Official. Taken out: signing up by itself.
 
 Lemon Squeezy was looked at on that day and not taken: it accepts no new sellers and shuts down on 31 March 2027 (its own blog, 16 November 2026).
+
+Changed or our own, 30 December 2026, for the academic department (no entry in `sources.json`):
+
+- `jeromewang--syllabus-reader`: JeromeWang6066/syllabus-reader-skill, commit 6d3868b605a1351b9d2d203f95e6e30a51dccae3 (MIT). Taken out: its installers and readme.
+- `optimeta--exam-drill`: OPTIMETA/PAIDEIA, `plugins/paideia/skills/exam-drill`, commit e31672fd03302e815645cdb8d18a5436fba78b0a (MIT). Added from `plugins/paideia/commands`: mock, quiz, weakmap, cheatsheet, pattern, hwmap.
+- `agent-kit--turkiye-academic-rules`: our own, from the national regulation, the call of TÜBİTAK 2209-A and guides of universities. Sources stand in it.
+
+The folders `alterlab--...` carry a NOTICE: many of them go back to K-Dense-AI/scientific-agent-skills (MIT). The four skills of that collection under CC BY-NC (deep-research, paper-writer, paper-reviewer, research-pipeline) were not taken: this kit is MIT.

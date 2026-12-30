@@ -25,6 +25,8 @@ const servers = {
   "cloudflare-docs": { for: "web-platform-engineer, web-publisher", does: "current documentation of Cloudflare", need: "", ...online("https://docs.mcp.cloudflare.com/mcp") },
   tauri: { for: "desktop-tester, desktop-developer, desktop-frontend", does: "looks into a running Tauri program: windows, clicks, calls to Rust, logs", need: "Rust, and the plugin tauri-plugin-mcp-bridge in the development build only", ...local("@hypothesi/tauri-mcp-server@0.13.3") },
   "microsoft-learn": { for: "desktop-native-developer, desktop-publisher", does: "current documentation of Windows, the Microsoft Store and .NET", need: "", ...online("https://learn.microsoft.com/api/mcp") },
+  zotero: { for: "academic-source-keeper, academic-literature", does: "your own library of sources in Zotero on this computer", need: "Zotero 7 or newer, open, with Settings > Advanced > Allow other applications", env: { ZOTERO_LOCAL: "true" }, uvx: ["--from", "zotero-mcp-server==0.18.0", "zotero-mcp"] },
+  anki: { for: "academic-exam-maker, academic-tutor", does: "cards into your decks in Anki", need: "Anki, open, with the add-on AnkiConnect", ...local("@ankimcp/anki-mcp-server@0.28.1", "--stdio") },
   // your own account
   supabase: { for: "web-database, web-backend, mobile-backend, desktop-backend", does: "tables, logs and documentation of one Supabase project. Reading only", need: "login, value = project reference", value: /^[a-z0-9]{15,30}$/, url: "https://mcp.supabase.com/mcp?project_ref={value}&read_only=true" },
   stripe: { for: "web-payments", does: "Stripe's documentation and your account. Choose the sandbox when you sign in", need: "login", ...online("https://mcp.stripe.com") },

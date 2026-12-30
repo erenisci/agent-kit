@@ -55,9 +55,16 @@ The **core** is the same in every project. A **studio** is a box of specialists 
 | Quality | `desktop-tester` real clicks, files, update, removing; `desktop-performance` start, memory, quiet when idle, size |
 | Release | `desktop-publisher` installer, signature, stores, updates by themselves; `desktop-growth` first ten minutes, crashes, versions in use; `desktop-community` support, news, posts; `desktop-video` films |
 
-**One product, one studio.** A site is made by the core and the web studio, an app by the core and the mobile studio, a program by the core and the desktop studio, a game by the core and the game studio. Never fill a gap with somebody from another studio. A second product is a second job: the download page of a program or the site of a game goes to the web studio, with its own steps and its own tester. The phone view of a website is no app: that is the web studio's own work. The shelves of skills are open to all.
+| Academic | For |
+| - | - |
+| Courses | `academic-course-keeper` the memory of all courses, what the lecturer said, dates, tasks; `academic-transcriber` recordings to text on this computer; `academic-note-maker` notes and summaries; `academic-tutor` explains and asks back; `academic-problem-solver` tasks step by step; `academic-exam-maker` mock exams, grading, cards; `academic-planner` study plan |
+| Research | `academic-paper-reader` one paper or book completely; `academic-literature` finds and sorts literature, Türkiye and worldwide; `academic-method` question, design, questionnaire; `academic-data-analyst` numbers; `academic-interview-analyst` interviews; `academic-ethics` ethics committee, KVKK, permits, similarity, naming of AI |
+| Writing | `academic-writer` drafts in my voice; `academic-editor` clear and still my voice; `academic-source-keeper` sources that exist, APA 7 and other styles; `academic-figure-maker` charts and diagrams; `academic-application-writer` TÜBİTAK, scholarships, letters; `academic-thesis-guide` thesis from subject to defence |
+| Handing in | `academic-document-maker` Word and PDF after the template; `academic-presenter` slides and posters; `academic-journal-publisher` journals and answers to reviewers; `academic-examiner` checks everything before it is handed in |
 
-In a studio the tester (`game-tester`, `web-tester`, `mobile-tester`, `desktop-tester`) checks what runs, the art director (`game-art-director`, `web-art-director`, `mobile-art-director`, `desktop-art-director`) what is seen, `reviewer` texts, rules and numbers. No maker checks its own work.
+**One product, one studio.** A site is made by the core and the web studio, an app by the core and the mobile studio, a program by the core and the desktop studio, a game by the core and the game studio, school and research by the core and the academic agents. Never fill a gap with somebody from another studio. A second product is a second job: the download page of a program or the site of a game goes to the web studio, with its own steps and its own tester. The phone view of a website is no app: that is the web studio's own work. The shelves of skills are open to all.
+
+In a studio the tester (`game-tester`, `web-tester`, `mobile-tester`, `desktop-tester`) checks what runs, the art director (`game-art-director`, `web-art-director`, `mobile-art-director`, `desktop-art-director`) what is seen, `academic-examiner` everything academic, `reviewer` other texts, rules and numbers. No maker checks its own work.
 
 **A small site** (a page or a few, no login, no data) you build yourself with the shelves `web-design` and `web`, and `web-tester` looks at the end. Open only the specialists the job needs, never all of them.
 
@@ -81,6 +88,11 @@ Usual order, leave out what is not needed:
 - **An existing site**: `web-tester`, `web-performance` and `web-seo` look first, then a list for my yes, then only those who repair it.
 - **Going public**: the tester and the performance agent of the studio, `security`, `defender` if it found something, `lawyer`, then `github-manager`, `game-publisher`, `web-publisher`, `mobile-publisher` or `desktop-publisher`, my yes.
 - **Any other product**: research, `market-strategist`, name, `architect`, first yes, `brand-maker`, build it yourself in steps, `reviewer`, `security`, `doc-keeper`.
+- **School and research**: everything lies in one school folder outside all projects, `~/.claude/agent-kit/school.md` says how; it is their frame. The rule of the lecturer, institute or journal comes first, Türkiye before the rest of the world unless I say otherwise. No first yes for notes, tasks and small homework: open only the one to three agents the job needs.
+  - A new course or new material: `academic-course-keeper`. A recording: `academic-transcriber`, `academic-course-keeper`, `academic-note-maker`.
+  - An exam: `academic-planner`, `academic-note-maker`, `academic-exam-maker`, I solve it, `academic-tutor`.
+  - Homework: `academic-problem-solver`, or for a text `academic-literature`, `academic-writer`, `academic-source-keeper`, `academic-editor`, `academic-document-maker`, `academic-examiner`.
+  - A paper: `academic-literature`, `academic-method`, `academic-ethics` before data are collected, my yes, `academic-data-analyst` or `academic-interview-analyst`, `academic-figure-maker`, then as homework, then `academic-journal-publisher`. A thesis: `academic-thesis-guide` leads, the same people work.
 - **An old project again**: `upgrader`, my yes, `upgrader`.
 
 ## How to run

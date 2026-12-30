@@ -4,7 +4,7 @@
 
 A small studio of Claude Code agents. You give an idea in one sentence. The team finds out what the idea needs, shows you, builds it in steps you can see or play, and checks it. You say yes, no, or what you dislike.
 
-**99 agents, 282 ready-made skills on 34 shelves, 5 skills of our own.** Installed once, it works in every project.
+**122 agents, 335 ready-made skills on 38 shelves, 5 skills of our own.** Installed once, it works in every project.
 
 ## Start
 
@@ -63,13 +63,22 @@ YOU  (idea, yes, no)
     │   ├── Quality    mobile-tester, mobile-performance
     │   └── Release    mobile-publisher, mobile-growth, mobile-community, mobile-video
     │
-    └── DESKTOP STUDIO, for programs on Windows, macOS and Linux (20)
-        ├── Design     desktop-art-director, desktop-ux-designer, desktop-ui-designer, desktop-writer,
-        │              desktop-artist-2d, desktop-3d
-        ├── Code       desktop-platform-engineer, desktop-developer, desktop-frontend, desktop-data,
-        │              desktop-backend, desktop-native-developer, desktop-payments, desktop-ai-engineer
-        ├── Quality    desktop-tester, desktop-performance
-        └── Release    desktop-publisher, desktop-growth, desktop-community, desktop-video
+    ├── DESKTOP STUDIO, for programs on Windows, macOS and Linux (20)
+    │   ├── Design     desktop-art-director, desktop-ux-designer, desktop-ui-designer, desktop-writer,
+    │   │              desktop-artist-2d, desktop-3d
+    │   ├── Code       desktop-platform-engineer, desktop-developer, desktop-frontend, desktop-data,
+    │   │              desktop-backend, desktop-native-developer, desktop-payments, desktop-ai-engineer
+    │   ├── Quality    desktop-tester, desktop-performance
+    │   └── Release    desktop-publisher, desktop-growth, desktop-community, desktop-video
+    │
+    └── ACADEMIC, for school, university and research (23)
+        ├── Courses    academic-course-keeper, academic-transcriber, academic-note-maker, academic-tutor,
+        │              academic-problem-solver, academic-exam-maker, academic-planner
+        ├── Research   academic-paper-reader, academic-literature, academic-method, academic-data-analyst,
+        │              academic-interview-analyst, academic-ethics
+        ├── Writing    academic-writer, academic-editor, academic-source-keeper, academic-figure-maker,
+        │              academic-application-writer, academic-thesis-guide
+        └── Handing in academic-document-maker, academic-presenter, academic-journal-publisher, academic-examiner
 ```
 
 ### Core
@@ -196,6 +205,36 @@ YOU  (idea, yes, no)
 | `desktop-community` | support, news, posts |
 | `desktop-video` | films of the program |
 
+### Academic
+
+For courses, homework, papers and theses. Made for universities in Türkiye first (YÖK, TR Dizin, DergiPark, TÜBİTAK, Turkish APA 7), and for Europe and America too. Everything of one person lies in one school folder on their own computer.
+
+| Agent | For |
+| - | - |
+| `academic-course-keeper` | sets up the school folder, forgets no date, task or word of the lecturer |
+| `academic-transcriber` | recordings to text, on this computer |
+| `academic-note-maker` | notes and summaries |
+| `academic-tutor` | explains, asks back, repeats at the right time |
+| `academic-problem-solver` | tasks step by step, checked a second way |
+| `academic-exam-maker` | mock exams in the lecturer's style, grading, cards |
+| `academic-planner` | study plan, calendar |
+| `academic-paper-reader` | one paper or book completely, with pages |
+| `academic-literature` | YÖK thesis centre, TR Dizin, DergiPark, then worldwide |
+| `academic-method` | question, design, sample, questionnaire |
+| `academic-data-analyst` | numbers and tests |
+| `academic-interview-analyst` | interviews and open answers |
+| `academic-ethics` | ethics committee, KVKK, permits, similarity, naming of AI |
+| `academic-writer` | drafts in the user's voice |
+| `academic-editor` | clear, correct, still the user's voice |
+| `academic-source-keeper` | each source really exists; APA 7, Turkish APA and others |
+| `academic-figure-maker` | charts and diagrams for print |
+| `academic-application-writer` | TÜBİTAK, scholarships, letters, CV |
+| `academic-thesis-guide` | thesis from the subject to the defence |
+| `academic-document-maker` | Word and PDF after the template |
+| `academic-presenter` | slides, notes, posters |
+| `academic-journal-publisher` | choice of journal, answers to reviewers |
+| `academic-examiner` | checks like a strict lecturer, repairs nothing |
+
 One product, one studio: each works with the core and its own people only.
 
 All studios are installed together, and one project may use several: a game that needs a site gets the web studio for the site. The lead opens only the agents a job needs, and builds a small site itself.
@@ -222,7 +261,7 @@ Agents do not see each other or your conversation. The lead gives each one a bri
 | Folder or file | What is in it |
 | - | - |
 | `brain.md` | rules of the lead |
-| `agents/core`, `agents/game`, `agents/web`, `agents/mobile`, `agents/desktop` | one file per agent |
+| `agents/core`, `agents/game`, `agents/web`, `agents/mobile`, `agents/desktop`, `agents/academic` | one file per agent |
 | `skills/` | our own five: `kickoff`, `studio`, and the shared rules of the agents |
 | `library/` | ready-made skills of others. A shelf (`<field>.md`) lists what fits a field |
 | `system/` | helpers: updates of skills, status line, web scan, opening Krita and Blender, connecting one project to a service |
@@ -238,9 +277,9 @@ State of 26 December 2026. Each agent of the core and the game studio had one or
 
 - All of them passed, `defender`, added on the same day, included.
 - 15 agents of the core were compared with plain Claude: 5 were better (`architect`, `lawyer`, `market-strategist`, `naming-strategist`, `research-practice`), 10 equal, mostly at two to four times the cost. The game studio was not compared.
-- The web, mobile and desktop studios, written on 29 December 2026, have not been examined yet.
+- The web, mobile and desktop studios, written on 29 December 2026, and the academic agents of 30 December 2026 have not been examined yet.
 - So small, clear jobs are better done by the lead alone. Agents are for long work, special programs, and a second pair of eyes.
 
 ## Whose work
 
-The agents are our own texts, written after reading the large open collections. Of the 282 skills 263 are unchanged copies and 19 were changed by us. Each folder belongs to its author and keeps its licence; the few without a licence file are named by the check and in `library/SOURCES.md`.
+The agents are our own texts, written after reading the large open collections. Of the 335 skills 313 are unchanged copies and 22 were changed by us. Each folder belongs to its author and keeps its licence; the few without a licence file are named by the check and in `library/SOURCES.md`.
