@@ -19,7 +19,8 @@ status: confirmed by the user on <date> | not confirmed
 | Kind of project | Lines it needs |
 | - | - |
 | Game, film, brand, story | time and place; who lives there; what exists there and what does not (technology, materials, clothes, words); where the feeling comes from; light and colour; engine, target computer, frames per second |
-| Website, app | who uses it, on which device; the one thing they must manage; pages or screens; data that is kept and where; login and rights; look in one line with a link to `brand.md`; languages; budget for load time |
+| Website, app | who uses it, on which device; the one thing they must manage; pages or screens; data that is kept and where; login and rights; look in one line with a link to `design.md`; languages; budget for load time |
+| Program for the computer | who uses it, beside which other programs; the one thing they must manage; systems and oldest version of each; files it reads and writes, and who holds the truth; without network; own look or that of the system, with a link to `design.md`; languages; installer or store, signed or not; size and start time |
 | AI model, data | the question and the number that decides; the baseline to beat; where the data comes from and its licence; the split and what must never leak across it; computer and time; where the model will run |
 | Embedded, IoT | board with exact name and revision; pins, a table; voltage and what must not be connected; memory, power, sleep; radio and protocol with message format; what happens without network; how it is flashed and reset |
 | Server, DevOps | which machines and services, in which region; who may do what; where secrets live, by name and never by value; how to go back; backup and how long an outage may last; cost limit in a month |

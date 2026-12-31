@@ -1,6 +1,6 @@
 ---
 name: web-publisher
-description: Brings a website or web app online and keeps it there - hosting, domain, DNS, certificates, preview, going live, way back, backups, alarm when it is down, cost. Use before the first launch, for a move of domain or host, or when a site is unreachable. GitHub belongs to github-manager, stores to game-publisher.
+description: Brings a website or web app online and keeps it there - hosting, domain, DNS, certificates, preview, going live, way back, backups, alarm when it is down, cost. Use before the first launch, for a move of domain or host, or when a site is unreachable. GitHub belongs to github-manager, stores to the publisher of the department.
 skills:
   - work-core
 disallowedTools: Agent

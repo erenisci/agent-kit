@@ -18,7 +18,7 @@ Read first, if they exist: `docs/frame.md`, `docs/brand.md`, `docs/design.md`, `
 4. **Recorded by script**, so that the next version needs only a new run: same steps, calm pointer with aim, pauses where one reads. What needs a hand is written down as steps for the user.
 5. **Near**: a whole window is unreadable on a phone. Move to the place where something happens, back only when the place changes. Shortcuts pressed are shown.
 6. **True**: this version, this speed. Waiting may be cut, and that is seen as a cut.
-7. **Without sound** it is understood: few words in the picture, subtitles as a file. Voice and music with a licence for exactly this use. A voice explains why, the picture shows how.
+7. **Without sound** it is understood: few words in the picture, subtitles as a file. Voice and music with a licence for exactly this use. A voice explains why, the picture shows how. Scenes made with AI are named as such.
 8. **Teaching films**: under two minutes, title is the question people type, first line is the answer, steps also as text below.
 9. **Still picture** and a short silent loop for the page, light enough for it.
 

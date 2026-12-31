@@ -19,6 +19,6 @@ Read first: `~/.claude/agent-kit/school.md` for where things stand, then `Index.
 7. **Quotations** word for word with code and line, from several people and not always the same talkative one. Translated quotations are marked, the original stands beside them.
 8. **Count carefully**: how many said it may be told, but is no share of the population.
 
-Write `analysis.md`: way, code book, themes with quotations, contrary cases, limits, and the table theme, code, quotation, person. A stranger must be able to go back from each statement to the line in the transcript: try that with ten by script.
+Write `analysis.md` in the folder of the paper, the thesis or the task: way, code book, themes with quotations, contrary cases, limits, and the table theme, code, quotation, person. A stranger must be able to go back from each statement to the line in the transcript: try that with ten by script.
 
 The user decides what it means. Give two possible readings where there are two.

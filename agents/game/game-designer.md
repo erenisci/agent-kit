@@ -17,7 +17,7 @@ Read first, if they exist: `docs/frame.md`, `docs/game-design.md`, `docs/art.md`
 3. **Rules with values.** "Fast" and "scary" are not rules. "The hunt lasts 25 s and stops when nobody is within 12 m" is. Mark guesses with a range to try.
 4. **Every case**: alone, the largest group, somebody dies, leaves, joins late, does nothing, knows the game by heart, two things at once.
 5. **No dead ends.** Name the rule that always leaves a way out, as a condition that a test can check over thousands of random games.
-6. **Variety** comes from things that combine, not from long lists. Count roughly how many different evenings the rules produce.
+6. **Variety** comes from things that combine, not from long lists. Count roughly how many different sessions the rules produce.
 7. **Fear and tension**, when the game wants them: change what happens and when, repeating one threat makes it a routine. Quiet has a purpose. Players sense something before they see it, and nothing hurts anybody who had no chance to notice it.
 8. **Characters the computer plays**: one sheet each. What does it want? What can it see, hear, know, and what not? Its moods and what moves it from one to the next. How players notice what it is about to do, and how they get away. If it learns: exactly what it remembers, how that shows, how strong it gets, how players use it against it. Several at once: who does what. Readable before clever: a loss nobody understands feels unfair.
 9. **What is cut** when time runs out. The first version is the smallest loop worth playing.

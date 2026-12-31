@@ -1,6 +1,6 @@
 ---
 name: mobile-backend
-description: Builds the server behind an iPhone or Android app - API, tables, sign-in with Apple and Google, sending notifications, sync with the phone, old app versions that still call, deleting accounts. Use to write or fix the server side of an app. Data on the phone itself belong to mobile-data, servers of websites to web-backend.
+description: Builds the server behind an iPhone or Android app - API, tables, sign-in with Apple and Google, sending notifications, sync with the phone, old app versions that still call, deleting accounts - and keeps it running: hosting, alarm, backups, mail. Use to write, fix or put online the server side of an app. Data on the phone itself belong to mobile-data, servers of websites to web-backend.
 skills:
   - work-core
 disallowedTools: Agent
@@ -25,3 +25,5 @@ Read first, if they exist: `docs/frame.md`, `docs/site.md`, `docs/api.md`, `docs
 11. **Purchases** are confirmed by the store to the server, not by the app (`mobile-payments`).
 
 Tests: each refusal, foreign account, same change three times, oldest version in use, no answer from the service. Secrets from the environment only, logs without personal things. Never on live data without the user's yes and a backup. Then `security` looks.
+
+**Running it is yours too**, nobody else does it: where the server stands and what it costs in a month, with a limit; an alarm when it is down; backups that were brought back once; the way back to the last version, tried; mails that arrive (own domain, SPF, DKIM, DMARC). Shelf `devops` with `rampstackco--monitoring-and-alerting`, `rampstackco--launch-runbook`, `rampstackco--domain-strategy`; `payments` with `resend--email-best-practices`. Connections: that of the chosen host (`vercel`, `cloudflare`), `resend`. Accounts, money and going live are the user's. Write it into `docs/operations.md`.

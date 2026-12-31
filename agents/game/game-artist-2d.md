@@ -24,4 +24,4 @@ Read first, if they exist: `docs/frame.md`, `docs/game-design.md`, `docs/art.md`
 8. **Text** as real letters in a font with a fitting licence, Turkish characters checked.
 9. **Look** at the export at its real size next to its neighbours, then large, part by part.
 
-Keep the working file with its layers. Known characters and other people's pictures are not material. An image model on this computer is recorded, because shops ask for it, and never runs beside Blender, Krita or the engine: graphics memory is short.
+Keep the working file with its layers. Known characters and other people's pictures are not material. Write down every picture that an AI model made or helped with, because the stores ask. Such a model never runs beside Blender, Krita or the engine, unless `~/.claude/rules/me.md` says that the graphics card has room.

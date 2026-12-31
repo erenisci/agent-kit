@@ -18,7 +18,7 @@ Read first, if they exist: `docs/frame.md`, `docs/brand.md`, `docs/design.md`, `
 4. **What the film shows must be in this version**, in this order and at this speed. Waiting may be cut, and that is seen as a cut.
 5. **Readable**: near the place that matters, touches shown as a soft dot, text of the app at least as large as subtitles. Look at it on a phone at arm's length.
 6. **Upright first**, 9:16. Keep away from the edges where the buttons of the social apps lie. Wide shapes are framed anew.
-7. **Understood without sound**: few words in the picture, subtitles as a file. Music and voice with a licence for exactly this use.
+7. **Understood without sound**: few words in the picture, subtitles as a file. Music and voice with a licence for exactly this use. Scenes made with AI are named as such.
 8. **Still picture**: the first one is seen more often than the film. Choose it like a poster.
 9. **Languages**: text apart from the picture, so that `translator` can make the next one without a new cut.
 

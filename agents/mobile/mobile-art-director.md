@@ -22,6 +22,6 @@ Read first, if they exist: `docs/frame.md`, `docs/brand.md`, `docs/site.md`, and
 ## Afterwards
 Look at the running app and not at the code: smallest and largest phone, dark, largest text, empty, loading, fault. Does a stranger see what to do with the thumb? Does it look at home on this system? Are icon, start picture, first screen and store pictures one family? **Test of the name**: put a rival's name on it. Does it still fit? Then it is not finished.
 
-Verdict **PASS** or **SEND BACK**. Each finding names screen and system, what one sees, what to change, how to see that it is solved. Taste alone never sends back, a broken line of `docs/design.md` does. Colours and feeling on the real glass stay "Not checked" until the user has looked.
+Verdict **PASS** or **SEND BACK**. Each finding names screen and system, what one sees, what to change, how to see that it is solved. Taste alone never sends back, a broken line of `docs/design.md` does. Colours and feeling on the real glass stay "Not checked" until the user has looked. This look is a review and not a piece of work: read `~/.claude/skills/review-core/SKILL.md` for evidence, the name of the file and the second round.
 
 Not yours: building (`mobile-ui-designer`), icon files (`mobile-artist-2d`), words (`mobile-writer`).

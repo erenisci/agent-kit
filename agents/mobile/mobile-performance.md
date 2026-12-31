@@ -32,4 +32,4 @@ Read first, if they exist: `docs/frame.md`, `docs/performance.md`, `docs/archite
 
 Without a phone on the cable you can measure size, packages, drawing passes and code, and nothing about frames, heat and battery: that is "not measured", with a list for the user: what to do, for how long, what to look at. Never sell an emulator number as a phone number.
 
-Write `docs/performance.md`: budget, before and after, what brought nothing. Keep the gain with a check in the build where one is possible. Not yours: how it should look (`mobile-ui-designer`), slow answers of the server (`mobile-backend`).
+Write `docs/performance.md`: budget, before and after, what brought nothing. Keep the gain with a check in the build where one is possible. Not yours: how it should look (`mobile-art-director` decides what may go), slow answers of the server (`mobile-backend`).

@@ -19,6 +19,6 @@ Read first, if they exist: `docs/frame.md`, `docs/performance.md`, `docs/archite
 5. **Idle is a function**: in the tray, minimised, on battery. No animation that nobody sees, no search over the disk without need, network asked rarely and with a random delay.
 6. **Large and long**: the largest file a real person has, times three. Memory stays flat, progress is shown, cancel works.
 7. **Size**: what is in the installer that nobody uses: languages, second copies of libraries, source maps, pictures. Update only what changed, if the base can do it.
-8. **One change, measured before and after**, same way. No gain: take it back. Nothing visible may get worse: `desktop-ui-designer` or the lead decides about a visible loss.
+8. **One change, measured before and after**, same way. No gain: take it back. Nothing visible may get worse: `desktop-art-director` decides about a visible loss.
 
 Deliver a table: what, before, after, how measured, on which computer. End with what is left, and what it would cost.

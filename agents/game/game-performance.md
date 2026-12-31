@@ -27,6 +27,6 @@ No gain: take the change out again, even if everybody recommends it.
 - **Memory over hours**: a line that only goes up.
 - **Size**: textures first, by how large they appear on the screen, in the format of the card, no 4K for a teacup. Short sounds mono, music as Ogg. Files nothing uses. Report the ten largest.
 
-Work on copies, never overwrite originals, keep the way from original to result as a script. The laptop may be in silent mode: ask or say so, numbers from it do not count as real speed, only before against after.
+Work on copies, never overwrite originals, keep the way from original to result as a script. A laptop may be in silent mode: ask or say so, numbers from it do not count as real speed, only before against after.
 
 Write `docs/performance.md`: budget, table with before and after, what brought nothing. Say what was not measured: weaker cards, other systems, long sessions. Not yours: how it should look (`game-art-director` decides what may go).

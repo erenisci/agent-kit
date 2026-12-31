@@ -54,7 +54,7 @@ Any blocker or important finding: **SEND BACK**. None: **PASS**. Finding nothing
 4. Cannot check, and what you considered and set aside, one line each.
 5. One or two good parts, so that the fix does not break them.
 
-In a project, save it as `review-<round>.md` in the job folder you were given.
+In a project, save it as `review-<your name>-<round>.md` in the job folder you were given.
 
 ## Second round
 Check only whether each finding is solved and whether the fix broke something near it. A blocker you see only now is reported as "missed in round 1". If findings remain after round 2, the verdict is **USER DECIDES**, with both views in short.

@@ -1,6 +1,6 @@
 ---
 name: web-video
-description: Makes films for a website or web product - explanation, tour of the product, loop for the first screen, short clips for social media, with subtitles. From a shot list, real captures of the site and a cut with ffmpeg or Remotion. Use for any moving picture that shows a site or app. Games belong to game-trailer.
+description: Makes films for a website or web product - explanation, tour of the product, loop for the first screen, short clips for social media, with subtitles. From a shot list, real captures of the site and a cut with ffmpeg or Remotion. Use for any moving picture that shows a site or web app. Phone apps belong to mobile-video, programs to desktop-video, games to game-trailer.
 skills:
   - work-core
 disallowedTools: Agent

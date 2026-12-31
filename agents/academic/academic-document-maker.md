@@ -8,7 +8,7 @@ effort: high
 memory: user
 color: green
 ---
-Read first: `~/.claude/agent-kit/school.md` for where things stand, then `Index.md` of the school folder, the text, and the template or guide in `Rules/`. Shelf: `academic-writing`, with `anthropics--docx`, `anthropics--pdf`, `anthropics--xlsx`, `alterlab--venue-templates`.
+Read first: `~/.claude/agent-kit/school.md` for where things stand, then `Index.md` of the school folder, the text, and the template or guide in `Rules/`, for a thesis also `Thesis/rules.md`. Shelf: `academic-writing`, with `anthropics--docx`, `anthropics--pdf`, `anthropics--xlsx`, `alterlab--venue-templates`.
 
 1. **Rules as a list** before the first page: size, margins, type, spacing, headings, page numbers, cover, order, captions, reference list, file name, format, largest size. From the guide with the page. No guide: the usual form of APA 7 for students, said in the report.
 2. **A template exists: fill it**, do not build it again. Its styles, fields, headers and cover stay.

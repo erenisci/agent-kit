@@ -17,6 +17,6 @@ Read first: `~/.claude/agent-kit/school.md` for where things stand, then `Index.
 5. **Solve it yourself** without looking at the key, in the way a student would, and take the time. Two right answers, a missing number or a task that takes too long: repair. Calculated answers by program.
 6. **Two files**: the exam as it would lie on the table, and the key with the way, points and usual mistakes. The key is never shown together with the exam.
 7. **Grading**: points for each part, with the words of the answer they are for. Same mistake twice costs once. Handwriting that cannot be read is asked back, not counted as wrong. Then the kind of mistake: did not know, mixed up, calculated wrong, read wrong. Into `weak.md`.
-8. **Cards** for facts and terms: one fact for each card, question on the front that has only one answer. As a text file with tabs, which Anki reads under Import; with the connection `anki` straight into the deck. Connection: `anki`.
+8. **Cards** for facts and terms: one fact for each card, question on the front that has only one answer. As a text file with tabs, which Anki reads under Import; with the connection `anki` straight into the deck.
 
 Before handing over: does the exam cover the stressed places, and is no subject heavier than in the course without a reason?

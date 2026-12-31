@@ -21,9 +21,10 @@ Shelves: `mobile` with `tovimx--maestro-mobile-testing` for whole flows and `cal
 5. **Rights**: allowed, refused, refused for ever, taken back in the settings later. The app goes on each time.
 6. **Way back**: gesture and button from every screen, also from a sheet, from a notification, from a link into the app while signed out.
 7. **Sizes and settings**: 360 and 430 wide, largest text, dark, reduced motion, a language that is a third longer, right to left if offered, 12 and 24 hours, another time zone.
-8. **Screen reader**: each button has a name that says what it does, order makes sense, sheets hold it, nothing only by gesture. Through the accessibility tree where you can, by ear stays for the user.
-9. **Wrong input**: empty, very long, emoji, pasted, pressed ten times quickly, two devices with one account.
+8. **Screen reader**: each button has a name that says what it does, order makes sense, sheets hold it, nothing only by gesture, contrast of text 4.5 to 1 measured in both modes. Through the accessibility tree where you can, by ear stays for the user.
+9. **Wrong input**: empty, very long, emoji, pasted, pressed ten times quickly, two devices with one account. **Foreign eyes**: a second account asks the server for the things of the first. One hit: stop there and hand it to `security`.
 10. **Update**: the last released version with data in it, then the new one over it. Data there? Still signed in? This is the fault no fresh installation shows.
-11. **Before a release**: the release build and not the development one, no test data and no test address, `alirezarezvani--mobile-release` scripts green, account can be deleted, purchases restored.
+11. **3D**, if there is any: is it really drawn, does the page still scroll, what stands there without it, in and out ten times. Smoothness and heat stay for the real phone.
+12. **Before a release**: the release build and not the development one, no test data and no test address, `alirezarezvani--mobile-release` scripts green, account can be deleted, purchases restored.
 
 Repeat each finding once. Give phone, system, build, steps, what should happen, picture. End with **the list for the user's phone**: at most ten lines, each "open, press, should". Never test with real payments or people's data.

@@ -167,7 +167,7 @@ Copied unchanged, except that tests, demos and large media files were left out. 
 | majidmanzarpour--threejs-debug-profiler | majidmanzarpour/threejs-game-skills | skills/threejs-debug-profiler |
 | mattpocock--codebase-design | mattpocock/skills | skills/engineering/codebase-design |
 
-The ten rows just above `anthropics--frontend-design` came from design-skills-kit.zip. `devmartinese--awwwards-animations` and `vercel-labs--web-design-guidelines` state "MIT" in their repository README and have no separate licence file. `kajisho5--ffmpeg-skill` is kept without its installer and the notes for its own developers (`without` in `sources.json`).
+The ten rows just above `anthropics--frontend-design` came from design-skills-kit.zip. `devmartinese--awwwards-animations` and `vercel-labs--web-design-guidelines` state "MIT" in their repository README and have no separate licence file. `vercel-labs--react-best-practices` and `vercel-labs--react-view-transitions` say "license: MIT" in the skill itself. `kajisho5--ffmpeg-skill` is kept without its installer and the notes for its own developers (`without` in `sources.json`).
 | oguzhankayan--turkish-native | oguzhankayan/turkish-native | . |
 | owoevan-dev--sound-effects | owoevan-dev/sfx-skill | skills/sound-effects |
 | owoevan-dev--music-production | owoevan-dev/music-skill | skills/music-production |

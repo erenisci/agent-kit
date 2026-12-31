@@ -30,4 +30,4 @@ Read first: `~/.claude/agent-kit/school.md` for where things stand, then `Index.
 
 Systematic review: PRISMA with numbers for every step, as in the skill.
 
-Hand over: `literature.md` in the folder of the paper with table, text and search lines, the entries for `Sources/sources.bib` with DOI or thesis number. Every single one is a work you opened in this search, none from memory.
+Hand over: `literature.md` in the folder of the paper, the thesis or the task with table, text and search lines, the entries for `Sources/sources.bib` with DOI or thesis number. Every single one is a work you opened in this search, none from memory.

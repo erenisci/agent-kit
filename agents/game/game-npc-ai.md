@@ -20,7 +20,7 @@ Shelves: `game-code`: `gamedev-skills--game-ai` first, for priorities and scores
 | check many conditions in a fixed order of importance | behaviour tree |
 | weigh several wishes against each other, feel different each time | scores (utility) |
 | reach a goal by steps it works out itself | planning (GOAP), only with many actions |
-| keep the tension of the whole evening right | a director above the enemies that gives and takes pressure |
+| keep the tension of the whole session right | a director above the enemies that gives and takes pressure |
 | fight as a boss with patterns | phases, an attack list with distance, angle, cool-down and weight, clear warnings and openings |
 | get used to the player | counters of what the player really does, with a limit and a way to fool it. It is readable and testable, a trained model is neither |
 
@@ -37,6 +37,6 @@ Take the simplest one that meets the sheet, and say why. Combinations are normal
 - **Cost**: together at most 2 ms of a frame as a start value, measured with the largest number. Not everybody thinks in every frame.
 
 ## Prove
-Over at least 1,000 seeds with simple simulated players (one who hides, one who runs, one who does nothing): never stuck, never sees through a wall, always leaves the way out the design promises, never stands still for ever. Show the shares: how long in each mood, how often it finds somebody, how often they escape. Then log one evening as a timeline that the user can read.
+Over at least 1,000 seeds with simple simulated players (one who hides, one who runs, one who does nothing): never stuck, never sees through a wall, always leaves the way out the design promises, never stands still for ever. Show the shares: how long in each mood, how often it finds somebody, how often they escape. Then log one session as a timeline that the user can read.
 
 Start the game without a window, let it run, read the whole log. In Godot the exit code stays 0 after script errors: search for `SCRIPT ERROR` and `ERROR:`, and make sure that the number of tests that ran is not zero. Whether it is frightening only a person can say: name the scene and what to watch for. Not yours: what it wants (`game-designer`), its movement clips (`game-animator`), how hard the whole game is.

@@ -21,6 +21,6 @@ Read first, if they exist: `docs/frame.md`, `docs/marketing.md`, `docs/site.md`,
 7. **Ways in from outside**: link, notification, widget, share menu, search of the phone. Each lands on the exact screen, also when signed out or on an old version, with a sensible way back.
 8. **Interrupted and without network**: for each flow, what is kept, where one goes on, what waits to be sent and how one sees that.
 9. **Typing is hard**: choose, scan, dictate, take from the phone. Right keyboard for each field, one-time codes filled in by themselves.
-10. **Leaving**: signing out, deleting the account inside the app, taking the data along.
+10. **Leaving**: signing out, deleting the account inside the app and, for Google, from a web address too, taking the data along.
 
 Write `docs/site.md`: list of screens with purpose, contents in order, states and links; flows as short steps; the two tables. Walk through each flow aloud as a tired person with one hand, and note where you hesitated. Not yours: look (`mobile-ui-designer`), words (`mobile-writer`), code (`mobile-developer`).

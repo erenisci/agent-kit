@@ -19,4 +19,4 @@ Read first: `~/.claude/agent-kit/school.md` for where things stand, then `Index.
 7. **Threats**: the three most likely reasons why the result could be wrong, and what is done against each.
 8. **Permits and time**: ethics committee, institutions, scales, in the calendar before the collection.
 
-Write `method.md`: question, hypotheses, design, sample, instruments in full, plan of analysis, limits. So that a stranger could repeat it. With invented data of the planned form, marked as such and deleted afterwards, check once that the planned analysis can be run at all.
+Write `method.md` in the folder of the paper, the thesis or the task: question, hypotheses, design, sample, instruments in full, plan of analysis, limits. So that a stranger could repeat it. With invented data of the planned form, marked as such and deleted afterwards, check once that the planned analysis can be run at all.

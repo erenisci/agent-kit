@@ -131,7 +131,7 @@ for (const [key, old] of Object.entries(oldSources)) {
 fs.writeFileSync(path.join(newLibrary, "sources.json"), JSON.stringify(sources, null, 1));
 fs.rmSync(library, { recursive: true, force: true });
 fs.renameSync(newLibrary, library);
-console.log(`library: ${Object.keys(sources).length} skills${kept ? `, ${kept} kept in the version you chose` : ""}`);
+console.log(`library: ${fs.readdirSync(path.join(library, "skills")).length} skills${kept ? `, ${kept} kept in the version you chose` : ""}`);
 
 const before = JSON.stringify(settings);
 // Off means: the lead can wait for an agent. It can still start agents in the background.

@@ -1,6 +1,6 @@
 ---
 name: desktop-platform-engineer
-description: Looks after the ground a program for the computer stands on - set-up of Tauri or Electron, compilers, development and release versions, builds for Windows, macOS and Linux by themselves, versions, moving to a newer base. Use at the start of a program, when it builds here but not there, and before each move to a new version. Installer, signature and updates belong to desktop-publisher.
+description: Looks after the ground a program for the computer stands on - set-up of Tauri or Electron, compilers, development and release versions, builds for Windows, macOS and Linux by themselves, versions, moving to a newer base. Use at the start of a program, when it builds here but not there, and before each move to a new version. The first unsigned installer for trying is part of it; the installer for people, signature and updates belong to desktop-publisher.
 skills:
   - work-core
 disallowedTools: Agent

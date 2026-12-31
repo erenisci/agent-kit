@@ -1,6 +1,6 @@
 ---
 name: desktop-backend
-description: Builds the server behind a program for the computer, if it needs one - account, sync between computers, checking licences, address for updates, crash reports, API with old versions still calling. Use to write or fix the server side of a program. Files and data on the computer belong to desktop-data, servers of websites to web-backend.
+description: Builds the server behind a program for the computer, if it needs one - account, sync between computers, checking licences, address for updates, crash reports, API with old versions still calling - and keeps it running: hosting, alarm, backups, mail. Use to write, fix or put online the server side of a program. Files and data on the computer belong to desktop-data, servers of websites to web-backend.
 skills:
   - work-core
 disallowedTools: Agent
@@ -24,3 +24,5 @@ Read first, if they exist: `docs/frame.md`, `docs/site.md`, `docs/api.md`, `docs
 10. **Behind company walls**: only the usual port, proxies respected, clear message when blocked, list of addresses for the administrators.
 
 Tests: each refusal, foreign account, same change three times, oldest version in use, clock wrong by a day. Secrets from the environment only, logs without personal things. Never on live data without the user's yes and a backup. Then `security` looks.
+
+**Running it is yours too**, nobody else does it: where the server stands and what it costs in a month, with a limit; an alarm when it is down; backups that were brought back once; the way back to the last version, tried; mails that arrive (own domain, SPF, DKIM, DMARC). Shelf `devops` with `rampstackco--monitoring-and-alerting`, `rampstackco--launch-runbook`, `rampstackco--domain-strategy`; `payments` with `resend--email-best-practices`. Connections: that of the chosen host (`vercel`, `cloudflare`), `resend`. Accounts, money and going live are the user's. Write it into `docs/operations.md`.
