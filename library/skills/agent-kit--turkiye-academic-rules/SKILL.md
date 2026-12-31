@@ -42,6 +42,8 @@ Turkish text: `alterlab--tr-academic-style`. Guides disagree on two points, so l
 - "&" or "ve" between two authors inside brackets,
 - "vd." or "ve ark." for three and more.
 
+No guide at hand: "ve" and "vd.", in the text, in brackets and in the list, also for works in other languages, so that all agents write the same. This is our choice, not a rule: say so, and change all of them at once when a guide appears.
+
 A thesis from Türkiye: its number in the national thesis centre (`Tez No`) becomes the `Yayın No.` of APA 7, see `alterlab--yok-tez`, part `references/citation_apa7.md`.
 
 ## TÜBİTAK 2209-A, research projects of undergraduates
