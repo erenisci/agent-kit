@@ -150,16 +150,19 @@ if (JSON.stringify(settings) !== before) {
 write(installedFile, JSON.stringify(installed, null, 1));
 
 // Tools are only checked. Installing them is your decision.
+const win = process.platform === "win32";
 const tools = [
   ["git --version", "upgrader and github-manager", "https://git-scm.com"],
-  ["uvx --version", "research-papers and MCP servers", "winget install astral-sh.uv"],
+  ["uvx --version", "research-papers and MCP servers", win ? "winget install astral-sh.uv" : "https://docs.astral.sh/uv"],
   ["playwright-cli --version", "reviewer and web-tester", "npm install -g @playwright/cli"],
-  ["gh --version", "github-manager", "winget install GitHub.cli"],
-  ["ffmpeg -version", "game-trailer, web-video and game-sound-designer", "winget install Gyan.FFmpeg"],
+  ["gh --version", "github-manager", win ? "winget install GitHub.cli" : "https://cli.github.com"],
+  ["ffmpeg -version", "game-trailer, web-video and game-sound-designer", win ? "winget install Gyan.FFmpeg" : "https://ffmpeg.org/download.html"],
 ];
 for (const [command, agent, how] of tools) {
   const found = spawnSync(command, { stdio: "ignore", shell: true }).status === 0;
   if (!found) attention.push(`${command.split(" ")[0]} is missing, needed by ${agent}. Install: ${how}`);
 }
+const plugins = readJson(path.join(claudeDir, "plugins", "installed_plugins.json"), {}).plugins ?? {};
+if (!Object.keys(plugins).some((name) => name.startsWith("acta@"))) attention.push("The plugin acta is missing, needed for the documents of a project. In Claude Code: /plugin marketplace add erenisci/acta, then /plugin install acta@acta");
 for (const line of attention) console.log(`! ${line}`);
 console.log("Done. Close Claude Code completely and open it again.");

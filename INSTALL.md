@@ -1,16 +1,43 @@
 # Install
 
-In a terminal inside this folder:
+You need [Claude Code](https://code.claude.com/docs), [Node.js](https://nodejs.org) 18.20 or newer (tried with 18, 20, 22 and 24) and git.
 
-    node install.mjs
+```
+git clone https://github.com/erenisci/agent-kit.git
+cd agent-kit
+node install.mjs
+node tests/check.mjs
+```
 
-It writes to `~/.claude` only: 122 agents, 5 skills, the library of ready-made skills, a block of rules in `CLAUDE.md`, `rules/studio.md` with your way of working, `rules/me.md` for what the agents should know about you and your computer (fill it in; it is never overwritten and never part of the kit), and three settings (the lead can wait for an agent, agents may read the library and `~/.claude/agent-kit` without asking, and a status line that shows how much of your plan is used, if you have none yet). It does not install programs, it only tells you which are missing. An older `agent-packs` folder of ours can be deleted.
+The last line must say "Nothing broken." Then close Claude Code completely, open it again, and type `/agents`. All 122 must be listed.
 
-Close Claude Code completely, open it again, and type `/agents`. All 122 must be listed. Connections to Blender, Godot, Krita, Inkscape, Chrome and web services: `MCP.md`. For `web-tester` also `playwright-cli install-browser webkit` and `playwright-cli install-browser firefox`: without them it can only check in Chrome.
+The agents keep the documents and job notes of a project with [acta](https://github.com/erenisci/acta), a separate plugin. Without it `doc-keeper` stops, and the lead cannot open a job folder with `/acta:job`. In Claude Code:
+
+```
+/plugin marketplace add erenisci/acta
+/plugin install acta@acta
+```
+
+## What it writes
+
+Only to `~/.claude`, about 96 MB, and it downloads nothing:
+
+- `agents/`: 122 agents. `skills/`: 5 skills. `library/`: the ready-made skills. `agent-kit/`: small programs, and a list of what was installed.
+- `CLAUDE.md`: a block of rules between `agents:start` and `agents:end`. Your own text around it stays.
+- `rules/studio.md`: your way of working. `rules/me.md`: what the agents should know about you and your computer. Fill it in; it is never overwritten and never part of the kit.
+- `settings.json`, three settings: the lead can wait for an agent (`CLAUDE_CODE_FORK_SUBAGENT`), agents may read the library and `~/.claude/agent-kit` without asking, and a status line that shows how much of your plan is used, if you have none yet.
+
+If you already had an agent with the same name, a `CLAUDE.md` or a `settings.json`, the old one is kept beside it as a `.bak` file. If `~/.claude/library` exists and is not ours, nothing is changed at all.
+
+It does not install programs. It only tells you which are missing and which agents use them.
+
+## Optional connections
+
+Blender, Godot, Krita, Inkscape, Chrome and web services: [MCP.md](MCP.md). For `web-tester` also `playwright-cli install-browser webkit` and `playwright-cli install-browser firefox`: without them it can only check in Chrome.
 
 ## Newer versions
 
-- **A new zip of this kit**: run `node install.mjs` again. What you or an agent changed in the meantime stays. If both sides changed the same file, yours stays and ours is put into `~/.claude/agent-kit/new`. The `upgrader` merges them.
+- **This kit**: `git pull`, then `node install.mjs` again. What you or an agent changed in `~/.claude` in the meantime stays. If both sides changed the same file, yours stays and ours is put into `~/.claude/agent-kit/new`. The `upgrader` merges them. Only the library is replaced as a whole.
 - **Ready-made skills, MCP servers, or the versions inside a project**: say "are we up to date?". The `upgrader` proposes, you say yes.
 - **One project should stay on the old state**: say so. It then gets its own copy, which wins in that folder.
 
@@ -39,8 +66,17 @@ Write your private words (name, addresses, names of secret projects), one a line
 
 ## Test
 
-`node tests/check.mjs` finds what no longer fits together: names, shelves, origins, installed versions. It changes nothing. Results of exams stay on the computer where they ran (`tests/core/`).
+`node tests/check.mjs` finds what no longer fits together: names, shelves, origins, installed versions. It changes nothing.
 
 ## Remove
 
-Delete our files in `~/.claude/agents` (names as in `agents/`), the folders `~/.claude/library` and `~/.claude/agent-kit`, `~/.claude/rules/studio.md`, the folders `research-core`, `review-core`, `work-core`, `kickoff` and `studio` in `~/.claude/skills`, the block between `agents:start` and `agents:end` in `~/.claude/CLAUDE.md`, and in `settings.json` `CLAUDE_CODE_FORK_SUBAGENT`, the two `Read(~/.claude/...)` rules and the `statusLine` with `usage.mjs`.
+There is no program for it. In `~/.claude`:
+
+1. Take the guard out of each project first: `node ~/.claude/agent-kit/guard.mjs remove`. Without `agent-kit` it would stop every commit there.
+2. Delete our files in `agents/` (names as in the folders of `agents/` here).
+3. Delete the folders `library` and `agent-kit`, and in `skills/` the folders `research-core`, `review-core`, `work-core`, `kickoff` and `studio`. `private-words.txt` lies in `agent-kit`: keep a copy if you want it.
+4. Delete `rules/studio.md`, and `rules/me.md` if you do not need it.
+5. In `CLAUDE.md` delete the block from `agents:start` to `agents:end`.
+6. In `settings.json` delete `CLAUDE_CODE_FORK_SUBAGENT`, the two `Read(~/.claude/...)` rules and the `statusLine` with `usage.mjs`.
+
+The `.bak` files hold the state from before. What the agents learned for themselves lies in `agent-memory/`.

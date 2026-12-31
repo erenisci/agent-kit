@@ -1,2 +1,8 @@
 # Same line ends on every computer, so that the check compares texts and not line ends.
 * text=auto eol=lf
+# Except for programs of the Windows command line: with other line ends their jumps can fail.
+*.cmd text eol=crlf
+*.bat text eol=crlf
+
+# Work of others: GitHub leaves it out of the language bar and folds it in comparisons.
+library/skills/** linguist-vendored

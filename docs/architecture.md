@@ -20,7 +20,7 @@ The kit is a folder of texts and a few Node scripts without dependencies. `insta
 | `tests/check.mjs` | Tells whether the parts fit together | not installed |
 | `tests/private.mjs` | Runs `guard.mjs` on the kit itself, with the files that never belong in it | not installed |
 
-`README.md` and `README.tr.md` are the way in and hold numbers (agents, skills) that change with the kit. `INSTALL.md` is the guide for the user, `MCP.md` lists connections to programs, `CREDITS.md` and `library/SOURCES.md` say whose work it is.
+`README.md` and `README.tr.md` are the way in and hold numbers (agents, skills) that change with the kit. `INSTALL.md` is the guide for the user, `MCP.md` lists connections to programs, `CREDITS.md` and `library/SOURCES.md` say whose work it is. `library/NOTICES.md` and `library/licenses/` carry the notices the copied skills need. In `.github/`, `SECURITY.md` says how to report a hole and `workflows/check.yml` installs the kit on a fresh computer and runs `tests/check.mjs` after every push.
 
 ## How a request travels
 

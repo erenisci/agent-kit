@@ -2,33 +2,73 @@
 
 *English: [README.md](README.md)*
 
-Claude Code ajanlarından kurulu küçük bir stüdyo. Fikrini tek cümleyle söylersin. Ekip fikrin neye ihtiyacı olduğunu bulur, sana gösterir, görebileceğin veya oynayabileceğin adımlarla yapar ve denetler. Sen evet, hayır ya da neyi beğenmediğini söylersin.
+[Claude Code](https://code.claude.com/docs) için 122 ajandan kurulu bir ekip, tek başına çalışanlar için. Ne istediğini tek cümleyle söylersin: bir oyun, bir site, bir telefon uygulaması, bir program, bir makale. Ekip bunun için ne gerektiğini bulur, sana bir plan gösterir, görebileceğin veya deneyebileceğin adımlarla yapar ve her adımı, onu yapmamış birine denetletir. Sen evet, hayır ya da neyi beğenmediğini söylersin.
 
-**122 ajan, 38 rafta 335 hazır skill, 5 kendi skill'imiz.** Bir kez kurulur, her projede çalışır.
+**Ajan**, kendi görevi olan bir Claude'dur: çizim, test veya hukuk gibi. Adlarını bilmen gerekmez: kimin çalışacağını konuştuğun Claude, yani **beyin** seçer.
 
-## Nasıl kullanılır
+## Başlangıç
 
-Projenin klasöründe bir terminal aç, `claude` yaz, fikrini anlat. Ajan adı bilmen gerekmez.
+Claude Code, [Node.js](https://nodejs.org) 18.20 veya daha yenisi ve git gerekir. Bir terminalde:
+
+```
+git clone https://github.com/erenisci/agent-kit.git
+cd agent-kit
+node install.mjs          # kiti ~/.claude içine kopyalar
+node tests/check.mjs      # "Nothing broken." demeli
+```
+
+Ajanlar bir projenin belgelerini [acta](https://github.com/erenisci/acta) ile tutar. Bu, kitin parçası olmayan ayrı bir eklentidir. Claude Code içinde:
+
+```
+/plugin marketplace add erenisci/acta
+/plugin install acta@acta
+```
+
+Claude Code'u tamamen kapat, çünkü açık kalan oturum yeni ajanları görmez. Sonra herhangi bir projenin klasöründe terminal aç, `claude` yaz ve fikrini kendi dilinde anlat.
 
 | Ne yazarsın | Ne olur |
 | - | - |
 | fikrini, kendi cümlelerinle | beyin kimin çalışacağını seçer |
 | `/kickoff` | önce hız, duraklar, denetim ve dil sorulur |
 | `/studio` | ajanların nasıl çalıştığını gösterir veya değiştirir |
-| "güncel miyiz?" | `upgrader` yeni sürümlere bakar, önerir |
 | "aynı anda", "sırayla", "yavaş yavaş" | yalnızca o iş için hız değişir |
 | "adım adım göster", "sen hallet", "denetimsiz" | yalnızca o iş için duraklar ve denetim değişir |
+| "güncel miyiz?" | `upgrader` yeni sürümlere bakar, önerir |
 
-Bu klasörde bir şey değişirse:
+**Kurmadan önce bil:**
 
-```
-node install.mjs          # bilgisayara kurar
-node tests/check.mjs      # "Nothing broken." demeli
-```
+- Claude Code'u **bütün** projelerinde değiştirir: `~/.claude/CLAUDE.md` dosyasına bir kural bölümü, ajanları, yaklaşık 95 MB'lık bir kütüphaneyi ve üç ayarı ekler. Değiştirdiği kendi dosyalarının önce kopyasını alır. Hepsi ve nasıl kaldırılacağı [INSTALL.md](INSTALL.md) içinde (İngilizce).
+- Ajanlar kullanım hakkından daha fazlasını harcar: kıyaslamamızda çoğu, düz Claude'un iki ila dört katını harcadı. Küçük işlerde daha iyi değiller: [Ne kadar iyi?](#ne-kadar-iyi)
+- Windows 11'de yapıldı ve denendi. macOS ve Linux'ta henüz kimse denemedi.
 
-Sonra Claude Code'u kapatıp aç. Açık kalan oturum yeni ajanları görmez.
+## Bir iş nasıl ilerler
+
+1. **Anlar.** En fazla bir soru sorar.
+2. **Araştırır**, bilinmeyen bir şey varsa.
+3. **İlk evetin:** ne yapılacak, kim yapacak, hangi sırayla.
+4. **Çalışır**, görebileceğin küçük adımlarla.
+5. **Denetler**, işi yapmamış biri.
+6. **İkinci evetin**, ya da neyi beğenmediğin.
+
+Ajanlar birbirini ve sohbeti görmez, her birine işi beyin yazar. Bir ajan önce kendinden önceki ajana, sonra beyne soru sorabilir. Sana yalnızca beyin sorar.
+
+**Sen evet demeden asla:** yayınlamak, göndermek, para harcamak, silmek, kurmak. Bu, metinlerdeki bir kuraldır, kilit değildir. Kilit, komut çalıştırmadan önce sana soran Claude Code'un kendisidir: onu açık bırak.
+
+**GitHub'a bir şey gitmeden önce** projeye bir bekçi takılabilir: içinde gizli anahtar ya da kişisel bilgi olan her commit'i durdurur. Nasıl takılacağı [INSTALL.md](INSTALL.md#guard-for-your-projects) içinde.
+
+## Ne kadar iyi?
+
+31 Aralık 2026 durumu. Temeldeki ve oyun bölümündeki her ajana 26 Aralık'ta bir kez, bir iki kısa soru soruldu.
+
+- Hepsi geçti, aynı gün eklenen `defender` dahil.
+- Temeldeki 15 ajan düz Claude ile kıyaslandı: 5'i daha iyi (`architect`, `lawyer`, `market-strategist`, `naming-strategist`, `research-practice`), 10'u aynı, çoğu 2-4 kat pahalı. Oyun bölümü kıyaslanmadı.
+- 22 web ajanı 30 ve 31 Aralık 2026'da sınandı, hepsi geçti: dokuzu gerçek bir sitenin bir parçasını yaptı, on üçü birkaç dakikalık tek bir soru aldı. Deneme siteleri sonra gerçek bir Android telefonda açıldı. iPhone'da, gerçek ödeme hesabıyla ve gerçek dil modeliyle henüz denenmediler.
+- 23 akademik ajanın her biri 31 Aralık 2026'da birkaç dakikalık tek bir soru aldı, hepsi geçti. 20 mobil ajan da öyle, tarayıcıda ve testlerle; deneme uygulamaları sonra gerçek bir Android telefonda ve bir iPhone'da çalıştı, kendi kurulum dosyasıyla değil, Expo Go içinde. 20 masaüstü ajanı da geçti, ikisi ikinci turda; yalnızca tek bir Windows 11 bilgisayarda denendiler: macOS ve Linux yok, kurulum dosyası üretildi ama çalıştırılmadı.
+- Yani küçük ve net işleri beynin tek başına yapması daha iyi. Ajanlar uzun işler, özel programlar ve ikinci bir göz için.
 
 ## Ekip
+
+**122 ajan, 38 rafta 335 hazır skill, 5 kendi skill'imiz.** Skill, bir işin nasıl iyi yapılacağını ajana anlatan metindir; raf, bir alana uyan skill'lerin listesidir.
 
 ```
 SEN  (fikir, evet, hayır)
@@ -85,7 +125,14 @@ SEN  (fikir, evet, hayır)
         └── Teslim       academic-document-maker, academic-presenter, academic-journal-publisher, academic-examiner
 ```
 
-### Temel
+Bir ürün, bir bölüm: her bölüm yalnızca temel ekip ve kendi ajanlarıyla çalışır. Bütün bölümler birlikte kurulur ve bir proje birkaçını birden kullanabilir: site isteyen bir oyun, sitesi için web bölümünü açar. Beyin yalnızca işe gereken ajanları çağırır, küçük bir siteyi kendisi yapar.
+
+Bölümü olmayan bir alanda, örneğin elektronikte, beyin temel ajanlar ve raflarla işi kendisi yapar.
+
+Her ajan ne işe yarar:
+
+<details>
+<summary><b>Temel</b>, 17 ajan</summary>
 
 | Ajan | Ne işe yarar |
 | - | - |
@@ -107,7 +154,10 @@ SEN  (fikir, evet, hayır)
 | `translator` | anlamına göre çeviri |
 | `upgrader` | proje, skill, program ve model sürümleri |
 
-### Oyun
+</details>
+
+<details>
+<summary><b>Oyun</b>, 20 ajan</summary>
 
 | Ajan | Ne işe yarar |
 | - | - |
@@ -132,7 +182,10 @@ SEN  (fikir, evet, hayır)
 | `game-community` | paylaşımlar ve oyuncular |
 | `game-trailer` | oyunun filmleri |
 
-### Web
+</details>
+
+<details>
+<summary><b>Web</b>, 22 ajan</summary>
 
 | Ajan | Ne işe yarar |
 | - | - |
@@ -159,7 +212,10 @@ SEN  (fikir, evet, hayır)
 | `web-community` | blog, bülten, paylaşımlar |
 | `web-video` | sitenin filmleri |
 
-### Mobil
+</details>
+
+<details>
+<summary><b>Mobil</b>, 20 ajan</summary>
 
 | Ajan | Ne işe yarar |
 | - | - |
@@ -184,7 +240,10 @@ SEN  (fikir, evet, hayır)
 | `mobile-community` | yorumlar, paylaşımlar, deneme grubu |
 | `mobile-video` | uygulamanın filmleri |
 
-### Masaüstü
+</details>
+
+<details>
+<summary><b>Masaüstü</b>, 20 ajan</summary>
 
 | Ajan | Ne işe yarar |
 | - | - |
@@ -209,7 +268,10 @@ SEN  (fikir, evet, hayır)
 | `desktop-community` | destek, yenilikler, paylaşımlar |
 | `desktop-video` | programın filmleri |
 
-### Akademik
+</details>
+
+<details>
+<summary><b>Akademik</b>, 23 ajan</summary>
 
 Dersler, ödevler, makaleler ve tezler için. Önce Türkiye'deki üniversitelere göre yapıldı (YÖK, TR Dizin, DergiPark, TÜBİTAK, Türkçe APA 7), Avrupa ve Amerika için de çalışır. Her şey kişinin kendi bilgisayarındaki tek bir okul klasöründe durur.
 
@@ -239,26 +301,7 @@ Dersler, ödevler, makaleler ve tezler için. Önce Türkiye'deki üniversiteler
 | `academic-journal-publisher` | dergi seçimi, hakemlere yanıt |
 | `academic-examiner` | titiz bir hoca gibi denetler, düzeltmez |
 
-Bir ürün, bir bölüm: her bölüm yalnızca temel ekip ve kendi ajanlarıyla çalışır.
-
-Bütün bölümler birlikte kurulur ve bir proje birkaçını birden kullanabilir: site isteyen bir oyun, sitesi için web bölümünü açar. Beyin yalnızca işe gereken ajanları çağırır, küçük bir siteyi kendisi yapar.
-
-Bölümü olmayan bir alanda, örneğin elektronikte, beyin temel ajanlar ve raflarla işi kendisi yapar.
-
-## Bir iş nasıl ilerler
-
-1. **Anlar.** En fazla bir soru sorar.
-2. **Araştırır**, bilinmeyen bir şey varsa.
-3. **İlk evetin:** ne yapılacak, kim yapacak, hangi sırayla.
-4. **Çalışır**, görebileceğin küçük adımlarla.
-5. **Denetler**, işi yapmamış biri.
-6. **İkinci evetin**, ya da neyi beğenmediğin.
-
-Ajanlar birbirini ve sohbeti görmez, her birine işi beyin yazar. Bir ajan önce kendinden önceki ajana, sonra beyne soru sorabilir. Sana yalnızca beyin sorar.
-
-**Sen evet demeden asla:** yayınlamak, göndermek, para harcamak, silmek, kurmak.
-
-**GitHub'a bir şey gitmeden önce** projeye bir bekçi takılabilir: içinde gizli anahtar ya da kişisel bilgi olan her commit'i durdurur. Nasıl takılacağı `INSTALL.md` içinde.
+</details>
 
 ## Klasörler
 
@@ -271,23 +314,19 @@ Ajanlar birbirini ve sohbeti görmez, her birine işi beyin yazar. Bir ajan önc
 | `system/` | yardımcılar: skill güncelleme, durum satırı, site taraması, Krita ve Blender'ı açma, bir projeyi bir servise bağlama, bekçi, ses kaydını yazıya dökme |
 | `rules/studio.md` | hız, duraklar, denetim |
 | `docs/` | kit nedir, nasıl kurulu, kararlar, son durum |
-| `tests/check.mjs` | parçalar birbirine uyuyor mu |
-| [INSTALL.md](INSTALL.md), [MCP.md](MCP.md) | kurulum, program bağlantıları |
-| [CREDITS.md](CREDITS.md), `library/SOURCES.md` | kimin emeği |
+| `tests/` | `check.mjs` parçalar birbirine uyuyor mu, `private.mjs` içlerinde kişisel bir şey var mı diye bakar |
+| [INSTALL.md](INSTALL.md) | ne kurulur, güncelleme, bekçi, kaldırma |
+| [MCP.md](MCP.md) | Blender, Godot, Krita gibi programlara ve web servislerine bağlantılar. Hepsi isteğe bağlı |
+| [CLAUDE.md](CLAUDE.md) | kitin kendisini değiştirmenin kuralları |
+| [CREDITS.md](CREDITS.md), [library/SOURCES.md](library/SOURCES.md) | kimin emeği |
 
-## Ne kadar iyi?
+## Yardım
 
-31 Aralık 2026 durumu. Temeldeki ve oyun bölümündeki her ajana 26 Aralık'ta bir kez, bir iki kısa soru soruldu.
-
-- Hepsi geçti, aynı gün eklenen `defender` dahil.
-- Temeldeki 15 ajan düz Claude ile kıyaslandı: 5'i daha iyi (`architect`, `lawyer`, `market-strategist`, `naming-strategist`, `research-practice`), 10'u aynı, çoğu 2-4 kat pahalı. Oyun bölümü kıyaslanmadı.
-- 22 web ajanı 30 ve 31 Aralık 2026'da sınandı, hepsi geçti: dokuzu gerçek bir sitenin bir parçasını yaptı, on üçü birkaç dakikalık tek bir soru aldı. Gerçek telefonda, gerçek ödeme hesabıyla ve gerçek dil modeliyle henüz denenmediler.
-- 23 akademik ajanın her biri 31 Aralık 2026'da birkaç dakikalık tek bir soru aldı, hepsi geçti. 20 mobil ajan da öyle, tarayıcıda ve testlerle; deneme uygulamaları sonra gerçek bir Android telefonda ve bir iPhone'da çalıştı, kendi kurulum dosyasıyla değil, Expo Go içinde. 20 masaüstü ajanı da geçti, ikisi ikinci turda; yalnızca tek bir Windows 11 bilgisayarda denendiler: macOS ve Linux yok, kurulum dosyası üretildi ama çalıştırılmadı.
-- Yani küçük ve net işleri beynin tek başına yapması daha iyi. Ajanlar uzun işler, özel programlar ve ikinci bir göz için.
+Bir şey bozuk veya anlaşılmıyorsa ya da kütüphanedeki bir skill seninse ve değişmesini veya çıkarılmasını istiyorsan: [issue aç](https://github.com/erenisci/agent-kit/issues). Güvenlik açığını [gizli olarak bildir](.github/SECURITY.md). Bu kite bir kişi bakıyor, bu yüzden pull request yazmadan önce lütfen issue aç.
 
 ## Kimin emeği
 
-Ajan metinleri bizim, büyük açık koleksiyonlar okunduktan sonra yazıldı. 335 skill'in 313'ü olduğu gibi alındı, 22'sini biz değiştirdik. Her klasör yazarına ait ve lisansını taşır. Lisans dosyası olmayan birkaçını kontrol ve `library/SOURCES.md` adıyla söyler.
+Ajan metinleri bizim, büyük açık koleksiyonlar okunduktan sonra yazıldı: [CREDITS.md](CREDITS.md). 335 skill'in 313'ü olduğu gibi alındı, bunların dördünden bazı dosyalar çıkarıldı. 21'ini biz değiştirdik veya başkalarının metinlerinden derledik, biri bizim. Her klasör yazarına ait ve lisansını taşır. Beşinin lisans dosyası yok: yazarları MIT olduğunu belirtiyor, adları [library/NOTICES.md](library/NOTICES.md) içinde.
 
 **Lisans.** Kendi metinlerimiz ve programlarımız [MIT](LICENSE). `library/skills` içindeki skill'ler bunun **dışında**: yazarlarının lisansını taşırlar, bazıları GPL veya CC BY-SA'dır, bazı resim, logo ve kod dosyalarının da ayrı lisansı vardır. Oradan bir ürüne bir şey almadan önce [library/NOTICES.md](library/NOTICES.md) dosyasını oku.
 

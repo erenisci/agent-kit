@@ -2,29 +2,73 @@
 
 *Türkçe: [README.tr.md](README.tr.md)*
 
-A small studio of Claude Code agents. You give an idea in one sentence. The team finds out what the idea needs, shows you, builds it in steps you can see or play, and checks it. You say yes, no, or what you dislike.
+A team of 122 agents for [Claude Code](https://code.claude.com/docs), for people who work alone. Say in one sentence what you want: a game, a website, a phone app, a program, a paper. The team finds out what it needs, shows you a plan, builds it in steps you can see or try, and has each step checked by somebody who did not make it. You say yes, no, or what you dislike.
 
-**122 agents, 335 ready-made skills on 38 shelves, 5 skills of our own.** Installed once, it works in every project.
+An **agent** is a Claude with a job of its own, such as drawing, testing or law. You never have to know their names: the Claude you talk to, the **lead**, chooses them.
 
 ## Start
 
+You need Claude Code, [Node.js](https://nodejs.org) 18.20 or newer, and git. In a terminal:
+
 ```
-node install.mjs          # copy the kit to ~/.claude
+git clone https://github.com/erenisci/agent-kit.git
+cd agent-kit
+node install.mjs          # copies the kit to ~/.claude
 node tests/check.mjs      # must say "Nothing broken."
 ```
 
-Then open a terminal in any project, type `claude`, and tell your idea. No agent has to be named.
+The agents keep the documents of a project with [acta](https://github.com/erenisci/acta), a plugin that is not part of this kit. In Claude Code:
+
+```
+/plugin marketplace add erenisci/acta
+/plugin install acta@acta
+```
+
+Close Claude Code completely, because an open session does not see new agents. Then open a terminal in the folder of any project, type `claude`, and tell your idea in your own language.
 
 | Say | What happens |
 | - | - |
 | your idea, in your own words | the lead chooses who works on it |
 | `/kickoff` | you are asked about speed, stops, checks and language first |
 | `/studio` | shows or changes how the agents work |
+| "at the same time", "one after another", "slowly" | changes the speed for this job only |
+| "show me each step", "you handle it", "without checks" | changes stops and checks for this job only |
 | "are we up to date?" | `upgrader` looks for newer versions and proposes |
 
-An open session does not see new agents: close Claude Code and open it again after an install.
+**Before you install:**
+
+- It changes Claude Code for **all** your projects: it adds a block of rules to `~/.claude/CLAUDE.md`, the agents, a library of about 95 MB, and three settings. Files of yours that it changes are copied first. [INSTALL.md](INSTALL.md) lists everything and says how to remove it.
+- Agents use more of your plan: in our comparison mostly two to four times what plain Claude used. For small jobs they are not better: see [How good is it?](#how-good-is-it)
+- It was made and tried on Windows 11. Nobody has tried it on macOS or Linux yet.
+
+## How a job runs
+
+1. **Understand.** At most one question.
+2. **Find out**, where nobody knows yet.
+3. **Your first yes** to a short list: what, who, in which order.
+4. **Work** in small steps you can see.
+5. **Check** by somebody who did not make it.
+6. **Your second yes**, or what you dislike.
+
+Agents do not see each other or your conversation. The lead gives each one a brief. An agent may ask an earlier one a question, then the lead, and only the lead asks you.
+
+**Never without your yes:** publish, send, spend, delete, install. This is a rule in the texts, not a lock. The lock is Claude Code itself, which asks before it runs a command: leave that on.
+
+**Before anything goes to GitHub** a guard can stand in the project: it stops every commit that carries a key or something personal. [INSTALL.md](INSTALL.md#guard-for-your-projects) says how.
+
+## How good is it?
+
+State of 31 December 2026. Each agent of the core and the game department had one or two short questions, once, on 26 December.
+
+- All of them passed, `defender`, added on the same day, included.
+- 15 agents of the core were compared with plain Claude: 5 were better (`architect`, `lawyer`, `market-strategist`, `naming-strategist`, `research-practice`), 10 equal, mostly at two to four times the cost. The game department was not compared.
+- The 22 web agents were examined on 30 and 31 December 2026, and all passed: nine built a part of a real site, thirteen had one question of a few minutes. Their trial site then opened on one real Android phone. Not tried yet: an iPhone, a real payment account, a real language model.
+- The 23 academic agents had one question of a few minutes each on 31 December 2026, and all passed. So did the 20 mobile agents, in the browser and with tests; their trial app then ran on one real Android phone and one iPhone, in the test app Expo Go and not as a build of its own. The 20 desktop agents passed too, two of them on the second round, on one Windows 11 computer only: no macOS, no Linux, and the installer was built but never run.
+- So small, clear jobs are better done by the lead alone. Agents are for long work, special programs, and a second pair of eyes.
 
 ## The team
+
+**122 agents, 335 ready-made skills on 38 shelves, 5 skills of our own.** A skill is a text that tells an agent how something is done well; a shelf is the list of skills for one field.
 
 ```
 YOU  (idea, yes, no)
@@ -81,7 +125,14 @@ YOU  (idea, yes, no)
         └── Handing in academic-document-maker, academic-presenter, academic-journal-publisher, academic-examiner
 ```
 
-### Core
+One product, one department: each works with the core and its own people only. All departments are installed together, and one project may use several: a game that needs a site gets the web department for the site. The lead opens only the agents a job needs, and builds a small site itself.
+
+Without a department for a field, electronics for example, the lead works itself, with the core and the shelves.
+
+What each agent does:
+
+<details>
+<summary><b>Core</b>, 17 agents</summary>
 
 | Agent | For |
 | - | - |
@@ -103,7 +154,10 @@ YOU  (idea, yes, no)
 | `translator` | translation by meaning |
 | `upgrader` | versions of projects, skills, programs and models |
 
-### Game
+</details>
+
+<details>
+<summary><b>Game</b>, 20 agents</summary>
 
 | Agent | For |
 | - | - |
@@ -128,7 +182,10 @@ YOU  (idea, yes, no)
 | `game-community` | posts and players |
 | `game-trailer` | films of the game |
 
-### Web
+</details>
+
+<details>
+<summary><b>Web</b>, 22 agents</summary>
 
 | Agent | For |
 | - | - |
@@ -155,7 +212,10 @@ YOU  (idea, yes, no)
 | `web-community` | blog, newsletter, posts |
 | `web-video` | films of the site |
 
-### Mobile
+</details>
+
+<details>
+<summary><b>Mobile</b>, 20 agents</summary>
 
 | Agent | For |
 | - | - |
@@ -180,7 +240,10 @@ YOU  (idea, yes, no)
 | `mobile-community` | reviews, posts, test group |
 | `mobile-video` | films of the app |
 
-### Desktop
+</details>
+
+<details>
+<summary><b>Desktop</b>, 20 agents</summary>
 
 | Agent | For |
 | - | - |
@@ -205,7 +268,10 @@ YOU  (idea, yes, no)
 | `desktop-community` | support, news, posts |
 | `desktop-video` | films of the program |
 
-### Academic
+</details>
+
+<details>
+<summary><b>Academic</b>, 23 agents</summary>
 
 For courses, homework, papers and theses. Made for universities in Türkiye first (YÖK, TR Dizin, DergiPark, TÜBİTAK, Turkish APA 7), and for Europe and America too. Everything of one person lies in one school folder on their own computer.
 
@@ -235,26 +301,7 @@ For courses, homework, papers and theses. Made for universities in Türkiye firs
 | `academic-journal-publisher` | choice of journal, answers to reviewers |
 | `academic-examiner` | checks like a strict lecturer, repairs nothing |
 
-One product, one department: each works with the core and its own people only.
-
-All departments are installed together, and one project may use several: a game that needs a site gets the web department for the site. The lead opens only the agents a job needs, and builds a small site itself.
-
-Without a department for a field, electronics for example, the lead works itself, with the core and the shelves.
-
-## How a job runs
-
-1. **Understand.** At most one question.
-2. **Find out**, where nobody knows yet.
-3. **Your first yes** to a short list: what, who, in which order.
-4. **Work** in small steps you can see.
-5. **Check** by somebody who did not make it.
-6. **Your second yes**, or what you dislike.
-
-Agents do not see each other or your conversation. The lead gives each one a brief. An agent may ask an earlier one a question, then the lead, and only the lead asks you.
-
-**Never without your yes:** publish, send, spend, delete, install.
-
-**Before anything goes to GitHub** a guard can stand in the project: it stops every commit that carries a key or something personal. `INSTALL.md` says how.
+</details>
 
 ## Folders
 
@@ -267,23 +314,19 @@ Agents do not see each other or your conversation. The lead gives each one a bri
 | `system/` | helpers: updates of skills, status line, web scan, opening Krita and Blender, connecting one project to a service, the guard, typing out recordings |
 | `rules/studio.md` | speed, stops and checks |
 | `docs/` | what the kit is, how it is built, decisions, present state |
-| `tests/check.mjs` | tells whether the parts fit together |
-| [INSTALL.md](INSTALL.md), [MCP.md](MCP.md) | guide, connections to programs |
-| [CREDITS.md](CREDITS.md), `library/SOURCES.md` | whose work it is |
+| `tests/` | `check.mjs` tells whether the parts fit together, `private.mjs` whether something personal is in them |
+| [INSTALL.md](INSTALL.md) | what is installed, updates, the guard, removing |
+| [MCP.md](MCP.md) | connections to programs such as Blender, Godot and Krita, and to web services. All optional |
+| [CLAUDE.md](CLAUDE.md) | rules for changing the kit itself |
+| [CREDITS.md](CREDITS.md), [library/SOURCES.md](library/SOURCES.md) | whose work it is |
 
-## How good is it?
+## Help
 
-State of 31 December 2026. Each agent of the core and the game department had one or two short questions, once, on 26 December.
-
-- All of them passed, `defender`, added on the same day, included.
-- 15 agents of the core were compared with plain Claude: 5 were better (`architect`, `lawyer`, `market-strategist`, `naming-strategist`, `research-practice`), 10 equal, mostly at two to four times the cost. The game department was not compared.
-- The 22 web agents were examined on 30 and 31 December 2026, and all passed: nine built a part of a real site, thirteen had one question of a few minutes. Not tried yet: a real phone, a real payment account, a real language model.
-- The 23 academic agents had one question of a few minutes each on 31 December 2026, and all passed. So did the 20 mobile agents, in the browser and with tests; their trial app then ran on one real Android phone and one iPhone, in the test app Expo Go and not as a build of its own. The 20 desktop agents passed too, two of them on the second round, on one Windows 11 computer only: no macOS, no Linux, and the installer was built but never run.
-- So small, clear jobs are better done by the lead alone. Agents are for long work, special programs, and a second pair of eyes.
+Something is broken or unclear, or a skill in the library is yours and you want it changed or taken out: [open an issue](https://github.com/erenisci/agent-kit/issues). A security hole: [report it in private](.github/SECURITY.md). One person looks after this kit, so please open an issue before you write a pull request.
 
 ## Whose work
 
-The agents are our own texts, written after reading the large open collections. Of the 335 skills 313 are unchanged copies and 22 were changed by us. Each folder belongs to its author and keeps its licence; the few without a licence file are named by the check and in `library/SOURCES.md`.
+The agents are our own texts, written after reading the large open collections: [CREDITS.md](CREDITS.md). Of the 335 skills 313 are unchanged copies, four of them without some of their files. 21 were changed or put together by us from the texts of others, and one is our own. Each folder belongs to its author and keeps its licence. Five have no licence file: their authors state MIT, and [library/NOTICES.md](library/NOTICES.md) names them.
 
 **Licence.** Our own texts and programs are [MIT](LICENSE). The skills in `library/skills` are **not** covered by it: they keep the licences of their authors, some of them GPL or CC BY-SA, and some pictures, logos and code files have a licence of their own. Read [library/NOTICES.md](library/NOTICES.md) before you take something from there into a product.
 

@@ -1,17 +1,35 @@
-# Private: notes of jobs, exam results, everything about one person or one computer
-work/
-tests/core/
-docs/private/
-.claude/
-*.local.*
-rules/me.md
-rules/git-identity.md
+# Private: notes of jobs, exam results, everything about one person or one computer.
+# The slash at the start means: only here, never a folder of the same name inside a skill of the library.
+/work/
+/tests/core/
+/docs/private/
+/.claude/
+/rules/me.md
+/rules/git-identity.md
+private-words.txt
+*.local.json
+*.local.md
 
-# Never
-.env*
+# Keys
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.pem
+*.p12
+*.pfx
+
+# Left over by programs and systems
 *.bak
 *.log
+*.tmp
 node_modules/
 __pycache__/
+*.pyc
+.venv/
+.vscode/
+.idea/
 .DS_Store
 Thumbs.db
+desktop.ini

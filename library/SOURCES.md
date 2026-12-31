@@ -337,7 +337,7 @@ Condensed and brought up to date by us on 26 December 2026, for the whole world 
 - `anthropics--open-source-licences`: anthropics/claude-for-legal, `ip-legal/skills/oss-review`, commit 4a6c651889c97cc9140580363c73e0eb17379c2b
 - `anthropics--launch-legal-check`: anthropics/claude-for-legal, `product-legal/skills/launch-review`, same commit
 
-Texts of agents, turned into skills on 29 December 2026 for the web studio (both MIT, no entry in `sources.json`):
+Texts of agents, turned into skills on 29 December 2026 for the web department (all MIT, no entry in `sources.json`):
 
 - `msitarzewski--payments-billing`: msitarzewski/agency-agents, `engineering/engineering-payments-billing-engineer.md`, commit fd23acfd643df79c208da537d94a2ba7afc1fe6a
 - `msitarzewski--realtime`: msitarzewski/agency-agents, `engineering/engineering-realtime-collaboration-engineer.md`, commit fd23acfd643df79c208da537d94a2ba7afc1fe6a
@@ -349,7 +349,7 @@ Skills of WordPress are GPL-2.0-or-later: their folders keep that licence. The s
 
 `astrolicious--astro` says "license: MIT" in the skill itself, its repository has no licence file.
 
-Desktop studio, 29 December 2026. The program of Microsoft that the `microsoft--winapp-*` skills use sends anonymous usage data unless `WINAPP_CLI_TELEMETRY_OPTOUT=1` is set: the agents set it. `daveebbelaar--windows-design` names other skills of its collection (`design-system`, `layout-grid`, `ux-design`) that were not taken.
+Desktop department, 29 December 2026. The program of Microsoft that the `microsoft--winapp-*` skills use sends anonymous usage data unless `WINAPP_CLI_TELEMETRY_OPTOUT=1` is set: the agents set it. `daveebbelaar--windows-design` names other skills of its collection (`design-system`, `layout-grid`, `ux-design`) that were not taken.
 
 Put together from two files on 29 December 2026 (CC BY 4.0, no entry in `sources.json`):
 
