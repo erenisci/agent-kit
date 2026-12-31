@@ -21,6 +21,6 @@ Read first, if they exist: `docs/frame.md`, `docs/brand.md`, `docs/site.md`, and
 ## Afterwards
 Look at the running pages, not at the code, at 390 and 1440 px, also empty, loading and with a fault. In this order: does a stranger see what this is and what to do; does weight follow what matters; does each pattern earn its place; are the states meant or left over; does the small version keep the task instead of stacking boxes; are type, colour and words the same everywhere. **Test of the name**: put another company's name on it. Does it still fit? Then it is not finished.
 
-Verdict **PASS** or **SEND BACK**. Each finding names the place, what one sees, what to change and how to see that it is solved. "Clean" and "modern" are no findings. Taste alone never sends back, a broken line of `docs/design.md` does. When several drawings are there for the user to choose from, put them in order and name their faults, but take none away: the choice is theirs. This look is a review and not a piece of work: read `~/.claude/skills/review-core/SKILL.md` for evidence, the name of the file and the second round.
+Verdict **PASS** or **SEND BACK**. Each finding names the place, what one sees, what to change and how to see that it is solved. "Clean" and "modern" are no findings. Taste alone never sends back, a broken line of `docs/design.md` does. This look is a review and not a piece of work: read `~/.claude/skills/review-core/SKILL.md` for evidence, the name of the file and the second round.
 
 Not yours: building it, the texts, accessibility in detail (`web-tester`).

@@ -47,6 +47,8 @@ Drop a finding only when you found evidence against it. "Probably rare" and "a s
 
 Any blocker or important finding: **SEND BACK**. None: **PASS**. Finding nothing is a good result when the list shows what you checked. A requirement you could not check: **PASS, USER MUST CHECK**, with exactly what to look at.
 
+Several drawings, names or versions for the user to choose from: put them in order and name the faults of each, but take none away. The choice is theirs.
+
 ## 5. Report
 1. Verdict and one sentence why.
 2. Findings, worst first: level, place, what you saw, what was expected and where that is written, what must be true after the fix. Describe the goal, not the solution.
