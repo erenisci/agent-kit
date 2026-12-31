@@ -16,12 +16,14 @@ Each one is optional. An agent works without it, but then with code instead of t
 
 They belong to one project, not to all: every connection costs context in every session. `connect.mjs` adds them with a fixed version, usage data switched off where there is a switch, and reading only where the service offers it.
 
+In PowerShell or a Unix shell (the old Command Prompt does not know `$HOME`):
+
 ```
 cd <project>
-node ~/.claude/agent-kit/connect.mjs list                      # all, for whom, what they need
-node ~/.claude/agent-kit/connect.mjs show supabase <reference>  # only prints the command
-node ~/.claude/agent-kit/connect.mjs add shadcn                # connects this project
-node ~/.claude/agent-kit/connect.mjs remove shadcn
+node "$HOME/.claude/agent-kit/connect.mjs" list                      # all, for whom, what they need
+node "$HOME/.claude/agent-kit/connect.mjs" show supabase <reference>  # only prints the command
+node "$HOME/.claude/agent-kit/connect.mjs" add shadcn                # connects this project
+node "$HOME/.claude/agent-kit/connect.mjs" remove shadcn
 ```
 
 Then open Claude Code again. A service with an account: type `/mcp` and sign in, in your own browser.
@@ -58,7 +60,7 @@ Programs on Windows need no connection: `desktop-tester` presses and looks with 
 
 ## Opening programs and checking
 
-`node ~/.claude/agent-kit/program.mjs open krita` (or `blender`) opens the program when nobody is at the computer and waits until its connection answers. `close` closes it only if the script opened it, and never by force. Windows only.
+`node "$HOME/.claude/agent-kit/program.mjs" open krita` (or `blender`) opens the program when nobody is at the computer and waits until its connection answers. `close` closes it only if the script opened it, and never by force. Windows only.
 
 Check with `claude mcp list`. Web scanner of `security`: ZAP 2.17.1, the cross-platform zip from https://www.zaproxy.org/download/ unpacked into `~/Tools`. Needs Java 17 or newer.
 

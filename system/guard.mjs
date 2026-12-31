@@ -118,7 +118,7 @@ async function main([command = "help", value]) {
     const result = checkStaged(root, saved || "public");
     if (!result.found.length) return 0;
     report(result, saved || "public");
-    console.error('Take it out. If it is meant to stand there: node ~/.claude/agent-kit/guard.mjs allow "<word>" or allow "file:<path>"');
+    console.error('Take it out. If it is meant to stand there: node "$HOME/.claude/agent-kit/guard.mjs" allow "<word>" or allow "file:<path>"');
     return 1;
   }
   if (command === "allow") {

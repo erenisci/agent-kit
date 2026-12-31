@@ -68,7 +68,7 @@ Ajanlar birbirini ve sohbeti görmez, her birine işi beyin yazar. Bir ajan önc
 
 ## Ekip
 
-**122 ajan, 38 rafta 335 hazır skill, 5 kendi skill'imiz.** Skill, bir işin nasıl iyi yapılacağını ajana anlatan metindir; raf, bir alana uyan skill'lerin listesidir.
+**122 ajan, 38 rafta 335 hazır skill, bize ait 5 skill.** Skill, bir işin nasıl iyi yapılacağını ajana anlatan metindir; raf, bir alana uyan skill'lerin listesidir.
 
 ```
 SEN  (fikir, evet, hayır)
@@ -256,7 +256,7 @@ Her ajan ne işe yarar:
 | `desktop-platform-engineer` | kurulum, Windows, macOS ve Linux derlemeleri |
 | `desktop-developer` | programın kendisi, Tauri veya Electron ile |
 | `desktop-frontend` | pencerenin içindeki büyük ekranlar |
-| `desktop-data` | dosyalar, kendi biçimlerimiz, yedek, eşitleme |
+| `desktop-data` | dosyalar, programın kendi dosya biçimi, yedek, eşitleme |
 | `desktop-backend` | gerekiyorsa sunucu |
 | `desktop-native-developer` | tepsi, genel kısayollar, cihazlar, saf Windows |
 | `desktop-payments` | lisans anahtarı, deneme süresi, Microsoft Store |

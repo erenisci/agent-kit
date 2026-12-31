@@ -9,7 +9,7 @@ node install.mjs
 node tests/check.mjs
 ```
 
-The last line must say "Nothing broken." Then close Claude Code completely, open it again, and type `/agents`. All 122 must be listed.
+It must say "Nothing broken."; a few hints below that are harmless. Then close Claude Code completely, open it again in any folder and ask: "Can you start the agent game-designer?" The answer must be yes.
 
 The agents keep the documents and job notes of a project with [acta](https://github.com/erenisci/acta), a separate plugin. Without it `doc-keeper` stops, and the lead cannot open a job folder with `/acta:job`. In Claude Code:
 
@@ -51,15 +51,15 @@ Open a terminal in the folder of the project, type `claude`, and tell your idea.
 
 ## Guard for your projects
 
-A small program that looks at every commit before it is made and stops it when a key, a password file, one of your private words or a folder of your computer is in it. In the folder of a project:
+A small program that looks at every commit before it is made and stops it when a key, a password file, one of your private words or a folder of your computer is in it. In the folder of a project, in PowerShell or a Unix shell (the old Command Prompt does not know `$HOME`):
 
 ```
-node ~/.claude/agent-kit/guard.mjs check          all files as they are now
-node ~/.claude/agent-kit/guard.mjs history        everything ever committed: it goes along when you push
-node ~/.claude/agent-kit/guard.mjs add public     anybody may see the project
-node ~/.claude/agent-kit/guard.mjs add private    only you see it: looks for keys only
-node ~/.claude/agent-kit/guard.mjs allow "Name"   may stand in this project, also file:<path>
-node ~/.claude/agent-kit/guard.mjs remove
+node "$HOME/.claude/agent-kit/guard.mjs" check          all files as they are now
+node "$HOME/.claude/agent-kit/guard.mjs" history        everything ever committed: it goes along when you push
+node "$HOME/.claude/agent-kit/guard.mjs" add public     anybody may see the project
+node "$HOME/.claude/agent-kit/guard.mjs" add private    only you see it: looks for keys only
+node "$HOME/.claude/agent-kit/guard.mjs" allow "Name"   may stand in this project, also file:<path>
+node "$HOME/.claude/agent-kit/guard.mjs" remove
 ```
 
 Write your private words (name, addresses, names of secret projects), one a line, into `~/.claude/agent-kit/private-words.txt`. The guard works on this computer only: after a new clone put it in again. It cannot read pictures and does not know a word that is not in the list.
@@ -72,7 +72,7 @@ Write your private words (name, addresses, names of secret projects), one a line
 
 There is no program for it. In `~/.claude`:
 
-1. Take the guard out of each project first: `node ~/.claude/agent-kit/guard.mjs remove`. Without `agent-kit` it would stop every commit there.
+1. Take the guard out of each project first: `node "$HOME/.claude/agent-kit/guard.mjs" remove`. Without `agent-kit` it would stop every commit there.
 2. Delete our files in `agents/` (names as in the folders of `agents/` here).
 3. Delete the folders `library` and `agent-kit`, and in `skills/` the folders `research-core`, `review-core`, `work-core`, `kickoff` and `studio`. `private-words.txt` lies in `agent-kit`: keep a copy if you want it.
 4. Delete `rules/studio.md`, and `rules/me.md` if you do not need it.
