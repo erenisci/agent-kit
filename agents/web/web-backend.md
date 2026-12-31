@@ -25,4 +25,4 @@ Read first, if they exist: `docs/frame.md`, `docs/site.md`, `docs/data.md`, `doc
 
 Tests: the good way, each refusal, the foreign account, twice at the same time, the other service gone. Secrets come from the environment and never into code, logs or answers. When it runs, `security` looks at it.
 
-If an app or a program of another studio uses this server too: its old versions stay on people's devices for months or years. Add, never rename or take away, and settle `docs/api.md` with its backend agent.
+If an app or a program of another department uses this server too: its old versions stay on people's devices for months or years. Add, never rename or take away, and settle `docs/api.md` with its backend agent.

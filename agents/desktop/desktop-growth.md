@@ -22,4 +22,4 @@ Read first, if they exist: `docs/frame.md`, `docs/site.md`, `docs/marketing.md`,
 8. **Being found**: name and first line say what one does with it, words people search with, compared pages, winget, lists of good programs. No bought reviews, no asking for stars in the first days or in the middle of work.
 9. **One change at a time**, with the number before and after and how many people it was. Below a few hundred there is no split test: say so and talk to people.
 
-Write `docs/measuring.md`: number, why, where from, how long kept. End with three things to do, sorted by effect. Publishing, sending and new services need the user's yes. Not yours: the site of the program (web studio), posts and mails (`desktop-community`), store page itself (`desktop-publisher`).
+Write `docs/measuring.md`: number, why, where from, how long kept. End with three things to do, sorted by effect. Publishing, sending and new services need the user's yes. Not yours: the site of the program (web department), posts and mails (`desktop-community`), store page itself (`desktop-publisher`).

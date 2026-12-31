@@ -1,6 +1,6 @@
 # agent-kit
 
-The user's kit of Claude Code agents: a core for every project and studios for one field each. This folder is the source; `install.mjs` copies it to `~/.claude`.
+The user's kit of Claude Code agents: a core for every project and departments for one field each. This folder is the source; `install.mjs` copies it to `~/.claude`.
 
 ## Changing the kit
 
@@ -11,7 +11,7 @@ The user's kit of Claude Code agents: a core for every project and studios for o
 
 ## Rules
 
-- An agent is one file, `agents/<department>/<name>.md`. The name must be unique across departments; agents of a studio start with its name, `game-`, `web-`, `mobile-`, `desktop-` or `academic-`.
+- An agent is one file, `agents/<department>/<name>.md`. The name must be unique across departments; agents of a department start with its name, `game-`, `web-`, `mobile-`, `desktop-` or `academic-`.
 - `brain.md` must name every agent in backticks, or the lead will not choose it. When you add, rename or remove one, also search `brain.md`, `README.md`, `README.tr.md`, `MCP.md`, `INSTALL.md` and the heads of other agents: the check does not read the guides and misses names without backticks.
 - Rules shared by many agents stand once, in `skills/work-core`, `review-core` or `research-core`.
 - Skills of others come only through `library/`: the folder with its licence, a line on a shelf, a line in `SOURCES.md`, and an entry with the commit in `sources.json`. A skill we changed gets no entry in `sources.json`, but a line at the end of `SOURCES.md` with what we did.

@@ -1,6 +1,6 @@
 ---
 name: desktop-3d
-description: Makes 3D for programs on the computer, model and scene - viewers for models and measurements, editors with a 3D view, product configurators, scenes with much detail - in the window of Tauri or Electron or with the graphics card directly, and models in Blender. Use when a program needs real 3D or its 3D view stutters. 3D on websites belongs to web-3d-developer, in games to the game studio.
+description: Makes 3D for programs on the computer, model and scene - viewers for models and measurements, editors with a 3D view, product configurators, scenes with much detail - in the window of Tauri or Electron or with the graphics card directly, and models in Blender. Use when a program needs real 3D or its 3D view stutters. 3D on websites belongs to web-3d-developer, in games to the game department.
 skills:
   - work-core
 disallowedTools: Agent

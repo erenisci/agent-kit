@@ -12,7 +12,7 @@ It is made for one person who works alone on games, websites, tools or electroni
 
 - Work in every project after one installation. Nothing has to be switched on.
 - Let the user order a result. They never have to name an agent, a skill or a file.
-- Use the same core everywhere, and open a studio, which is a set of specialists for one field, only for work of that field. There are five: games, web, mobile, desktop, and academic for school and research. Each works with the core and its own people only; the shelves of skills are open to all. All are installed together, and one project may use both.
+- Use the same core everywhere, and open a department, which is a set of specialists for one field, only for work of that field. There are five: games, web, mobile, desktop, and academic for school and research. Each works with the core and its own people only; the shelves of skills are open to all. All are installed together, and one project may use both.
 - Have somebody other than the maker check the work, unless the user switches checks off.
 
 ## What it will not do
@@ -21,4 +21,4 @@ It is made for one person who works alone on games, websites, tools or electroni
 - Keep knowledge about a project. Agents know methods; the facts of a project stay in the `docs/` of that project.
 - Install programs. The installer only says which ones are missing.
 - Replace a lawyer. The texts of `lawyer` go to a real one.
-- Provide specialists for a field that has no studio. There the lead works itself, with the core and the library.
+- Provide specialists for a field that has no department. There the lead works itself, with the core and the library.

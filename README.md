@@ -37,7 +37,7 @@ YOU  (idea, yes, no)
     │   ├── Quality    reviewer, debugger, security, defender
     │   └── Care       doc-keeper, github-manager, translator, upgrader
     │
-    ├── GAME STUDIO, only for games (20)
+    ├── GAME, only for games (20)
     │   ├── Design     game-designer, game-level-designer, game-balance-designer, game-storyteller
     │   ├── Art        game-art-director, game-artist-2d, game-modeler-3d, game-animator,
     │   │              game-technical-artist, game-ui-designer
@@ -46,7 +46,7 @@ YOU  (idea, yes, no)
     │   ├── Quality    game-tester, game-performance
     │   └── Release    game-publisher, game-community, game-trailer
     │
-    ├── WEB STUDIO, for sites and web apps (22)
+    ├── WEB, for sites and web apps (22)
     │   ├── Design     web-art-director, web-ux-designer, web-ui-designer, web-writer,
     │   │              web-artist-2d, web-motion
     │   ├── 3D         web-artist-3d, web-3d-developer
@@ -55,7 +55,7 @@ YOU  (idea, yes, no)
     │   ├── Quality    web-tester, web-performance
     │   └── Release    web-publisher, web-seo, web-growth, web-community, web-video
     │
-    ├── MOBILE STUDIO, for iPhone and Android apps (20)
+    ├── MOBILE, for iPhone and Android apps (20)
     │   ├── Design     mobile-art-director, mobile-ux-designer, mobile-ui-designer, mobile-writer,
     │   │              mobile-artist-2d, mobile-motion, mobile-3d
     │   ├── Code       mobile-platform-engineer, mobile-developer, mobile-data, mobile-backend,
@@ -63,7 +63,7 @@ YOU  (idea, yes, no)
     │   ├── Quality    mobile-tester, mobile-performance
     │   └── Release    mobile-publisher, mobile-growth, mobile-community, mobile-video
     │
-    ├── DESKTOP STUDIO, for programs on Windows, macOS and Linux (20)
+    ├── DESKTOP, for programs on Windows, macOS and Linux (20)
     │   ├── Design     desktop-art-director, desktop-ux-designer, desktop-ui-designer, desktop-writer,
     │   │              desktop-artist-2d, desktop-3d
     │   ├── Code       desktop-platform-engineer, desktop-developer, desktop-frontend, desktop-data,
@@ -103,7 +103,7 @@ YOU  (idea, yes, no)
 | `translator` | translation by meaning |
 | `upgrader` | versions of projects, skills, programs and models |
 
-### Game studio
+### Game
 
 | Agent | For |
 | - | - |
@@ -128,7 +128,7 @@ YOU  (idea, yes, no)
 | `game-community` | posts and players |
 | `game-trailer` | films of the game |
 
-### Web studio
+### Web
 
 | Agent | For |
 | - | - |
@@ -155,7 +155,7 @@ YOU  (idea, yes, no)
 | `web-community` | blog, newsletter, posts |
 | `web-video` | films of the site |
 
-### Mobile studio
+### Mobile
 
 | Agent | For |
 | - | - |
@@ -180,7 +180,7 @@ YOU  (idea, yes, no)
 | `mobile-community` | reviews, posts, test group |
 | `mobile-video` | films of the app |
 
-### Desktop studio
+### Desktop
 
 | Agent | For |
 | - | - |
@@ -235,11 +235,11 @@ For courses, homework, papers and theses. Made for universities in Türkiye firs
 | `academic-journal-publisher` | choice of journal, answers to reviewers |
 | `academic-examiner` | checks like a strict lecturer, repairs nothing |
 
-One product, one studio: each works with the core and its own people only.
+One product, one department: each works with the core and its own people only.
 
-All studios are installed together, and one project may use several: a game that needs a site gets the web studio for the site. The lead opens only the agents a job needs, and builds a small site itself.
+All departments are installed together, and one project may use several: a game that needs a site gets the web department for the site. The lead opens only the agents a job needs, and builds a small site itself.
 
-Without a studio for a field, electronics for example, the lead works itself, with the core and the shelves.
+Without a department for a field, electronics for example, the lead works itself, with the core and the shelves.
 
 ## How a job runs
 
@@ -273,11 +273,12 @@ Agents do not see each other or your conversation. The lead gives each one a bri
 
 ## How good is it?
 
-State of 26 December 2026. Each agent of the core and the game studio had one or two short questions, once.
+State of 26 December 2026. Each agent of the core and the game department had one or two short questions, once.
 
 - All of them passed, `defender`, added on the same day, included.
-- 15 agents of the core were compared with plain Claude: 5 were better (`architect`, `lawyer`, `market-strategist`, `naming-strategist`, `research-practice`), 10 equal, mostly at two to four times the cost. The game studio was not compared.
-- The web, mobile and desktop studios, written on 29 December 2026, and the academic agents of 30 December 2026 have not been examined yet.
+- 15 agents of the core were compared with plain Claude: 5 were better (`architect`, `lawyer`, `market-strategist`, `naming-strategist`, `research-practice`), 10 equal, mostly at two to four times the cost. The game department was not compared.
+- The 22 web agents were examined on 30 and 31 December 2026, and all passed: nine built a part of a real site, thirteen had one question of a few minutes. Not tried yet: a real phone, a real payment account, a real language model.
+- The academic, mobile and desktop agents have not been examined yet.
 - So small, clear jobs are better done by the lead alone. Agents are for long work, special programs, and a second pair of eyes.
 
 ## Whose work

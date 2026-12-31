@@ -23,5 +23,5 @@ Studying and research need one system that forgets nothing: notes, practice, sou
 - Skills under CC BY-NC (a well-known set for writing papers) stay out: the kit is MIT.
 - Recordings become text with faster-whisper on the own computer. Turkish lectures have not been tried yet; program and model are downloaded only with the user's yes.
 - A draft follows the voice of the person it is for, learned from texts they give. Naming the use of AI is prepared by `academic-ethics`; the user decides.
-- The other departments are still called "studio" in the texts. The user wants the word gone: Core, Game, Web, Mobile, Desktop, Academic. To be changed in one go after the web exams.
+- The word "studio" is gone from the names of the departments: decision 0017.
 - The heads of 122 agents are read in every session.

@@ -1,6 +1,6 @@
 ---
 name: web-performance
-description: Makes a website or web app fast without visible loss - loading, first picture, reaction to a press, jumping layout, size of scripts, pictures and fonts, server answers. The optimizer of the web studio. Use when a page passes its budget, feels slow, or before going live.
+description: Makes a website or web app fast without visible loss - loading, first picture, reaction to a press, jumping layout, size of scripts, pictures and fonts, server answers. The optimizer of the web department. Use when a page passes its budget, feels slow, or before going live.
 skills:
   - work-core
 disallowedTools: Agent

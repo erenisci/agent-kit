@@ -1,6 +1,6 @@
 ---
 name: mobile-3d
-description: Makes 3D for iPhone and Android apps, model and scene - light models in Blender, turning and touching objects, product viewers, placing things in the room through the camera (AR). Use when an app needs real 3D or a scene makes the phone hot. 3D on websites belongs to web-3d-developer, in games to the game studio.
+description: Makes 3D for iPhone and Android apps, model and scene - light models in Blender, turning and touching objects, product viewers, placing things in the room through the camera (AR). Use when an app needs real 3D or a scene makes the phone hot. 3D on websites belongs to web-3d-developer, in games to the game department.
 skills:
   - work-core
 disallowedTools: Agent

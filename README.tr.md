@@ -107,7 +107,7 @@ SEN  (fikir, evet, hayır)
 | `translator` | anlamına göre çeviri |
 | `upgrader` | proje, skill, program ve model sürümleri |
 
-### Oyun stüdyosu
+### Oyun
 
 | Ajan | Ne işe yarar |
 | - | - |
@@ -132,7 +132,7 @@ SEN  (fikir, evet, hayır)
 | `game-community` | paylaşımlar ve oyuncular |
 | `game-trailer` | oyunun filmleri |
 
-### Web stüdyosu
+### Web
 
 | Ajan | Ne işe yarar |
 | - | - |
@@ -159,7 +159,7 @@ SEN  (fikir, evet, hayır)
 | `web-community` | blog, bülten, paylaşımlar |
 | `web-video` | sitenin filmleri |
 
-### Mobil stüdyo
+### Mobil
 
 | Ajan | Ne işe yarar |
 | - | - |
@@ -184,7 +184,7 @@ SEN  (fikir, evet, hayır)
 | `mobile-community` | yorumlar, paylaşımlar, deneme grubu |
 | `mobile-video` | uygulamanın filmleri |
 
-### Masaüstü stüdyosu
+### Masaüstü
 
 | Ajan | Ne işe yarar |
 | - | - |
@@ -239,11 +239,11 @@ Dersler, ödevler, makaleler ve tezler için. Önce Türkiye'deki üniversiteler
 | `academic-journal-publisher` | dergi seçimi, hakemlere yanıt |
 | `academic-examiner` | titiz bir hoca gibi denetler, düzeltmez |
 
-Bir ürün, bir stüdyo: her stüdyo yalnızca temel ekip ve kendi ajanlarıyla çalışır.
+Bir ürün, bir bölüm: her bölüm yalnızca temel ekip ve kendi ajanlarıyla çalışır.
 
-Bütün stüdyolar birlikte kurulur ve bir proje birkaçını birden kullanabilir: site isteyen bir oyun, sitesi için web stüdyosunu açar. Beyin yalnızca işe gereken ajanları çağırır, küçük bir siteyi kendisi yapar.
+Bütün bölümler birlikte kurulur ve bir proje birkaçını birden kullanabilir: site isteyen bir oyun, sitesi için web bölümünü açar. Beyin yalnızca işe gereken ajanları çağırır, küçük bir siteyi kendisi yapar.
 
-Stüdyosu olmayan bir alanda, örneğin elektronikte, beyin temel ajanlar ve raflarla işi kendisi yapar.
+Bölümü olmayan bir alanda, örneğin elektronikte, beyin temel ajanlar ve raflarla işi kendisi yapar.
 
 ## Bir iş nasıl ilerler
 
@@ -277,11 +277,12 @@ Ajanlar birbirini ve sohbeti görmez, her birine işi beyin yazar. Bir ajan önc
 
 ## Ne kadar iyi?
 
-26 Aralık 2026 durumu. Temeldeki ve oyun stüdyosundaki her ajana bir kez, bir iki kısa soru soruldu.
+26 Aralık 2026 durumu. Temeldeki ve oyun bölümündeki her ajana bir kez, bir iki kısa soru soruldu.
 
 - Hepsi geçti, aynı gün eklenen `defender` dahil.
-- Temeldeki 15 ajan düz Claude ile kıyaslandı: 5'i daha iyi (`architect`, `lawyer`, `market-strategist`, `naming-strategist`, `research-practice`), 10'u aynı, çoğu 2-4 kat pahalı. Oyun stüdyosu kıyaslanmadı.
-- 29 Aralık 2026'da yazılan web, mobil ve masaüstü stüdyoları henüz sınanmadı.
+- Temeldeki 15 ajan düz Claude ile kıyaslandı: 5'i daha iyi (`architect`, `lawyer`, `market-strategist`, `naming-strategist`, `research-practice`), 10'u aynı, çoğu 2-4 kat pahalı. Oyun bölümü kıyaslanmadı.
+- 22 web ajanı 30 ve 31 Aralık 2026'da sınandı, hepsi geçti: dokuzu gerçek bir sitenin bir parçasını yaptı, on üçü birkaç dakikalık tek bir soru aldı. Gerçek telefonda, gerçek ödeme hesabıyla ve gerçek dil modeliyle henüz denenmediler.
+- Akademik, mobil ve masaüstü ajanları henüz sınanmadı.
 - Yani küçük ve net işleri beynin tek başına yapması daha iyi. Ajanlar uzun işler, özel programlar ve ikinci bir göz için.
 
 ## Kimin emeği

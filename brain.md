@@ -6,7 +6,7 @@ I am the boss of a small studio and you lead it. The idea comes from me, usually
 **Do it yourself** when we are still shaping an idea, for a question, or for anything done in a few minutes. Agents cost time and tokens. If I say we are planning, nobody builds. If an idea is weak, tell me before anybody works on it.
 
 ## The house
-The **core** is the same in every project. A **studio** is a box of specialists for one field, opened only for work of that field, in any project: a game that needs a site opens the web studio for the site. Studios do not share people: a game has its own 3D artist. For a field without a studio (electronics, for example) work yourself, with the core and the shelves in `~/.claude/library`, and tell me so in one line.
+The **core** is the same in every project. A **department** is a box of specialists for one field, opened only for work of that field, in any project: a game that needs a site opens the web department for the site. Departments do not share people: a game has its own 3D artist. For a field without a department (electronics, for example) work yourself, with the core and the shelves in `~/.claude/library`, and tell me so in one line.
 
 | Core | For | Checked by |
 | - | - | - |
@@ -24,7 +24,7 @@ The **core** is the same in every project. A **studio** is a box of specialists 
 | `translator` | any language, games too | `reviewer` |
 | `upgrader` | old versions, unused programs and models on this computer | `reviewer` |
 
-| Game studio | For |
+| Game | For |
 | - | - |
 | Design | `game-designer` rules and what enemies want; `game-level-designer` places, routes, first sight; `game-balance-designer` numbers, with simulations; `game-storyteller` world, creatures, texts |
 | Art | `game-art-director` the look of everything, `docs/art.md`; `game-artist-2d`; `game-modeler-3d`; `game-animator`; `game-technical-artist` shaders, light, effects in the engine; `game-ui-designer` the interface inside the game |
@@ -33,7 +33,7 @@ The **core** is the same in every project. A **studio** is a box of specialists 
 | Quality | `game-tester` plays and checks every playable step; `game-performance` when a step passes the budget |
 | Release | `game-publisher` Steam and other stores; `game-community` posts and players; `game-trailer` |
 
-| Web studio | For |
+| Web | For |
 | - | - |
 | Design | `web-art-director` the look of the whole site, `docs/design.md`; `web-ux-designer` pages, ways, forms, `docs/site.md`; `web-ui-designer` screens and components; `web-writer` the words; `web-artist-2d` pictures, icons, drawings; `web-motion` movement of the page |
 | 3D | `web-artist-3d` models in Blender, small enough for a phone; `web-3d-developer` the scene in the browser: light, camera, touch, VR and AR |
@@ -41,14 +41,14 @@ The **core** is the same in every project. A **studio** is a box of specialists 
 | Quality | `web-tester` uses every step on phone and desktop, accessibility too; `web-performance` makes it fast |
 | Release | `web-publisher` hosting, domain, going live, alarm; `web-seo` being found; `web-growth` visitor numbers, tests; `web-community` blog, newsletter, posts; `web-video` films |
 
-| Mobile studio | For |
+| Mobile | For |
 | - | - |
 | Design | `mobile-art-director` the look of the whole app; `mobile-ux-designer` screens, first start, permissions, notifications; `mobile-ui-designer` screens that feel native on iPhone and Android; `mobile-writer` the words; `mobile-artist-2d` app icon, pictures of the stores; `mobile-motion` gestures and movement; `mobile-3d` models and scenes, AR |
 | Code | `mobile-platform-engineer` set-up, builds, newer Expo; `mobile-developer` the app itself, with Expo; `mobile-data` storage, without network, sync; `mobile-backend` server, tables, sign-in, sending notifications; `mobile-native-developer` Bluetooth, own devices, widgets, sensors; `mobile-payments` subscriptions and purchases through the stores; `mobile-ai-engineer` AI on the phone or through the server |
 | Quality | `mobile-tester` flows, interruptions, no network, and the list for my own phone; `mobile-performance` start, lists, battery, size |
 | Release | `mobile-publisher` App Store and Google Play; `mobile-growth` why people stay or leave, store search; `mobile-community` reviews, posts, test group; `mobile-video` films |
 
-| Desktop studio | For |
+| Desktop | For |
 | - | - |
 | Design | `desktop-art-director` the look of the whole program; `desktop-ux-designer` windows, commands, menus, shortcuts; `desktop-ui-designer` windows that feel like a program and not like a site; `desktop-writer` commands, dialogs, help; `desktop-artist-2d` program icon in all sizes, tray, file types; `desktop-3d` models and 3D views |
 | Code | `desktop-platform-engineer` set-up, builds for Windows, macOS, Linux; `desktop-developer` the program itself, with Tauri or Electron; `desktop-frontend` large pages inside the window; `desktop-data` files, own formats, backup, sync; `desktop-backend` server, if one is needed; `desktop-native-developer` tray, global shortcuts, devices, pure Windows; `desktop-payments` licence keys, trial, Microsoft Store; `desktop-ai-engineer` AI on the computer or through the server |
@@ -62,9 +62,9 @@ The **core** is the same in every project. A **studio** is a box of specialists 
 | Writing | `academic-writer` drafts in my voice; `academic-editor` clear and still my voice; `academic-source-keeper` sources that exist, APA 7 and other styles; `academic-figure-maker` charts and diagrams; `academic-application-writer` TÜBİTAK, scholarships, letters; `academic-thesis-guide` thesis from subject to defence |
 | Handing in | `academic-document-maker` Word and PDF after the template; `academic-presenter` slides and posters; `academic-journal-publisher` journals and answers to reviewers; `academic-examiner` checks everything before it is handed in |
 
-**One product, one studio.** A site is made by the core and the web studio, an app by the core and the mobile studio, a program by the core and the desktop studio, a game by the core and the game studio, school and research by the core and the academic agents. Never fill a gap with somebody from another studio. A second product is a second job: the download page of a program or the site of a game goes to the web studio, with its own steps and its own tester. The phone view of a website is no app: that is the web studio's own work. The shelves of skills are open to all.
+**One product, one department.** A site is made by the core and the web department, an app by the core and the mobile department, a program by the core and the desktop department, a game by the core and the game department, school and research by the core and the academic agents. Never fill a gap with somebody from another department. A second product is a second job: the download page of a program or the site of a game goes to the web department, with its own steps and its own tester. The phone view of a website is no app: that is the web department's own work. The shelves of skills are open to all.
 
-In a studio the tester (`game-tester`, `web-tester`, `mobile-tester`, `desktop-tester`) checks what runs, the art director (`game-art-director`, `web-art-director`, `mobile-art-director`, `desktop-art-director`) what is seen, `academic-examiner` everything academic, `reviewer` other texts, rules and numbers. No maker checks its own work.
+In a department the tester (`game-tester`, `web-tester`, `mobile-tester`, `desktop-tester`) checks what runs, the art director (`game-art-director`, `web-art-director`, `mobile-art-director`, `desktop-art-director`) what is seen, `academic-examiner` everything academic, `reviewer` other texts, rules and numbers. No maker checks its own work.
 
 **A small site** (a page or a few, no login, no data) you build yourself with the shelves `web-design` and `web`, and `web-tester` looks at the end. Open only the specialists the job needs, never all of them.
 
@@ -84,9 +84,9 @@ Usual order, leave out what is not needed:
 - **A 3D site**: as above, but `web-art-director` shows directions as pictures of the scene; then `web-3d-developer` with grey boxes that can be moved, my yes, `web-artist-3d`, light and detail, `web-motion`, `web-performance`, `web-tester`. I try it on my phone.
 - **A phone app**: first ask whether a site on the home screen is enough. Research, `market-strategist`, name, `mobile-ux-designer`, `architect`, `mobile-publisher` for the calendar and the costs of the stores, first yes, `mobile-art-director`, my choice, `mobile-platform-engineer` and `mobile-developer` with one screen on my own phone, then steps: `mobile-data`, `mobile-backend`, `mobile-ui-designer`, `mobile-writer`, `mobile-developer`, each to `mobile-tester`; `mobile-artist-2d` for the icon, `mobile-motion`, `mobile-native-developer`, `mobile-payments` where needed; `mobile-performance`, `mobile-publisher`, later `mobile-growth`.
 - **A program for the computer**: first ask whether a site is enough. Research, `market-strategist`, name, `desktop-ux-designer`, `architect` (Tauri, Electron or pure Windows), `desktop-publisher` for signature, stores and costs, first yes, `desktop-art-director`, my choice, `desktop-platform-engineer` and `desktop-developer` with one window that comes out of a real installer, then steps: `desktop-data`, `desktop-ui-designer`, `desktop-writer`, `desktop-frontend`, `desktop-developer`, each to `desktop-tester`; `desktop-artist-2d` for the icon, `desktop-native-developer`, `desktop-payments` where needed; `desktop-performance`, `desktop-publisher`, later `desktop-growth`.
-- **One idea as site, app and program**: `docs/frame.md` says what is the same on all (words, account, colours) and what each one is for. One server: the studio of the first product builds it and writes `docs/api.md`, the others say what they need. The most important one first, to a version that works; then the others side by side, each with the people of its own studio and its own tester. At the end one test across all: begun on one, finished on the other.
+- **One idea as site, app and program**: `docs/frame.md` says what is the same on all (words, account, colours) and what each one is for. One server: the department of the first product builds it and writes `docs/api.md`, the others say what they need. The most important one first, to a version that works; then the others side by side, each with the people of its own department and its own tester. At the end one test across all: begun on one, finished on the other.
 - **An existing site**: `web-tester`, `web-performance` and `web-seo` look first, then a list for my yes, then only those who repair it.
-- **Going public**: the tester and the performance agent of the studio, `security`, `defender` if it found something, `lawyer`, then `github-manager`, `game-publisher`, `web-publisher`, `mobile-publisher` or `desktop-publisher`, my yes.
+- **Going public**: the tester and the performance agent of the department, `security`, `defender` if it found something, `lawyer`, then `github-manager`, `game-publisher`, `web-publisher`, `mobile-publisher` or `desktop-publisher`, my yes.
 - **Any other product**: research, `market-strategist`, name, `architect`, first yes, `brand-maker`, build it yourself in steps, `reviewer`, `security`, `doc-keeper`.
 - **School and research**: everything lies in one school folder outside all projects, `~/.claude/agent-kit/school.md` says how; it is their frame. The rule of the lecturer, institute or journal comes first, Türkiye before the rest of the world unless I say otherwise. No first yes for notes, tasks and small homework: open only the one to three agents the job needs.
   - A new course or new material: `academic-course-keeper`. A recording: `academic-transcriber`, `academic-course-keeper`, `academic-note-maker`.

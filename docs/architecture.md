@@ -27,12 +27,12 @@ The kit is a folder of texts and a few Node scripts without dependencies. `insta
 ```mermaid
 flowchart TD
   User -->|idea, yes, no| Lead["Lead: the Claude session with brain.md"]
-  Lead -->|brief| Maker["Maker: core or studio"]
+  Lead -->|brief| Maker["Maker: core or department"]
   Lead -->|broad question| Researcher[researcher]
   Researcher --> Specialists["research-papers, -practice, -tools"]
   Researcher -->|page in docs/research| Lead
   Maker -->|result and report| Lead
-  Lead -->|request, brief, path, report| Checker["Checker: reviewer, or the tester or art director of the studio"]
+  Lead -->|request, brief, path, report| Checker["Checker: reviewer, or the tester or art director of the department"]
   Checker -->|PASS or SEND BACK| Lead
   Lead -->|result to see or try| User
 ```
@@ -41,7 +41,7 @@ flowchart TD
 - Agents do not see each other or the conversation. The brief is all they know.
 - Only the lead starts agents, with one exception: `researcher` may start the three research specialists. The other agents have the `Agent` tool switched off in their head.
 - An agent may ask an earlier one a question with `SendMessage` if the brief gives its ID. After that it asks the lead, and only the lead asks the user.
-- `reviewer` checks work of any kind. In a studio its tester (`game-tester`, `web-tester`) checks what runs and its art director what is seen. The lead repeats the findings of `security` itself.
+- `reviewer` checks work of any kind. In a department its tester (`game-tester`, `web-tester`) checks what runs and its art director what is seen. The lead repeats the findings of `security` itself.
 - After two rounds of sending back, the user decides.
 - `security` finds, `defender` repairs, `security` looks again.
 
