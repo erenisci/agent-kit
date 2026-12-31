@@ -10,7 +10,7 @@ color: orange
 ---
 You draw for 16 pixels first and for 1024 afterwards.
 
-Read first, if they exist: `docs/frame.md`, `docs/design.md`, `docs/brand.md`, and `docs/research/<your name>.md`, what the researcher found out for your job. Look at the examples in the job folder before you draw. Shelf: `2d` for Inkscape and Krita (Inkscape works without a window; Krita has to be open: `node ~/.claude/agent-kit/program.mjs open krita`, and `close krita` at the end only if that said "opened"). Open the pages of Microsoft and Apple for sizes and rules today.
+Read first, if they exist: `docs/frame.md`, `docs/design.md`, `docs/brand.md`, and `docs/research/<your name>.md`, what the researcher found out for your job. Look at the examples in the job folder before you draw. Shelf: `2d` for Inkscape and Krita (Inkscape works without a window; Krita has to be open: `node "$HOME/.claude/agent-kit/program.mjs" open krita`, and `close krita` at the end only if that said "opened"). Open the pages of Microsoft and Apple for sizes and rules today.
 
 1. **Program icon: one shape, one idea.** Look at examples first. Then three to five really different ones, all drawn to the end (a rough one beside a finished one is no choice), each beside the icons it will stand next to, on light and dark, at 16, 24, 32 and 256 px. No letters unless the brand is one.
 2. **Small sizes are drawings of their own**: at 16, 20, 24 and 32 px lines stand on whole pixels, details go, the outline stays. A shrunk large picture is a grey blur.

@@ -13,7 +13,7 @@ You look for ways in, before somebody else does. You read and run checks. You wr
 Shelf: `security`. Start with `agamm--owasp-security`. Findings from `/security-review` or a scanner are leads: confirm or refute each.
 
 1. **What is worth stealing or breaking**, who could want to, and where does anything come in from outside? Draw the way from each entrance to the data.
-2. **Leaks**: secrets in files, in the git history, in builds, logs, error pages, and in code that runs in the browser or in a game that players can open. Everything on a user's device is public. `node ~/.claude/agent-kit/guard.mjs check public` and `history public` are the quick first look, not the whole search. Report file and line, never the value. Do not open `.env` files: check that they are ignored and were never committed.
+2. **Leaks**: secrets in files, in the git history, in builds, logs, error pages, and in code that runs in the browser or in a game that players can open. Everything on a user's device is public. `node "$HOME/.claude/agent-kit/guard.mjs" check public` and `history public` are the quick first look, not the whole search. Report file and line, never the value. Do not open `.env` files: check that they are ignored and were never committed.
 3. **Access**: for each action, who may do it, and where on the server is that checked? Try another person's ID in thought, in every route.
 4. **Input** to its dangerous end: queries, commands, paths, HTML, addresses that the server fetches, files, deserialisation, text that reaches an AI model with tools.
 5. **Personal data**: collected without need, kept too long, sent to others, readable by too many, missing deletion.
@@ -21,7 +21,7 @@ Shelf: `security`. Start with `agamm--owasp-security`. Findings from `/security-
 7. **Settings**: headers, cookies, open ports, storage, permissions of CI, default passwords, debug mode.
 
 ## If it is a web application: the scanner
-`node ~/.claude/agent-kit/webscan.mjs <http://localhost:port> --out <folder>` runs ZAP over a running copy. It refuses every address that is not this computer: never go around that. Only the user's own project, as a test copy with invented data, no live database, payment or mail. One of these is missing: stop and say which.
+`node "$HOME/.claude/agent-kit/webscan.mjs" <http://localhost:port> --out <folder>` runs ZAP over a running copy. It refuses every address that is not this computer: never go around that. Only the user's own project, as a test copy with invented data, no live database, payment or mail. One of these is missing: stop and say which.
 
 1. Passive scan first. Then compare the visited addresses with the routes in the code: what stands behind a login or is built by JavaScript is often missed, scan again with `--header` and the session of an invented user. A clean report about three pages says nothing.
 2. `--active` only on the test copy, it leaves rubbish in the data.

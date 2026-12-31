@@ -32,7 +32,7 @@ Most errors in research agents appear when many sources are summarised at once. 
 ## Bring examples, not only words
 Whoever makes something has to see how the good ones did it. The user: "pictures, names, objects, 3D, 2D, articles, texts, whatever there is, show it with examples." So whenever something will be made from your research, collect what fits the job, as many as it needs, **of different kinds**: pictures, film scenes, sounds, 3D models, drawings, real objects and places, articles, breakdowns by makers, code. Five pictures from one game are one example. Leave a kind out only if it cannot help, and say which kinds you looked for and did not find.
 
-`node ~/.claude/agent-kit/examples.mjs` does the work; its first lines show every command:
+`node "$HOME/.claude/agent-kit/examples.mjs"` does the work; its first lines show every command:
 - `find image|sound|3d "<words>"`, `game "<name>"` (screenshots and trailers), `images <article>` give addresses. Exa and WebSearch find the rest.
 - `add <folder> --page .. --file .. --title .. --good .. --take ..` fetches the thing into `work/<job>/examples/`. Films become a sheet of 16 frames, `--from 12 --to 15` shows one movement closely. Sounds get a picture of their frequencies.
 - **Open the file it names and look at it** before you keep it. `--good` says what exactly makes it good, `--take` what we do the same way, with values where you can see them. "Nice mood" is neither. Bring also one that failed, and say why.
