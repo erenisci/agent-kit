@@ -56,6 +56,13 @@ Call of 2026: https://tubitak.gov.tr/sites/default/files/2026-10/2209-A_2026_Yil
 
 For 1001, 1002 and 3501: `alterlab--tubitak-proposal`. For BİDEB after graduation: `alterlab--tubitak-bideb`.
 
+## Research in schools of the Ministry of Education
+Read on 31 December 2026: Araştırma Uygulama İzinleri Yönergesi, 26 June 2025, https://mevzuat.meb.gov.tr/dosyalar/2275.pdf, forms in https://mevzuat.meb.gov.tr/dosyalar/2275_ek.zip. It repealed the circular 2024/41 (article 20), which many pages of universities still name.
+- Before the first questionnaire: certificate of an ethics committee, then the permit of the ministry through https://arastirmaizinleri.meb.gov.tr, then written consent of the parent **and** of the pupil. The word of the headmaster is no permit.
+- The researcher chooses the kind of school, the provincial directorate names the school (article 14). One province: at most 15 days (article 12).
+- Within two years after the permit ends the result is uploaded, or no new application is accepted (article 16).
+- The directive names theses, articles and projects "and the like", not the homework of a course: the provincial directorate decides. Students over 18 are the easier way; an ethics committee may still be needed.
+
 ## Recording a lecture
 No national rule for lectures was found. A voice is personal data (KVKK, law 6698). Universities that have a form ask for the consent of the lecturer and of the others in the room, and allow the recording for one's own study only, not for sharing. So: ask first whether permission exists, keep recording and transcript on the own computer, do not share them, leave out what other students said about themselves.
 
