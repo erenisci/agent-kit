@@ -284,3 +284,9 @@ State of 31 December 2026. Each agent of the core and the game department had on
 ## Whose work
 
 The agents are our own texts, written after reading the large open collections. Of the 335 skills 313 are unchanged copies and 22 were changed by us. Each folder belongs to its author and keeps its licence; the few without a licence file are named by the check and in `library/SOURCES.md`.
+
+**Licence.** Our own texts and programs are [MIT](LICENSE). The skills in `library/skills` are **not** covered by it: they keep the licences of their authors, some of them GPL or CC BY-SA, and some pictures, logos and code files have a licence of their own. Read [library/NOTICES.md](library/NOTICES.md) before you take something from there into a product.
+
+**Use it fairly.** The academic agents make drafts and help you study: follow the rules of your school on AI, and name the help where they ask for it. Record and transcribe people only with their permission. The web scan refuses every address except your own computer: use it only on your own software.
+
+Not affiliated with, sponsored or endorsed by Anthropic. Claude and Claude Code are trademarks of Anthropic. All other names and logos belong to their owners.

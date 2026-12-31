@@ -372,3 +372,5 @@ Changed or our own, 30 December 2026, for the academic department (no entry in `
 - `agent-kit--turkiye-academic-rules`: our own, from the national regulation, the call of TÜBİTAK 2209-A and guides of universities. Sources stand in it.
 
 The folders `alterlab--...` carry a NOTICE: many of them go back to K-Dense-AI/scientific-agent-skills (MIT). The four skills of that collection under CC BY-NC (deep-research, paper-writer, paper-reviewer, research-pipeline) were not taken: this kit is MIT.
+
+The 1,432 logos in `kaankiziltug--logo-design` probably come from gilbarbara/logos (CC0): most file names are the same, the skill itself does not say. `vincentwei1021--video-shotcraft` is kept without the ten Mixkit sounds of its template, which may not be passed on, and without two sponsor pictures (`without` in `sources.json`).

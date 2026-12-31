@@ -962,7 +962,21 @@
   "repo": "Vincentwei1021/video-shotcraft",
   "path": ".",
   "commit": "ab34074c46f78e9bce3ea8455203d5c684f136eb",
-  "kitCommit": "ab34074c46f78e9bce3ea8455203d5c684f136eb"
+  "kitCommit": "ab34074c46f78e9bce3ea8455203d5c684f136eb",
+  "without": [
+   "template/public/audio/click-camera.mp3",
+   "template/public/audio/impact-cine.mp3",
+   "template/public/audio/pop.mp3",
+   "template/public/audio/riser-cine.mp3",
+   "template/public/audio/sparkle.mp3",
+   "template/public/audio/swoosh-quick.mp3",
+   "template/public/audio/transition-snap.mp3",
+   "template/public/audio/transition-soft.mp3",
+   "template/public/audio/whoosh-big.mp3",
+   "template/public/audio/whoosh-fast.mp3",
+   "assets/readme/sponsors/aws.svg",
+   "assets/wechat-sponsor.jpg"
+  ]
  },
  "vinyxsoftware--steam-release": {
   "repo": "Vinyxsoftware/steam-release-skill",

@@ -288,3 +288,9 @@ Ajanlar birbirini ve sohbeti görmez, her birine işi beyin yazar. Bir ajan önc
 ## Kimin emeği
 
 Ajan metinleri bizim, büyük açık koleksiyonlar okunduktan sonra yazıldı. 335 skill'in 313'ü olduğu gibi alındı, 22'sini biz değiştirdik. Her klasör yazarına ait ve lisansını taşır. Lisans dosyası olmayan birkaçını kontrol ve `library/SOURCES.md` adıyla söyler.
+
+**Lisans.** Kendi metinlerimiz ve programlarımız [MIT](LICENSE). `library/skills` içindeki skill'ler bunun **dışında**: yazarlarının lisansını taşırlar, bazıları GPL veya CC BY-SA'dır, bazı resim, logo ve kod dosyalarının da ayrı lisansı vardır. Oradan bir ürüne bir şey almadan önce [library/NOTICES.md](library/NOTICES.md) dosyasını oku.
+
+**Dürüst kullan.** Akademik ajanlar taslak hazırlar ve çalışmana yardım eder: okulunun yapay zekâ kurallarına uy, istenen yerde bu yardımı belirt. İnsanları yalnızca izinleriyle kaydet ve yazıya dök. Web taraması kendi bilgisayarın dışındaki her adresi reddeder: yalnızca kendi yazılımında kullan.
+
+Anthropic ile bağlantılı değildir, onun desteği veya onayı yoktur. Claude ve Claude Code, Anthropic'in ticari markalarıdır. Diğer bütün adlar ve logolar sahiplerine aittir.

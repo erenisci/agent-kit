@@ -20,5 +20,8 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-The folders in library/skills belong to their authors and keep the licence
-that lies in each folder or is named in library/SOURCES.md.
+This licence covers only the texts and programs written for this kit. It does
+not cover library/skills: everything there belongs to its authors and keeps
+their licences, among them Apache-2.0, GPL-2.0-or-later, GPL-3.0-or-later,
+CC BY-SA 4.0 and CC BY 4.0. Some folders hold files with a licence of their
+own. See library/NOTICES.md and library/SOURCES.md.

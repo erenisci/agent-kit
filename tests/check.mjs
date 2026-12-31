@@ -9,7 +9,7 @@ const files = Object.fromEntries(d(at('agents'), { recursive: true }).filter(f =
 const agents = Object.keys(files)
 const ownSkills = d(at('skills')).filter(f => e(at('skills', f, 'SKILL.md')))
 const lib = d(at('library/skills')).filter(f => statSync(at('library/skills', f)).isDirectory())
-const shelves = d(at('library')).filter(f => f.endsWith('.md') && f !== 'SOURCES.md').map(f => f.slice(0, -3))
+const shelves = d(at('library')).filter(f => f.endsWith('.md') && !['SOURCES.md', 'NOTICES.md'].includes(f)).map(f => f.slice(0, -3))
 const text = {}
 for (const a of agents) text['agents/' + a + '.md'] = r(files[a], 'utf8')
 for (const s of ownSkills) text['skills/' + s + '/SKILL.md'] = r(at('skills', s, 'SKILL.md'), 'utf8')
@@ -49,11 +49,12 @@ for (const s of shelves)
     if (!lib.includes(n)) bad.push(`shelf ${s}: ${n} does not exist`)
   }
 const sources = r(at('library/SOURCES.md'), 'utf8')
+for (const f of ['NOTICES.md', 'licenses/MIT.txt', 'licenses/GPL-2.0.txt', 'licenses/ST-SLA0044.txt']) if (!e(at('library', f))) bad.push(`library/${f}: missing, the copied skills may not be passed on without it`)
 for (const n of lib) {
   if (!onShelf.has(n)) hint.push(`${n}: on no shelf, nobody will find it`)
   if (!sources.includes(n)) bad.push(`${n}: no origin in SOURCES.md`)
   if (![n, ...d(at('library/skills', n)).map(f => n + '/' + f)].some(f => e(at('library/skills', f, 'SKILL.md')))) bad.push(`${n}: no SKILL.md`)
-  if (!d(at('library/skills', n)).some(f => /licen[sc]e|copying|notice/i.test(f))) hint.push(`${n}: no licence file in its folder`)
+  if (!d(at('library/skills', n)).some(f => /licen[sc]e|copying|notice/i.test(f))) (e(at('library/NOTICES.md')) && r(at('library/NOTICES.md'), 'utf8').includes(n) ? [] : hint).push(`${n}: no licence file in its folder`)
 }
 const there = join(homedir(), '.claude/agents')
 for (const a of agents) if (!e(join(there, a + '.md')) || r(join(there, a + '.md'), 'utf8') !== text['agents/' + a + '.md']) bad.push(`${a}: installed version differs, run node install.mjs`)
