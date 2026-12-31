@@ -41,7 +41,7 @@ SEN  (fikir, evet, hayır)
     │   ├── Kalite       reviewer, debugger, security, defender
     │   └── Bakım        doc-keeper, github-manager, translator, upgrader
     │
-    ├── OYUN STÜDYOSU, yalnızca oyunlarda (20)
+    ├── OYUN, yalnızca oyunlarda (20)
     │   ├── Tasarım      game-designer, game-level-designer, game-balance-designer, game-storyteller
     │   ├── Sanat        game-art-director, game-artist-2d, game-modeler-3d, game-animator,
     │   │                game-technical-artist, game-ui-designer
@@ -50,7 +50,7 @@ SEN  (fikir, evet, hayır)
     │   ├── Kalite       game-tester, game-performance
     │   └── Yayın        game-publisher, game-community, game-trailer
     │
-    ├── WEB STÜDYOSU, siteler ve web uygulamaları için (22)
+    ├── WEB, siteler ve web uygulamaları için (22)
     │   ├── Tasarım      web-art-director, web-ux-designer, web-ui-designer, web-writer,
     │   │                web-artist-2d, web-motion
     │   ├── 3D           web-artist-3d, web-3d-developer
@@ -59,7 +59,7 @@ SEN  (fikir, evet, hayır)
     │   ├── Kalite       web-tester, web-performance
     │   └── Yayın        web-publisher, web-seo, web-growth, web-community, web-video
     │
-    ├── MOBİL STÜDYO, iPhone ve Android uygulamaları için (20)
+    ├── MOBİL, iPhone ve Android uygulamaları için (20)
     │   ├── Tasarım      mobile-art-director, mobile-ux-designer, mobile-ui-designer, mobile-writer,
     │   │                mobile-artist-2d, mobile-motion, mobile-3d
     │   ├── Kod          mobile-platform-engineer, mobile-developer, mobile-data, mobile-backend,
@@ -67,7 +67,7 @@ SEN  (fikir, evet, hayır)
     │   ├── Kalite       mobile-tester, mobile-performance
     │   └── Yayın        mobile-publisher, mobile-growth, mobile-community, mobile-video
     │
-    ├── MASAÜSTÜ STÜDYOSU, Windows, macOS ve Linux programları için (20)
+    ├── MASAÜSTÜ, Windows, macOS ve Linux programları için (20)
     │   ├── Tasarım      desktop-art-director, desktop-ux-designer, desktop-ui-designer, desktop-writer,
     │   │                desktop-artist-2d, desktop-3d
     │   ├── Kod          desktop-platform-engineer, desktop-developer, desktop-frontend, desktop-data,
@@ -282,7 +282,7 @@ Ajanlar birbirini ve sohbeti görmez, her birine işi beyin yazar. Bir ajan önc
 - Hepsi geçti, aynı gün eklenen `defender` dahil.
 - Temeldeki 15 ajan düz Claude ile kıyaslandı: 5'i daha iyi (`architect`, `lawyer`, `market-strategist`, `naming-strategist`, `research-practice`), 10'u aynı, çoğu 2-4 kat pahalı. Oyun bölümü kıyaslanmadı.
 - 22 web ajanı 30 ve 31 Aralık 2026'da sınandı, hepsi geçti: dokuzu gerçek bir sitenin bir parçasını yaptı, on üçü birkaç dakikalık tek bir soru aldı. Gerçek telefonda, gerçek ödeme hesabıyla ve gerçek dil modeliyle henüz denenmediler.
-- 23 akademik ajanın her biri 31 Aralık 2026'da birkaç dakikalık tek bir soru aldı, hepsi geçti. 20 mobil ajan da öyle, tarayıcıda ve testlerle; deneme uygulamaları sonra gerçek bir Android telefonda çalıştı, iPhone'da henüz değil. 20 masaüstü ajanı da geçti, ikisi ikinci turda; yalnızca tek bir Windows 11 bilgisayarda denendiler: macOS ve Linux yok, kurulum dosyası üretildi ama çalıştırılmadı.
+- 23 akademik ajanın her biri 31 Aralık 2026'da birkaç dakikalık tek bir soru aldı, hepsi geçti. 20 mobil ajan da öyle, tarayıcıda ve testlerle; deneme uygulamaları sonra gerçek bir Android telefonda ve bir iPhone'da çalıştı, kendi kurulum dosyasıyla değil, Expo Go içinde. 20 masaüstü ajanı da geçti, ikisi ikinci turda; yalnızca tek bir Windows 11 bilgisayarda denendiler: macOS ve Linux yok, kurulum dosyası üretildi ama çalıştırılmadı.
 - Yani küçük ve net işleri beynin tek başına yapması daha iyi. Ajanlar uzun işler, özel programlar ve ikinci bir göz için.
 
 ## Kimin emeği
