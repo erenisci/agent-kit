@@ -30,7 +30,7 @@ Decisions of 25 December 2026. The files were read, not run, unless the note say
 | Java | glowienko/skills | MIT | |
 | Embedded | alexex1993/mcu-skills; full-stack-skills/firmware-skills | MIT; Apache 2.0 | |
 | Training models | huggingface/skills; Hanyuyuan6/remote-gpu-trainer | Apache 2.0; MIT | |
-| Privacy law, Turkey | efeketket/Turkish-Legal-Skills: `turkish-kvkk` | MIT | The only one of five that knew decision 2026/347. Prepares, a lawyer decides. |
+| Privacy law, Türkiye | efeketket/Turkish-Legal-Skills: `turkish-kvkk` | MIT | The only one of five that knew decision 2026/347. Prepares, a lawyer decides. |
 | Security | agamm/claude-code-owasp; trailofbits/skills: `fp-check` | MIT; CC BY-SA 4.0 | |
 | Steam | Vinyxsoftware/steam-release-skill | MIT | Sizes and waiting times matched Valve's pages on 25 December 2026. |
 | Nothing ready found | some kinds of game design, natural Turkish, training audio models | - | Research first, then write our own. |

@@ -161,7 +161,7 @@ Stars belong to the whole repository, not to the skill.
 | basitalisandhu `repo-hygiene-bundle` | Superfluous here | Overlaps with `open-sourcing`, `scaffolding-repos` and our `security`; does not read history; asks for a code of conduct everywhere |
 | basitalisandhu `release-notes-verifier` | Optional | Useful from about the third release on (our inference). Until then `releasing` is enough |
 
-**On this computer** `python3` does not exist, `python` is there. The commands in the basitalisandhu skills must start with `python`.
+**On Windows** `python3` often does not exist, only `python` (K12). The commands in the basitalisandhu skills then start with `python`.
 
 ### 4.3 Main pages to open when in doubt
 
