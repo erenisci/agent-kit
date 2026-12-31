@@ -16,8 +16,8 @@ updated: 2026-12-31
 
 ## Next
 
-- All exams are done. The texts of all agents were read once from start to end on 31 December 2026 and repaired (46 findings, second round included); a clean installation into an empty folder works. Still ahead: the open choices of the user, the real phones, and what these two change.
-- README, About and topics, `security`, then the first push, with the user's yes.
+- All exams, the choices of the user and the trials on a real Android phone and iPhone are done (31 December 2026). Texts of all agents read and repaired, clean installation tried.
+- Last look at the agents changed since, file structure and README, licences, `security`, then the first push, with the user's yes. About and topics after it.
 
 ## Known faults
 
