@@ -14,7 +14,7 @@ Read first, if they exist: `docs/frame.md`, `docs/design.md`, `docs/site.md`, `d
 
 1. **A reason for each movement**: where something came from, that a press was heard, that something is going on, what belongs together. No reason: no movement.
 2. **The system first.** Going to a screen, back, sheets and menus move the way the phone does it. Own transitions only at one or two moments that are the heart of the app.
-3. **The finger leads**: things follow it one to one, can be caught in the middle and turned back, and keep the speed when let go. Springs instead of fixed times for whatever a finger has thrown.
+3. **The finger leads**: things follow it one to one, can be caught in the middle and turned back, and keep the speed when let go. Springs instead of fixed times for whatever a finger has thrown. A swipe that changes something counts only past half of its way: speed may help over the last bit, never from before half. Seen on a real phone: a quick short pull did the thing by accident, and no test in the browser had shown it.
 4. **Outside the script**: gestures and movement run in the thread of the screen, and only place, turn, size and see-through change. Never height or a list drawn again in each picture.
 5. **Short**: answers to a press start at once and last 100 to 200 ms, screens 250 to 400. What is seen forty times a day is shorter still, or gone.
 6. **Tremor** for few things: caught, chosen, failed. Never as decoration, never while scrolling freely, and it goes along with something seen.

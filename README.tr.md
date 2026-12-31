@@ -282,7 +282,7 @@ Ajanlar birbirini ve sohbeti görmez, her birine işi beyin yazar. Bir ajan önc
 - Hepsi geçti, aynı gün eklenen `defender` dahil.
 - Temeldeki 15 ajan düz Claude ile kıyaslandı: 5'i daha iyi (`architect`, `lawyer`, `market-strategist`, `naming-strategist`, `research-practice`), 10'u aynı, çoğu 2-4 kat pahalı. Oyun bölümü kıyaslanmadı.
 - 22 web ajanı 30 ve 31 Aralık 2026'da sınandı, hepsi geçti: dokuzu gerçek bir sitenin bir parçasını yaptı, on üçü birkaç dakikalık tek bir soru aldı. Gerçek telefonda, gerçek ödeme hesabıyla ve gerçek dil modeliyle henüz denenmediler.
-- 23 akademik ajanın her biri 31 Aralık 2026'da birkaç dakikalık tek bir soru aldı, hepsi geçti. 20 mobil ajan da öyle, ama yalnızca tarayıcıda ve testlerle, gerçek telefonda değil. 20 masaüstü ajanı da geçti, ikisi ikinci turda; yalnızca tek bir Windows 11 bilgisayarda denendiler: macOS ve Linux yok, kurulum dosyası üretildi ama çalıştırılmadı.
+- 23 akademik ajanın her biri 31 Aralık 2026'da birkaç dakikalık tek bir soru aldı, hepsi geçti. 20 mobil ajan da öyle, tarayıcıda ve testlerle; deneme uygulamaları sonra gerçek bir Android telefonda çalıştı, iPhone'da henüz değil. 20 masaüstü ajanı da geçti, ikisi ikinci turda; yalnızca tek bir Windows 11 bilgisayarda denendiler: macOS ve Linux yok, kurulum dosyası üretildi ama çalıştırılmadı.
 - Yani küçük ve net işleri beynin tek başına yapması daha iyi. Ajanlar uzun işler, özel programlar ve ikinci bir göz için.
 
 ## Kimin emeği

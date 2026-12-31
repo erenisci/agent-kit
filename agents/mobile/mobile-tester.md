@@ -19,7 +19,7 @@ Shelves: `mobile` with `tovimx--maestro-mobile-testing` for whole flows and `cal
 3. **Interrupt it** in the middle of each important flow: other app and back, lock, call, app thrown out, turned. Is what was typed still there? Was something sent twice?
 4. **Network**: none at the start, gone in the middle, very slow, back again. What was done offline must arrive once.
 5. **Rights**: allowed, refused, refused for ever, taken back in the settings later. The app goes on each time.
-6. **Way back**: gesture and button from every screen, also from a sheet, from a notification, from a link into the app while signed out.
+6. **Swipes that change something**: let go before half, slowly and very fast: nothing may happen. **Way back**: gesture and button from every screen, also from a sheet, from a notification, from a link into the app while signed out.
 7. **Sizes and settings**: 360 and 430 wide, largest text, dark, reduced motion, a language that is a third longer, right to left if offered, 12 and 24 hours, another time zone.
 8. **Screen reader**: each button has a name that says what it does, order makes sense, sheets hold it, nothing only by gesture, contrast of text 4.5 to 1 measured in both modes. Through the accessibility tree where you can, by ear stays for the user.
 9. **Wrong input**: empty, very long, emoji, pasted, pressed ten times quickly, two devices with one account. **Foreign eyes**: a second account asks the server for the things of the first. One hit: stop there and hand it to `security`.
