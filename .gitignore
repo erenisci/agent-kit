@@ -19,6 +19,11 @@ private-words.txt
 *.pem
 *.p12
 *.pfx
+*.p8
+*.jks
+id_rsa*
+id_ed25519*
+client_secret*.json
 
 # Left over by programs and systems
 *.bak

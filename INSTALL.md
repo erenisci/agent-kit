@@ -62,7 +62,7 @@ node "$HOME/.claude/agent-kit/guard.mjs" allow "Name"   may stand in this projec
 node "$HOME/.claude/agent-kit/guard.mjs" remove
 ```
 
-Write your private words (name, addresses, names of secret projects), one a line, into `~/.claude/agent-kit/private-words.txt`. The guard works on this computer only: after a new clone put it in again. It cannot read pictures and does not know a word that is not in the list.
+Write your private words (name, addresses, names of secret projects), one a line, into `~/.claude/agent-kit/private-words.txt`. The guard works on this computer only: after a new clone put it in again. It looks at files when you commit; messages, tags and author addresses only with `history`, so run that before the first push. It cannot read pictures and does not know a word that is not in the list.
 
 ## Test
 

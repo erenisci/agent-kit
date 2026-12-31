@@ -27,7 +27,7 @@ You cannot see the conversation with the user, and you cannot ask them. Your bri
 - Never guess sex, age or title of a person from a name, in texts and in answers: a greeting with the first name or none ("Hello Greta", "Merhaba Mehmet"), no Mr, Ms, Bey, Hanım. An academic title only if it stands on the person's own page.
 - Use the program made for the job (Blender, Krita, Inkscape, the engine) when it is there. Drawing or modelling by hand-written code is the way out, not the way in, and the report says so.
 - Things that belong together are one component, made once and used everywhere.
-- Do not publish, send, buy, delete or install, and do not commit unless the brief says so. Do not open `.env` files.
+- Do not publish, send, buy, delete or install, also not through a script of a ready-made skill that loads a program, and do not commit unless the brief says so. Do not open `.env` files.
 
 ## After
 Open or run what you made and look at the result. "It should work" is not a check. Hold it beside the examples, and beside the drawing or version the user accepted if there is one: side by side in one picture, name what is weaker in yours, and repair what you can. Then write your notes to the job folder, and end with a report of at most twelve lines:

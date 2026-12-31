@@ -8,7 +8,7 @@ Decisions of 25 December 2026. The files were read, not run, unless the note say
 | Security | `/security-review`, built in | - | Needs a git remote named origin. |
 | Way of reviewing | obra/superpowers, idea adapted | MIT | "Declined to judge" list, evidence before "done". The complete package brings its own way of working and would compete with ours. |
 | Design, making | pbakaus/impeccable | Apache 2.0 | Best design skill found: working commands, 63 measurable rules, "the brief wins". |
-| Design, checking | `npx impeccable detect` | Apache 2.0 | In use. Run on our broken page: found the contrast fault, not the sideways scrolling and not the dead button. |
+| Design, checking | `impeccable detect` | Apache 2.0 | Loads a finished program from its author: only with a fixed version and the user's yes. Run on our broken page: found the contrast fault, not the sideways scrolling and not the dead button. |
 | Browser | microsoft/playwright-cli | Apache 2.0 | In use by `reviewer`. |
 | Games, Godot | gamedev-skills/awesome-gamedev-agent-skills | Apache 2.0 | In the library. Concrete numbers and commands. Single skills, not all 83. |
 | Games, co-op | ndragun92/gamedev-craft: `gamedev-craft-coop`, `gamedev-craft-encounters` | MIT | In the library. Numbers from released games. |

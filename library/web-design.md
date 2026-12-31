@@ -4,7 +4,7 @@ Open `skills/<name>/SKILL.md` next to this file. Paths inside a skill start at i
 
 | Name | What for | Tokens |
 | - | - | - |
-| pbakaus--impeccable | Use to design, redesign, critique, audit, polish or animate a frontend: websites, landing pages, dashboards, app UI, components, native iOS/Android screens, or a design system (DESIGN.md). | 1941 |
+| pbakaus--impeccable | Use to design, redesign, critique, audit, polish or animate a frontend: websites, landing pages, dashboards, app UI, components, native iOS/Android screens, or a design system (DESIGN.md). Its `scripts/impeccable` loads a finished program from the internet at the first start: only with the user's yes, without it read the texts in `reference/`. | 1941 |
 | axoineo--apple-style-web | Design and build premium, white-first marketing websites in the style of apple.com and KelperZone — quiet canvases, huge tight headlines, one accent colour, frosted-glass navigation,... | 2646 |
 | greensock--gsap-core | Official GSAP skill for the core API — gsap.to(), from(), fromTo(), easing, duration, stagger, defaults, gsap.matchMedia() (responsive, prefers-reduced-motion). | 3669 |
 | greensock--gsap-scrolltrigger | Official GSAP skill for ScrollTrigger — scroll-linked animations, pinning, scrub, triggers. | 4574 |

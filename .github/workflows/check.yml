@@ -20,3 +20,4 @@ jobs:
           persist-credentials: false
       - run: node install.mjs
       - run: node tests/check.mjs
+      - run: node tests/guard.mjs
