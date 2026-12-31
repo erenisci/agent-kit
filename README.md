@@ -278,7 +278,7 @@ State of 26 December 2026. Each agent of the core and the game department had on
 - All of them passed, `defender`, added on the same day, included.
 - 15 agents of the core were compared with plain Claude: 5 were better (`architect`, `lawyer`, `market-strategist`, `naming-strategist`, `research-practice`), 10 equal, mostly at two to four times the cost. The game department was not compared.
 - The 22 web agents were examined on 30 and 31 December 2026, and all passed: nine built a part of a real site, thirteen had one question of a few minutes. Not tried yet: a real phone, a real payment account, a real language model.
-- The 23 academic agents had one question of a few minutes each on 31 December 2026, and all passed. The mobile and desktop agents have not been examined yet.
+- The 23 academic agents had one question of a few minutes each on 31 December 2026, and all passed. So did the 20 mobile agents, but only in the browser and with tests, not on a real phone. The desktop agents have not been examined yet.
 - So small, clear jobs are better done by the lead alone. Agents are for long work, special programs, and a second pair of eyes.
 
 ## Whose work

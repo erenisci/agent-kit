@@ -16,7 +16,8 @@ updated: 2026-12-31
 
 ## Next
 
-- Exams, in this order: mobile, desktop. One short question each, with a trap in it. The user hears about gaps before each next department.
+- Mobile: 20 of 20 examined on 31 December 2026, all passed, in the browser and with tests only.
+- Exams: desktop is running. Then one check of the whole kit, small details too, and repairs, and last the real phones (user, 31 December 2026). One short question each, with a trap in it. The user hears about gaps before each next department.
 - README, About and topics, `security`, then the first push, with the user's yes.
 
 ## Known faults
