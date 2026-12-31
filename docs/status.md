@@ -16,7 +16,7 @@ updated: 2026-12-31
 
 ## Next
 
-- All exams are done. Now the open choices of the user, the real phones, and last one check of the whole kit with repairs, small details too (31 December 2026).
+- All exams are done. The texts of all agents were read once from start to end on 31 December 2026 and repaired (46 findings, second round included); a clean installation into an empty folder works. Still ahead: the open choices of the user, the real phones, and what these two change.
 - README, About and topics, `security`, then the first push, with the user's yes.
 
 ## Known faults
