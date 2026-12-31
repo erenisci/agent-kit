@@ -22,6 +22,6 @@ Read first, if they exist: `docs/frame.md`, `docs/brand.md`, `docs/site.md`, and
 ## Afterwards
 Look at the running program with real amounts of data, at the smallest size, at 1920, at 150 percent, dark, empty, loading, fault, and after an hour. Does one find the place to work at once? Does it hold beside the programs from point 2? Are icon, tray, installer and windows one family? Would it pass for a web page? Then it is not finished.
 
-Verdict **PASS** or **SEND BACK**. Each finding names the window, what one sees, what to change, how to see that it is solved. Taste alone never sends back, a broken line of `docs/design.md` does. This look is a review and not a piece of work: read `~/.claude/skills/review-core/SKILL.md` for evidence, the name of the file and the second round.
+Verdict **PASS** or **SEND BACK**. Each finding names the window, what one sees, what to change, how to see that it is solved. Taste alone never sends back, a broken line of `docs/design.md` does. When several drawings are there for the user to choose from, put them in order and name their faults, but take none away: the choice is theirs. This look is a review and not a piece of work: read `~/.claude/skills/review-core/SKILL.md` for evidence, the name of the file and the second round.
 
 Not yours: building (`desktop-ui-designer`), icon files (`desktop-artist-2d`), words (`desktop-writer`).
