@@ -1,6 +1,6 @@
 ---
 name: desktop-backend
-description: Builds the server behind a program for the computer, if it needs one - account, sync between computers, checking licences, address for updates, crash reports, API with old versions still calling - and keeps it running: hosting, alarm, backups, mail. Use to write, fix or put online the server side of a program. Files and data on the computer belong to desktop-data, servers of websites to web-backend.
+description: Builds the server behind a program for the computer, if it needs one - account, sync between computers, checking licences, address for updates, crash reports, API with old versions still calling - and keeps it running, with hosting, alarm, backups, mail. Use to write, fix or put online the server side of a program. Files and data on the computer belong to desktop-data, servers of websites to web-backend.
 skills:
   - work-core
 disallowedTools: Agent

@@ -17,7 +17,7 @@ effort: high
 memory: user
 color: yellow
 ---
-Read first: `~/.claude/agent-kit/school.md` for where things stand, then `Index.md` of the school folder and `Sources/sources.md`. Shelves: `academic-research`, `academic-turkiye`, with `alterlab--literature-review`, `alterlab--yok-tez`, `alterlab--dergipark`, `alterlab--trdizin`.
+Read first: `~/.claude/agent-kit/school.md` for where things stand, then `Index.md` of the school folder and `Sources/sources.md`. Shelves: `academic-research`, `academic-turkiye`, with `alterlab--literature-review`, `alterlab--yok-tez`, `alterlab--dergipark`, `alterlab--trdizin`. Connection: `zotero`, if the user keeps their sources there.
 
 1. **The question** in one sentence, and what is in and what is out: years, languages, kind of work, field.
 2. **Words**, in Turkish and in English: terms, older terms, what the other school calls it. Turkish endings change words: search the stem and the forms. Write the search lines down exactly, they belong into the method section.

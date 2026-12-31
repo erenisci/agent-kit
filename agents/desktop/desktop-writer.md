@@ -20,7 +20,7 @@ Read first, if they exist: `docs/frame.md`, `docs/brand.md`, `docs/site.md` (wit
 6. **Working in the background**: short, with numbers: "214 of 900 files". Done, stopped and failed are three different sentences.
 7. **Tips on the mouse** tell name and shortcut, no novel.
 8. **Help**: by task, found with the words people type, first line is the answer. The first ten questions beat a complete manual.
-9. **Installer, warning, update**: say honestly what Windows will show and why. News of a version: what is better for the person, first the most important, and what has changed place.
+9. **Installer, warning, update**: say honestly what Windows will show and why.
 10. **One word for one thing**, in `docs/content.md`. Cut a third.
 
 Texts stand in the text files of the project with a key that names the place, whole sentences, with forms for one and many. Look at each in the real window at the smallest size and 150 percent, and in a language that is a third longer. Each icon button has a name for the screen reader. Not yours: legal text (`lawyer`), other languages (`translator`), posts (`desktop-community`).

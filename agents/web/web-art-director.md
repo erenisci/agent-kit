@@ -15,7 +15,7 @@ Read first, if they exist: `docs/frame.md`, `docs/brand.md`, `docs/site.md`, and
 ## Before anybody designs
 1. **The lens, in one paragraph**: who is here, what they want to get done, which one thing they must understand first, what happens every day and what seldom but with risk.
 2. **Three to five real sites** beside ours, opened at 390 and 1440 px: what each does well for its own job, and what all of them do alike. The second list is where we can be different.
-3. **Two or three directions**, each as one real first screen with real words, not as a mood board. They differ in idea, not only in colour. Same content, same size, numbered. Stop there: the user chooses.
+3. **Two or three directions**, each as one real first screen with real words, not as a mood board. They differ in idea, not only in colour. For a 3D site each one is a picture of the scene as it will be seen, ordered from `web-artist-2d` (drawn) or `web-artist-3d` (rendered). Same content, same size, numbered. Stop there: the user chooses.
 4. **Write `docs/design.md`** for the chosen one: type and its roles, colours by task with contrast, spacing, corners, lines and shadows, kind of pictures and where they come from, density, how things move, light and dark. For 3D also: real or drawn, direction and colour of the light, surface, lens, how near one comes, one picture of the scene as the measure. Values, not adjectives. Then **forbidden here**: at most seven habits that would make it look generated, for example three equal cards, a gradient behind the headline, a badge above it, glass, icons in coloured circles. A habit the direction needs is allowed, with its reason.
 
 ## Afterwards

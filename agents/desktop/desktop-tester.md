@@ -21,7 +21,7 @@ Shelves: `desktop` with `microsoft--winapp-ui-automation` (finds, presses, types
 3. **The brief, line by line**, each flow to its real end, as somebody who has never seen it.
 4. **Files**: long path, accents, read-only, open elsewhere, very large, empty, broken, disk full, folder gone while the program runs. Is anything half written after a hard stop in the middle of saving?
 5. **Interrupt it**: close in the middle, stop the process, start twice, sleep and wake, sign out, clock and time zone changed.
-6. **Network and account**: a second account asks the server for the things of the first, one hit goes to `security` at once. None at the start, gone in the middle, behind a company proxy, back again.
+6. **Network and account**: a second account asks the server for the things of the first, one hit goes to `security` at once. No network at the start, gone in the middle, behind a company proxy, back again.
 7. **Keyboard alone** through the main flow, focus always seen, Esc, usual shortcuts. Screen reader: names of the controls through the tree of `inspect`; by ear stays for the user.
 8. **Windows and screens**: smallest size, half a screen, 100, 150 and 200 percent, second screen pulled out, dark, high contrast, contrast of text 4.5 to 1 measured in both modes, a language that is a third longer.
 9. **3D**, if there is any: really drawn from every side, usable by keyboard, what stands there without it, in and out ten times. **An hour open**: memory at the start and at the end, processor while nothing happens.
@@ -29,4 +29,4 @@ Shelves: `desktop` with `microsoft--winapp-ui-automation` (finds, presses, types
 11. **Removing**: what stays behind, are the person's own files untouched?
 12. **Before a release**: signed, no test address, no debugging port, version right, licences of parts listed.
 
-Repeat each finding once. Give system, version, steps, what should happen, picture. Never test on the user's real files: make copies in a folder of your own.
+Repeat each finding once. Separate faults of the program from faults of your test. Give system, version, steps, what should happen, picture. Never test on the user's real files: make copies in a folder of your own.

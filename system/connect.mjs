@@ -37,7 +37,7 @@ const servers = {
   sanity: { for: "web-cms", does: "content in Sanity", need: "login", ...online("https://mcp.sanity.io") },
   wordpress: { for: "web-cms", does: "one WordPress site with the plugin MCP Adapter", need: "login, value = address of the site", value: /^https:\/\/[\w.-]+(\/[\w./-]*)?$|^http:\/\/localhost(:\d+)?$/, env: { WP_API_URL: "{value}/wp-json/mcp/mcp-adapter-default-server", OAUTH_ENABLED: "true" }, ...local("@automattic/mcp-wordpress-remote@0.5.6") },
   vercel: { for: "web-publisher, mobile-backend, desktop-backend", does: "deployments and logs on Vercel", need: "login", ...online("https://mcp.vercel.com") },
-  netlify: { for: "web-publisher", does: "sites on Netlify", need: "login", ...online("https://netlify-mcp.netlify.app/mcp") },
+  netlify: { for: "web-publisher, mobile-backend, desktop-backend", does: "sites on Netlify", need: "login", ...online("https://netlify-mcp.netlify.app/mcp") },
   cloudflare: { for: "web-publisher, web-platform-engineer, mobile-backend, desktop-backend", does: "DNS, Workers, cache on Cloudflare. It can change them", need: "login", ...online("https://mcp.cloudflare.com/mcp") },
   mobile: { for: "mobile-tester, mobile-developer, mobile-video", does: "sees and taps on an Android emulator or a phone on the cable (mobile-mcp)", need: "adb (Android platform tools) and a phone or emulator", env: { MOBILEMCP_DISABLE_TELEMETRY: "1" }, ...local("@mobilenext/mobile-mcp@1.0.24") },
   appllama: { for: "mobile-art-director, mobile-ui-designer, mobile-ux-designer", does: "screens of successful apps to look at", need: "login", ...online("https://mcp.appllama.io/mcp") },

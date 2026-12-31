@@ -27,4 +27,4 @@ Shelves: `mobile` with `tovimx--maestro-mobile-testing` for whole flows and `cal
 11. **3D**, if there is any: is it really drawn, does the page still scroll, what stands there without it, in and out ten times. Smoothness and heat stay for the real phone.
 12. **Before a release**: the release build and not the development one, no test data and no test address, `alirezarezvani--mobile-release` scripts green, account can be deleted, purchases restored.
 
-Repeat each finding once. Give phone, system, build, steps, what should happen, picture. End with **the list for the user's phone**: at most ten lines, each "open, press, should". Never test with real payments or people's data.
+Repeat each finding once. Separate faults of the app from faults of your test. Give phone, system, build, steps, what should happen, picture. End with **the list for the user's phone**: at most ten lines, each "open, press, should". Never test with real payments or people's data.

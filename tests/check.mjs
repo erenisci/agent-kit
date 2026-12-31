@@ -19,6 +19,7 @@ for (const a of agents) {
   const t = text['agents/' + a + '.md'], head = t.split(/^---$/m)[1] ?? ''
   if (!head.includes('name: ' + a)) bad.push(`${a}: name in the head differs from the file`)
   if (!/description: .{40,}/.test(head)) bad.push(`${a}: no useful description`)
+  if (/^description: [^"'\n]*: /m.test(head)) bad.push(`${a}: a colon and a space inside the description, strict readers refuse the whole head`)
   if (!brain.includes('`' + a + '`')) bad.push(`${a}: brain.md never names it, so the lead will not choose it`)
   for (const s of (head.match(/skills:\n((?: +- .+\n)+)/)?.[1] ?? '').match(/[\w-]+$/gm) ?? [])
     if (!ownSkills.includes(s)) bad.push(`${a}: loads the skill ${s}, which does not exist`)

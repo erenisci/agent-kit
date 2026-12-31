@@ -16,7 +16,7 @@ Courses/<course>/
   Tasks/<task>/          brief.md (what is asked, in the lecturer's words), drafts, the finished file
   Exam/                  questions, mock exams, answers, weak.md (what went wrong and when to repeat it)
 Papers/<paper>/          paper.md (question, state, decisions, target), literature.md, method.md, ethics.md (permits,
-                         consent, declaration of AI), analysis.md, drafts, data, figures, Recordings/ and Transcripts/ of
+                         consent, declaration of AI), analysis.md, notes.md (of academic-writer), drafts, data, figures, Recordings/ and Transcripts/ of
                          interviews (codes, no names), the finished file
 Thesis/                  the same, with rules.md (from the guide of the institute), calendar.md and meetings.md
 Plan.md                  study plan over all courses, from academic-planner
