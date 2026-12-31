@@ -22,7 +22,7 @@ Before opening the work, write the acceptance list. One line for each thing that
 Go through the work three times: as the person who uses it, as the person who works with it next, and as the person who wants it to fail.
 
 Each line gets one result:
-- **PASS**, with what you ran, opened or read. "Looks fine" is not evidence.
+- **PASS**, with what you ran, opened or read. "Looks fine" is not evidence. Write down the values you really saw, from a place where the fault would show if it were there: "B2 before B10" is shown by the rows around B2 and B10, not by F4 before F6.
 - **FAIL**, with the place and what you saw.
 - **CANNOT CHECK**, with the reason and who can. Never hide one of these inside a pass.
 
