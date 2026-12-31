@@ -268,7 +268,7 @@ Ajanlar birbirini ve sohbeti görmez, her birine işi beyin yazar. Bir ajan önc
 | `agents/core`, `agents/game`, `agents/web`, `agents/mobile`, `agents/desktop`, `agents/academic` | her ajan bir dosya |
 | `skills/` | kendi beş skill'imiz: `kickoff`, `studio` ve ajanların ortak kuralları |
 | `library/` | başkalarının hazır skill'leri. Raf (`<alan>.md`) o alana uyanları listeler |
-| `system/` | yardımcılar: skill güncelleme, durum satırı, site taraması, Krita ve Blender'ı açma, bir projeyi bir servise bağlama |
+| `system/` | yardımcılar: skill güncelleme, durum satırı, site taraması, Krita ve Blender'ı açma, bir projeyi bir servise bağlama, bekçi, ses kaydını yazıya dökme |
 | `rules/studio.md` | hız, duraklar, denetim |
 | `docs/` | kit nedir, nasıl kurulu, kararlar, son durum |
 | `tests/check.mjs` | parçalar birbirine uyuyor mu |
@@ -277,7 +277,7 @@ Ajanlar birbirini ve sohbeti görmez, her birine işi beyin yazar. Bir ajan önc
 
 ## Ne kadar iyi?
 
-26 Aralık 2026 durumu. Temeldeki ve oyun bölümündeki her ajana bir kez, bir iki kısa soru soruldu.
+31 Aralık 2026 durumu. Temeldeki ve oyun bölümündeki her ajana 26 Aralık'ta bir kez, bir iki kısa soru soruldu.
 
 - Hepsi geçti, aynı gün eklenen `defender` dahil.
 - Temeldeki 15 ajan düz Claude ile kıyaslandı: 5'i daha iyi (`architect`, `lawyer`, `market-strategist`, `naming-strategist`, `research-practice`), 10'u aynı, çoğu 2-4 kat pahalı. Oyun bölümü kıyaslanmadı.

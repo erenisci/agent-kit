@@ -264,7 +264,7 @@ Agents do not see each other or your conversation. The lead gives each one a bri
 | `agents/core`, `agents/game`, `agents/web`, `agents/mobile`, `agents/desktop`, `agents/academic` | one file per agent |
 | `skills/` | our own five: `kickoff`, `studio`, and the shared rules of the agents |
 | `library/` | ready-made skills of others. A shelf (`<field>.md`) lists what fits a field |
-| `system/` | helpers: updates of skills, status line, web scan, opening Krita and Blender, connecting one project to a service |
+| `system/` | helpers: updates of skills, status line, web scan, opening Krita and Blender, connecting one project to a service, the guard, typing out recordings |
 | `rules/studio.md` | speed, stops and checks |
 | `docs/` | what the kit is, how it is built, decisions, present state |
 | `tests/check.mjs` | tells whether the parts fit together |
@@ -273,7 +273,7 @@ Agents do not see each other or your conversation. The lead gives each one a bri
 
 ## How good is it?
 
-State of 26 December 2026. Each agent of the core and the game department had one or two short questions, once.
+State of 31 December 2026. Each agent of the core and the game department had one or two short questions, once, on 26 December.
 
 - All of them passed, `defender`, added on the same day, included.
 - 15 agents of the core were compared with plain Claude: 5 were better (`architect`, `lawyer`, `market-strategist`, `naming-strategist`, `research-practice`), 10 equal, mostly at two to four times the cost. The game department was not compared.
