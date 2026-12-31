@@ -6,7 +6,7 @@
 
 uv run transcribe.py lecture.ogg --lang tr --terms "ten to thirty terms and names of the course" [--out text.txt]
                      [--from 600 --to 1200]   only this part, in seconds
-                     [--model large-v3]       slower, for hard places; the default is large-v3-turbo
+                     [--model large-v3-turbo] smaller and faster; the default is large-v3
                      [--no-batch]             one part after the other, with less graphics memory
 The first use of a model downloads it (turbo 1.6 GB, large-v3 3.1 GB). Nothing is uploaded.
 """
@@ -24,7 +24,7 @@ def main():
     a.add_argument("--out")
     a.add_argument("--lang", required=True)
     a.add_argument("--terms", default="")
-    a.add_argument("--model", default="large-v3-turbo")
+    a.add_argument("--model", default="large-v3")
     a.add_argument("--from", dest="start", type=float, default=0)
     a.add_argument("--to", type=float, default=0)
     a.add_argument("--no-batch", action="store_true")
