@@ -21,12 +21,12 @@ Nine groups of agents are written, installed and examined: core and eight depart
 
 On 1 January 2027 the texts of all agents were read once more, licences, guides and a clean installation were checked.
 
-Public since 1 January 2027: [github.com/erenisci/agent-kit](https://github.com/erenisci/agent-kit). No release and no version number yet. On GitHub the installation passed on Ubuntu and Windows; macOS was not tested, because GitHub had no machine free. No agent has worked on Linux or macOS yet.
+Public since 1 January 2027: [github.com/erenisci/agent-kit](https://github.com/erenisci/agent-kit). No release and no version number yet. On GitHub the installation passed on Ubuntu, Windows and macOS. No agent has worked on Linux or macOS yet.
+
+Software without a department (command line tools, libraries, algorithms, several servers, cloud) has the shelf `software` since 1 January 2027, and the lead has an order for it. It has no agents of its own. The READMEs no longer list what was not tried; that stands only here.
 
 ## Next
 
-- Put online, with the user's yes: CONTRIBUTING, the two issue forms, the shorter section on quality in both READMEs, the words people search for in About and topics.
-- Run the check on macOS again.
 - Real work with the three newest departments.
 - A first release, with a CHANGELOG, once strangers use the kit or before a change that breaks an older installation.
 

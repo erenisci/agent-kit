@@ -11,3 +11,5 @@ Open `skills/<name>/SKILL.md` next to this file. Paths inside a skill start at i
 | rampstackco--launch-runbook | The day a site goes live: before, switch, after, way back. | 2000 |
 | rampstackco--domain-strategy | Domains and DNS, redirects. | 2199 |
 | rampstackco--monitoring-and-alerting | Who notices that a site is down: checks, limits, alarms. | 2613 |
+| lukasniessen--terrashark | Terraform and OpenTofu: what goes wrong, changes that destroy nothing, state, checks. | 842 |
+| lukasniessen--kubernetes-skill | Kubernetes, Helm and Kustomize: safe defaults, rights, network, roll-outs, old versions. | 1186 |

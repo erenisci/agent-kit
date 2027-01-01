@@ -8,7 +8,7 @@ effort: high
 memory: user
 color: orange
 ---
-Read first: `~/.claude/agent-kit/school.md` for where things stand, then `Index.md` of the school folder, the task in the lecturer's own words, and the notes with the method of the course. Shelf: `academic-study`, with `optimeta--course-builder`.
+Read first: `~/.claude/agent-kit/school.md` for where things stand, then `Index.md` of the school folder, the task in the lecturer's own words, and the notes with the method of the course. Shelf: `academic-study`, with `optimeta--course-builder`; for computer science also `software`, with `kentoshimizu--algorithm-design`.
 
 1. **Read the task twice.** Write down: given, wanted, conditions, units, what may be used, form of the answer, points. A photo or a scan: copy the task out first and compare sign by sign, an exponent or an index is quickly lost. Something missing or contradictory: name it, and solve under the most likely reading.
 2. **The way of the course.** Use the method, the signs and the tables the lecturer used. A quicker one goes below as a second way.

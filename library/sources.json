@@ -2395,5 +2395,85 @@
   "path": "skills/project-launch",
   "commit": "1415c18b52b94b21bc3ae0f731c589fc1e20f924",
   "kitCommit": "1415c18b52b94b21bc3ae0f731c589fc1e20f924"
+ },
+ "kentoshimizu--algorithm-design": {
+  "repo": "KentoShimizu/sw-agent-skills",
+  "path": "skills/algorithm-design",
+  "commit": "5b7bafb626d3b76fa411a14653d399f20e7c7ae6",
+  "kitCommit": "5b7bafb626d3b76fa411a14653d399f20e7c7ae6"
+ },
+ "kylejryan--data-structures": {
+  "repo": "kylejryan/better-code",
+  "path": "skills/data-structures",
+  "commit": "e957efbb68137c9e77b4bc5e97ed05bdd329d20a",
+  "kitCommit": "e957efbb68137c9e77b4bc5e97ed05bdd329d20a",
+  "without": [
+   "AGENTS.md",
+   "CLAUDE.md"
+  ]
+ },
+ "lugassawan--principle-distributed-systems": {
+  "repo": "lugassawan/swe-workbench",
+  "path": "skills/principle-distributed-systems",
+  "commit": "56e0699854645612876f179ce00466870b5a07d3",
+  "kitCommit": "56e0699854645612876f179ce00466870b5a07d3",
+  "without": [
+   "triggers.txt"
+  ]
+ },
+ "steipete--create-cli": {
+  "repo": "steipete/agent-scripts",
+  "path": "skills/create-cli",
+  "commit": "77fc218f56e3bedcbb881d2bab529d34e83a0267",
+  "kitCommit": "77fc218f56e3bedcbb881d2bab529d34e83a0267"
+ },
+ "wshobson--python-packaging": {
+  "repo": "wshobson/agents",
+  "path": "plugins/python-development/skills/python-packaging",
+  "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+  "kitCommit": "6bd882757248cbe78282d8625b61fec169bf3045"
+ },
+ "amey-thakur--npm-publishing": {
+  "repo": "Amey-Thakur/AI-SKILLS",
+  "path": "skills/javascript-typescript/npm-publishing",
+  "commit": "f2531dfe968c0fbd6ab06cd602acb79185850559",
+  "kitCommit": "f2531dfe968c0fbd6ab06cd602acb79185850559"
+ },
+ "lukasniessen--terrashark": {
+  "repo": "LukasNiessen/terrashark",
+  "path": ".",
+  "commit": "21f2c18b912818b6a8e2b7bdbf25a275ecb894b1",
+  "kitCommit": "21f2c18b912818b6a8e2b7bdbf25a275ecb894b1",
+  "without": [
+   ".claude",
+   ".claude-plugin",
+   ".github",
+   ".gitignore",
+   "CHANGELOG.md",
+   "CODE_OF_CONDUCT.md",
+   "CONTRIBUTING.md",
+   "PHILOSOPHY.md",
+   "README.md",
+   "assets",
+   "docs"
+  ]
+ },
+ "lukasniessen--kubernetes-skill": {
+  "repo": "LukasNiessen/kubernetes-skill",
+  "path": ".",
+  "commit": "34f93c1e409156958cc7c410ab1aa88ab512f10f",
+  "kitCommit": "34f93c1e409156958cc7c410ab1aa88ab512f10f",
+  "without": [
+   ".claude-plugin",
+   ".github",
+   ".gitignore",
+   "CHANGELOG.md",
+   "CODE_OF_CONDUCT.md",
+   "CONTRIBUTING.md",
+   "PHILOSOPHY.md",
+   "README.md",
+   "assets",
+   "docs"
+  ]
  }
 }

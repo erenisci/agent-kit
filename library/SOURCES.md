@@ -246,6 +246,14 @@ The ten rows just above `anthropics--frontend-design` came from design-skills-ki
 | saizul--issue-triage | saizul/oss-maintainer-skills | skills/issue-triage |
 | saizul--project-launch | saizul/oss-maintainer-skills | skills/project-launch |
 | marcomc--github-repo-discoverability | marcomc/skills | release-github/github-repo-discoverability |
+| kentoshimizu--algorithm-design | KentoShimizu/sw-agent-skills | skills/algorithm-design |
+| kylejryan--data-structures | kylejryan/better-code | skills/data-structures |
+| lugassawan--principle-distributed-systems | lugassawan/swe-workbench | skills/principle-distributed-systems |
+| steipete--create-cli | steipete/agent-scripts | skills/create-cli |
+| wshobson--python-packaging | wshobson/agents | plugins/python-development/skills/python-packaging |
+| amey-thakur--npm-publishing | Amey-Thakur/AI-SKILLS | skills/javascript-typescript/npm-publishing |
+| lukasniessen--terrashark | LukasNiessen/terrashark | . |
+| lukasniessen--kubernetes-skill | LukasNiessen/kubernetes-skill | . |
 | trailofbits--open-sourcing | trailofbits/skills | plugins/open-sourcing/skills/open-sourcing (CC-BY-SA-4.0) |
 | coreyhaines31--site-architecture | coreyhaines31/marketingskills | skills/site-architecture |
 | rampstackco--form-strategy | rampstackco/claude-skills | skills/form-strategy |

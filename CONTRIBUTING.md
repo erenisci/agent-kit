@@ -5,7 +5,7 @@ One person looks after this kit, so nobody can promise you when an answer comes.
 ## What helps most
 
 - **An agent did badly.** Send the sentence you typed, what came out and what you expected.
-- **Results from where nobody has tried it**: an agent at work on macOS or Linux, a real board, a real print, an iPhone. "It worked" is a result too. What is still open stands in the README under [How good is it?](README.md#how-good-is-it)
+- **Results from real work**: an agent at work on macOS or Linux, a real board, a real print, an iPhone. "It worked" is a result too. What is still open stands in [docs/status.md](docs/status.md).
 - **A better ready-made skill** than one in the library, with its address and its licence.
 - **Faults in the guides**, and in the Turkish of [README.tr.md](README.tr.md).
 
