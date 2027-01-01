@@ -242,6 +242,10 @@ The ten rows just above `anthropics--frontend-design` came from design-skills-ki
 | oguzhankayan--turkish-native | oguzhankayan/turkish-native | . |
 | owoevan-dev--sound-effects | owoevan-dev/sfx-skill | skills/sound-effects |
 | owoevan-dev--music-production | owoevan-dev/music-skill | skills/music-production |
+| saizul--contributor-onboarding | saizul/oss-maintainer-skills | skills/contributor-onboarding |
+| saizul--issue-triage | saizul/oss-maintainer-skills | skills/issue-triage |
+| saizul--project-launch | saizul/oss-maintainer-skills | skills/project-launch |
+| marcomc--github-repo-discoverability | marcomc/skills | release-github/github-repo-discoverability |
 | trailofbits--open-sourcing | trailofbits/skills | plugins/open-sourcing/skills/open-sourcing (CC-BY-SA-4.0) |
 | coreyhaines31--site-architecture | coreyhaines31/marketingskills | skills/site-architecture |
 | rampstackco--form-strategy | rampstackco/claude-skills | skills/form-strategy |

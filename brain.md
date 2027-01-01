@@ -20,7 +20,7 @@ The **core** is the same in every project. A **department** is a box of speciali
 | `debugger` | a fault the first attempt did not solve | `reviewer` |
 | `reviewer` | checks work of any kind | - |
 | `doc-keeper` | the project's documents, with acta | `reviewer`, after large changes |
-| `github-manager` | everything on GitHub: README and all other files, About, topics, releases. Gets its facts from the documents of `doc-keeper` | `reviewer`, and `security` before the first public push |
+| `github-manager` | everything on GitHub: README and all other files, About, topics, being found, helpers and issues, releases. Gets its facts from the documents of `doc-keeper` | `reviewer`, and `security` before the first public push |
 | `translator` | any language, games too | `reviewer` |
 | `upgrader` | old versions, unused programs and models on this computer | `reviewer` |
 

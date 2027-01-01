@@ -189,7 +189,16 @@ Stars belong to the whole repository, not to the skill.
 5. **Issues and pull requests from strangers.** Recommendation: issues on, pull requests "Collaborators only" until you want help.
 6. **Three new skills, three set aside** (4.1, 4.2). Recommendation: yes, after `security` has read them. `open-sourcing` is CC-BY-SA-4.0: name the source, and if you change and share it, the same licence applies.
 
-## 7. Sources
+## 7. Being found and open to others, added 1 January 2027
+
+The user's words (translated): "It should be for the community, and it should know GitHub SEO well, so that our repositories stand out."
+
+- Measured (A): in 93 % of 270 first hits every searched word stood in name, About or topics; stars decide within the list; narrow topics are reachable with about ten stars, `claude-code` only with 77,000. Numbers and commands: `system/github-files.md`, "Being found". Limits: one day, nine searches, English words, the search API and not the page.
+- Changed from above: CONTRIBUTING, two forms and a pull request template now belong to stage 1 when the user welcomes help, with real content. The percentage of GitHub stays no goal (M2).
+- Looked at, about 15 skills: taken unchanged `marcomc/skills` github-repo-discoverability and three of `saizul/oss-maintainer-skills` (contributor-onboarding, issue-triage, project-launch), all MIT, their programs only read and write local files. Method for narrow topics after `kdeldycke/dotfiles` repomatic-topics. Left out: `adewale/good-repo` (good, but the same again in 18 KB), `jonathimer/devmarketing-skills` (emoji lists, timings without evidence), `199-biotechnologies/github-optimization-skill` ("star-magnet"), `skill-federation` (only for repositories of skills).
+- No MCP server: the one of GitHub does what `gh` does and costs more tokens.
+
+## 8. Sources
 
 Access date for all: 2026-12-26. Exact passages are in the evidence file.
 

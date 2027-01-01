@@ -1,0 +1,24 @@
+name: A result or an idea
+description: It ran on a system, a board or a printer nobody has tried yet, you know a better skill, or a skill in the library is yours.
+body:
+  - type: markdown
+    attributes:
+      value: Everybody can read this. Leave out keys, names and private folders. English or Turkish.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is it?
+      options:
+        - A result from macOS, Linux, a board, a printer or a phone
+        - A better ready-made skill
+        - A skill in the library is mine, please change it or take it out
+        - Another idea
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: Tell it
+      description: "A result: the sentence you typed, the device or system, what worked and what did not. A skill: its address, its licence, and what it does better. An idea: what you could not do without it."
+    validations:
+      required: true

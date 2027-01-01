@@ -4,7 +4,7 @@
 
 A team of 173 agents for [Claude Code](https://code.claude.com/docs), for people who work alone. Say in one sentence what you want: a game, a website, a phone app, a program, a paper, a device, an answer from data, a 3D print. The team finds out what it needs, shows you a plan, builds it in steps you can see or try, and has each step checked by somebody who did not make it. You say yes, no, or what you dislike.
 
-An **agent** is a Claude with a job of its own, such as drawing, testing or law. You never have to know their names: the Claude you talk to, the **lead**, chooses them.
+An **agent** (Claude Code says subagent) is a Claude with a job of its own, such as drawing, testing or law. You never have to know their names: the Claude you talk to, the **lead**, chooses them.
 
 ## Start
 
@@ -40,7 +40,7 @@ Close Claude Code completely, because an open session does not see new agents. T
 - It changes Claude Code for **all** your projects: it adds a block of rules to `~/.claude/CLAUDE.md`, the agents, a library of about 107 MB, and three settings. Files of yours that it changes are copied first. [INSTALL.md](INSTALL.md) lists everything and says how to remove it.
 - Some jobs need more programs, such as Blender, OrcaSlicer or the tools for a board. The agents name them and install nothing without your yes.
 - Agents use more of your plan: in our comparison mostly two to four times what plain Claude used. For small jobs they are not better: see [How good is it?](#how-good-is-it)
-- It was made and tried on Windows 11. Nobody has tried it on macOS or Linux yet.
+- It was made and tried on Windows 11. On Linux (Ubuntu) only the installation was tested, no agent has worked there yet. On macOS nothing was tested: GitHub had no machine free.
 
 ## How a job runs
 
@@ -59,18 +59,27 @@ Agents do not see each other or your conversation. The lead gives each one a bri
 
 ## How good is it?
 
-State of 1 January 2027. Each agent of the core and the game department had one or two short questions, once, on 26 December.
+State of 1 January 2027. Except for 12 of the print agents, every agent was examined once, most of them with one or two short questions. All of these passed, two of them only in the second round. That is a first test, not a proof for long work.
 
-- All of them passed, `defender`, added on the same day, included.
-- 15 agents of the core were compared with plain Claude: 5 were better (`architect`, `lawyer`, `market-strategist`, `naming-strategist`, `research-practice`), 10 equal, mostly at two to four times the cost. The game department was not compared.
-- The 22 web agents were examined on 30 and 31 December 2026, and all passed: nine built a part of a real site, thirteen had one question of a few minutes. Their trial site then opened on one real Android phone. Not tried yet: an iPhone, a real payment account, a real language model.
-- The 23 academic agents had one question of a few minutes each on 31 December 2026, and all passed. So did the 20 mobile agents, in the browser and with tests; their trial app then ran on one real Android phone and one iPhone, in the test app Expo Go and not as a build of its own. The 20 desktop agents passed too, two of them on the second round, on one Windows 11 computer only: no macOS, no Linux, and the installer was built but never run.
-- The 16 embedded and the 20 data agents had one question of a few minutes each on 1 January 2027, with a hidden trap, and all passed; most numbers of the data agents were calculated again by the lead. Of the 15 print agents only three were tried (`print-planner`, `print-designer`, `print-mechanism-designer`), with five everyday wishes: a holder for a remote, a napkin holder, a toy that moves, a keyring, a plan for a desk set. The four models were closed and went through the real slicer. Not tried: a real board, compiling for one, a real print, training on Kaggle or Colab.
-- So small, clear jobs are better done by the lead alone. Agents are for long work, special programs, and a second pair of eyes.
+| Department | How it was examined | Not tried yet |
+| - | - | - |
+| Core (17) | 26 December 2026, one or two questions each | two of them against plain Claude |
+| Game (20) | 26 December 2026, one or two questions each | working from example sounds, models and games |
+| Web (22) | 30 and 31 December 2026: nine built a part of a real site, thirteen had one question. The site opened on a real Android phone | an iPhone, a real payment account, a real language model |
+| Mobile (20) | 31 December 2026, one question each, in the browser and with tests. The trial app ran on a real Android phone and an iPhone, in the test app Expo Go | a build of its own |
+| Desktop (20) | 31 December 2026, one question each, two needed a second round. On one Windows 11 computer | running the installer they built, macOS, Linux |
+| Academic (23) | 31 December 2026, one question each | a long text, such as a chapter of a thesis |
+| Embedded (16) | 1 January 2027, one question each, with a hidden trap | a real board, compiling for one |
+| Data (20) | 1 January 2027, one question each, with a hidden trap. Most numbers were calculated again by the lead | training on Kaggle or Colab |
+| Print (15) | 1 January 2027, three agents with five everyday wishes. The four models were watertight and went through the real slicer | the other 12 agents, a real print |
+
+**Against plain Claude:** only 15 agents of the core were compared. 5 were better (`architect`, `lawyer`, `market-strategist`, `naming-strategist`, `research-practice`), 10 equal, mostly at two to four times the cost.
+
+So small, clear jobs are better done by the lead alone. Agents are for long work, special programs, and a second pair of eyes.
 
 ## The team
 
-**173 agents, 423 ready-made skills on 41 shelves, 5 skills of our own.** A skill is a text that tells an agent how something is done well; a shelf is the list of skills for one field.
+**173 agents, 427 ready-made skills on 41 shelves, 5 skills of our own.** A skill is a text that tells an agent how something is done well; a shelf is the list of skills for one field.
 
 ```
 YOU  (idea, yes, no)
@@ -179,7 +188,7 @@ What each agent does:
 | `security` | holes and leaks, scan of a site on this computer |
 | `defender` | closes what `security` found, hardens, backups, the first hours after a break-in |
 | `doc-keeper` | the documents of a project, with acta |
-| `github-manager` | everything on GitHub |
+| `github-manager` | everything on GitHub: README, being found, helpers, releases |
 | `translator` | translation by meaning |
 | `upgrader` | versions of projects, skills, programs and models |
 
@@ -432,11 +441,11 @@ For printers that melt plastic from a spool (FDM). It asks for exact sizes one a
 
 ## Help
 
-Something is broken or unclear, or a skill in the library is yours and you want it changed or taken out: [open an issue](https://github.com/erenisci/agent-kit/issues). A security hole: [report it in private](.github/SECURITY.md). One person looks after this kit, so please open an issue before you write a pull request.
+Something is broken or unclear, or a skill in the library is yours and you want it changed or taken out: [open an issue](https://github.com/erenisci/agent-kit/issues/new/choose). A security hole: [report it in private](.github/SECURITY.md). You want to help: [CONTRIBUTING.md](CONTRIBUTING.md) says what is needed most and how to test a change. One person looks after this kit, so please open an issue before you write a pull request.
 
 ## Whose work
 
-The agents are our own texts, written after reading the large open collections: [CREDITS.md](CREDITS.md). Of the 423 skills 384 are unchanged copies, eleven of them without some of their files. 34 were changed or put together by us from the texts of others, and five are our own. Each folder belongs to its author and keeps its licence. Five have no licence file: their authors state MIT, and [library/NOTICES.md](library/NOTICES.md) names them.
+The agents are our own texts, written after reading the large open collections: [CREDITS.md](CREDITS.md). Of the 427 skills 388 are unchanged copies, twelve of them without some of their files. 34 were changed or put together by us from the texts of others, and five are our own. Each folder belongs to its author and keeps its licence. Five have no licence file: their authors state MIT, and [library/NOTICES.md](library/NOTICES.md) names them.
 
 **Licence.** Our own texts and programs are [MIT](LICENSE). The skills in `library/skills` are **not** covered by it: they keep the licences of their authors, some of them GPL or CC BY-SA, and some pictures, logos and code files have a licence of their own. Read [library/NOTICES.md](library/NOTICES.md) before you take something from there into a product.
 

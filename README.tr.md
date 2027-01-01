@@ -4,7 +4,7 @@
 
 [Claude Code](https://code.claude.com/docs) için 173 ajandan kurulu bir ekip, tek başına çalışanlar için. Ne istediğini tek cümleyle söylersin: bir oyun, bir site, bir telefon uygulaması, bir program, bir makale, bir cihaz, veriden bir yanıt, bir 3D baskı. Ekip bunun için ne gerektiğini bulur, sana bir plan gösterir, görebileceğin veya deneyebileceğin adımlarla yapar ve her adımı, onu yapmamış birine denetletir. Sen evet, hayır ya da neyi beğenmediğini söylersin.
 
-**Ajan**, kendi görevi olan bir Claude'dur: çizim, test veya hukuk gibi. Adlarını bilmen gerekmez: kimin çalışacağını konuştuğun Claude, yani **beyin** seçer.
+**Ajan** (Claude Code buna subagent der), kendi görevi olan bir Claude'dur: çizim, test veya hukuk gibi. Adlarını bilmen gerekmez: kimin çalışacağını konuştuğun Claude, yani **beyin** seçer.
 
 ## Başlangıç
 
@@ -40,7 +40,7 @@ Claude Code'u tamamen kapat, çünkü açık kalan oturum yeni ajanları görmez
 - Claude Code'u **bütün** projelerinde değiştirir: `~/.claude/CLAUDE.md` dosyasına bir kural bölümü, ajanları, yaklaşık 107 MB'lık bir kütüphaneyi ve üç ayarı ekler. Değiştirdiği kendi dosyalarının önce kopyasını alır. Hepsi ve nasıl kaldırılacağı [INSTALL.md](INSTALL.md) içinde (İngilizce).
 - Bazı işler başka programlar da ister: Blender, OrcaSlicer veya bir kartın araçları gibi. Ajanlar hangisinin gerektiğini söyler, sen evet demeden hiçbir şey kurmaz.
 - Ajanlar kullanım hakkından daha fazlasını harcar: kıyaslamamızda çoğu, düz Claude'un iki ila dört katını harcadı. Küçük işlerde daha iyi değiller: [Ne kadar iyi?](#ne-kadar-iyi)
-- Windows 11'de yapıldı ve denendi. macOS ve Linux'ta henüz kimse denemedi.
+- Windows 11'de yapıldı ve denendi. Linux'ta (Ubuntu) yalnızca kurulum sınandı, orada henüz hiçbir ajan çalışmadı. macOS'ta hiçbir şey sınanmadı: GitHub'da boş makine yoktu.
 
 ## Bir iş nasıl ilerler
 
@@ -59,18 +59,27 @@ Ajanlar birbirini ve sohbeti görmez, her birine işi beyin yazar. Bir ajan önc
 
 ## Ne kadar iyi?
 
-1 Ocak 2027 durumu. Temeldeki ve oyun bölümündeki her ajana 26 Aralık'ta bir kez, bir iki kısa soru soruldu.
+1 Ocak 2027 durumu. 12 baskı ajanı dışında her ajan bir kez sınandı, çoğu bir iki kısa soruyla. Bunların hepsi geçti, ikisi ancak ikinci turda. Bu bir ilk denemedir, uzun işler için kanıt değildir.
 
-- Hepsi geçti, aynı gün eklenen `defender` dahil.
-- Temeldeki 15 ajan düz Claude ile kıyaslandı: 5'i daha iyi (`architect`, `lawyer`, `market-strategist`, `naming-strategist`, `research-practice`), 10'u aynı, çoğu 2-4 kat pahalı. Oyun bölümü kıyaslanmadı.
-- 22 web ajanı 30 ve 31 Aralık 2026'da sınandı, hepsi geçti: dokuzu gerçek bir sitenin bir parçasını yaptı, on üçü birkaç dakikalık tek bir soru aldı. Deneme siteleri sonra gerçek bir Android telefonda açıldı. iPhone'da, gerçek ödeme hesabıyla ve gerçek dil modeliyle henüz denenmediler.
-- 23 akademik ajanın her biri 31 Aralık 2026'da birkaç dakikalık tek bir soru aldı, hepsi geçti. 20 mobil ajan da öyle, tarayıcıda ve testlerle; deneme uygulamaları sonra gerçek bir Android telefonda ve bir iPhone'da çalıştı, kendi kurulum dosyasıyla değil, Expo Go içinde. 20 masaüstü ajanı da geçti, ikisi ikinci turda; yalnızca tek bir Windows 11 bilgisayarda denendiler: macOS ve Linux yok, kurulum dosyası üretildi ama çalıştırılmadı.
-- 16 gömülü sistem ve 20 veri ajanının her biri 1 Ocak 2027'de, içinde gizli bir tuzak olan birkaç dakikalık tek bir soru aldı, hepsi geçti; veri ajanlarının sayılarının çoğunu beyin yeniden hesapladı. 15 baskı ajanından yalnızca üçü denendi (`print-planner`, `print-designer`, `print-mechanism-designer`), beş gündelik istekle: kumanda tutucu, peçetelik, hareketli oyuncak, anahtarlık ve masa takımı planı. Dört model de kapalıydı ve gerçek dilimleyiciden geçti. Denenmeyenler: gerçek bir kart, kart için derleme, gerçek bir baskı, Kaggle ya da Colab'da eğitim.
-- Yani küçük ve net işleri beynin tek başına yapması daha iyi. Ajanlar uzun işler, özel programlar ve ikinci bir göz için.
+| Bölüm | Nasıl sınandı | Henüz denenmeyen |
+| - | - | - |
+| Temel (17) | 26 Aralık 2026, her birine bir iki soru | ikisinin düz Claude ile kıyaslanması |
+| Oyun (20) | 26 Aralık 2026, her birine bir iki soru | örnek seslere, modellere ve oyunlara bakarak çalışmak |
+| Web (22) | 30 ve 31 Aralık 2026: dokuzu gerçek bir sitenin bir parçasını yaptı, on üçü tek bir soru aldı. Site gerçek bir Android telefonda açıldı | iPhone, gerçek ödeme hesabı, gerçek dil modeli |
+| Mobil (20) | 31 Aralık 2026, her birine tek soru, tarayıcıda ve testlerle. Deneme uygulaması gerçek bir Android telefonda ve bir iPhone'da, Expo Go deneme uygulaması içinde çalıştı | kendi kurulum dosyası |
+| Masaüstü (20) | 31 Aralık 2026, her birine tek soru, ikisine ikinci tur gerekti. Tek bir Windows 11 bilgisayarda | ürettikleri kurulum dosyasını çalıştırmak, macOS, Linux |
+| Akademik (23) | 31 Aralık 2026, her birine tek soru | tez bölümü gibi uzun bir metin |
+| Gömülü sistem (16) | 1 Ocak 2027, her birine içinde gizli tuzak olan tek soru | gerçek bir kart, kart için derleme |
+| Veri (20) | 1 Ocak 2027, her birine içinde gizli tuzak olan tek soru. Sayıların çoğunu beyin yeniden hesapladı | Kaggle ya da Colab'da eğitim |
+| Baskı (15) | 1 Ocak 2027, üç ajana beş gündelik istek. Dört modelin de yüzeyi kapalıydı, açık yeri yoktu ve gerçek dilimleyiciden geçti | öteki 12 ajan, gerçek bir baskı |
+
+**Düz Claude'a karşı:** yalnızca temeldeki 15 ajan kıyaslandı. 5'i daha iyi (`architect`, `lawyer`, `market-strategist`, `naming-strategist`, `research-practice`), 10'u aynı, çoğu iki ila dört kat pahalı.
+
+Yani küçük ve net işleri beynin tek başına yapması daha iyi. Ajanlar uzun işler, özel programlar ve ikinci bir göz için.
 
 ## Ekip
 
-**173 ajan, 41 rafta 423 hazır skill, bize ait 5 skill.** Skill, bir işin nasıl iyi yapılacağını ajana anlatan metindir; raf, bir alana uyan skill'lerin listesidir.
+**173 ajan, 41 rafta 427 hazır skill, bize ait 5 skill.** Skill, bir işin nasıl iyi yapılacağını ajana anlatan metindir; raf, bir alana uyan skill'lerin listesidir.
 
 ```
 SEN  (fikir, evet, hayır)
@@ -179,7 +188,7 @@ Her ajan ne işe yarar:
 | `security` | açıklar, sızıntılar, bu bilgisayardaki sitenin taraması |
 | `defender` | `security`'nin bulduğu açıkları kapatır, projeyi sağlamlaştırır, yedek, saldırı sonrası ilk saatler |
 | `doc-keeper` | proje belgeleri, acta ile |
-| `github-manager` | GitHub'daki her şey |
+| `github-manager` | GitHub'daki her şey: README, bulunmak, katkıcılar, sürümler |
 | `translator` | anlamına göre çeviri |
 | `upgrader` | proje, skill, program ve model sürümleri |
 
@@ -432,11 +441,11 @@ Makaradan plastik eriten yazıcılar (FDM) için. Ölçüleri tek tek ister, ön
 
 ## Yardım
 
-Bir şey bozuk veya anlaşılmıyorsa ya da kütüphanedeki bir skill seninse ve değişmesini veya çıkarılmasını istiyorsan: [issue aç](https://github.com/erenisci/agent-kit/issues). Güvenlik açığını [gizli olarak bildir](.github/SECURITY.md). Bu kite bir kişi bakıyor, bu yüzden pull request yazmadan önce lütfen issue aç.
+Bir şey bozuk veya anlaşılmıyorsa ya da kütüphanedeki bir skill seninse ve değişmesini veya çıkarılmasını istiyorsan: [issue aç](https://github.com/erenisci/agent-kit/issues/new/choose). Güvenlik açığını [gizli olarak bildir](.github/SECURITY.md). Yardım etmek istersen en çok neye ihtiyaç olduğu ve bir değişikliğin nasıl sınanacağı [CONTRIBUTING.md](CONTRIBUTING.md) içinde (İngilizce). Bu kite bir kişi bakıyor, bu yüzden pull request yazmadan önce lütfen issue aç.
 
 ## Kimin emeği
 
-Ajan metinleri bizim, büyük açık koleksiyonlar okunduktan sonra yazıldı: [CREDITS.md](CREDITS.md). 423 skill'in 384'ü olduğu gibi alındı, bunların on birinden bazı dosyalar çıkarıldı. 34'ünü biz değiştirdik veya başkalarının metinlerinden derledik, beşi bizim. Her klasör yazarına ait ve lisansını taşır. Beşinin lisans dosyası yok: yazarları MIT olduğunu belirtiyor, adları [library/NOTICES.md](library/NOTICES.md) içinde.
+Ajan metinleri bizim, büyük açık koleksiyonlar okunduktan sonra yazıldı: [CREDITS.md](CREDITS.md). 427 skill'in 388'i olduğu gibi alındı, bunların on ikisinden bazı dosyalar çıkarıldı. 34'ünü biz değiştirdik veya başkalarının metinlerinden derledik, beşi bizim. Her klasör yazarına ait ve lisansını taşır. Beşinin lisans dosyası yok: yazarları MIT olduğunu belirtiyor, adları [library/NOTICES.md](library/NOTICES.md) içinde.
 
 **Lisans.** Kendi metinlerimiz ve programlarımız [MIT](LICENSE). `library/skills` içindeki skill'ler bunun **dışında**: yazarlarının lisansını taşırlar, bazıları GPL veya CC BY-SA'dır, bazı resim, logo ve kod dosyalarının da ayrı lisansı vardır. Oradan bir ürüne bir şey almadan önce [library/NOTICES.md](library/NOTICES.md) dosyasını oku.
 

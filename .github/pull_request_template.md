@@ -1,0 +1,4 @@
+- What changes, and which issue it belongs to:
+- For the text of an agent: the sentence you typed, and what came out before and after:
+- [ ] `node install.mjs` and `node tests/check.mjs` say "Nothing broken."
+- [ ] Nothing about a person, a computer or a private project is in it, and a copied skill has its licence and its source.

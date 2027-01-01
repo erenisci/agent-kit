@@ -1,0 +1,27 @@
+name: Something went wrong
+description: An agent did badly, the installation failed, or a guide is wrong or unclear, in English or Turkish.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Everybody can read this. Leave out keys, names and private folders. English or Turkish.
+  - type: textarea
+    id: typed
+    attributes:
+      label: What did you type or read?
+      description: Your sentence to Claude, the command, or the place in the guide.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What came out, and what did you expect?
+      description: If you know which agent worked on it, name it.
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Your system and the version of Claude Code
+      description: "`claude --version` tells the version. Not needed for a fault in a guide."
+      placeholder: Windows 11, Claude Code 2.x

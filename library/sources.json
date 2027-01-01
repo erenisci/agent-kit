@@ -2368,5 +2368,32 @@
   "path": "skills/colab-operator",
   "commit": "8ba63ff1702dc15a7ac47bf68d187ca826f1d9b7",
   "kitCommit": "8ba63ff1702dc15a7ac47bf68d187ca826f1d9b7"
+ },
+ "marcomc--github-repo-discoverability": {
+  "repo": "marcomc/skills",
+  "path": "release-github/github-repo-discoverability",
+  "commit": "67e3be9af5514f5b4987c18436a6cfb2ba886aa4",
+  "kitCommit": "67e3be9af5514f5b4987c18436a6cfb2ba886aa4",
+  "without": [
+   "agents"
+  ]
+ },
+ "saizul--contributor-onboarding": {
+  "repo": "saizul/oss-maintainer-skills",
+  "path": "skills/contributor-onboarding",
+  "commit": "1415c18b52b94b21bc3ae0f731c589fc1e20f924",
+  "kitCommit": "1415c18b52b94b21bc3ae0f731c589fc1e20f924"
+ },
+ "saizul--issue-triage": {
+  "repo": "saizul/oss-maintainer-skills",
+  "path": "skills/issue-triage",
+  "commit": "1415c18b52b94b21bc3ae0f731c589fc1e20f924",
+  "kitCommit": "1415c18b52b94b21bc3ae0f731c589fc1e20f924"
+ },
+ "saizul--project-launch": {
+  "repo": "saizul/oss-maintainer-skills",
+  "path": "skills/project-launch",
+  "commit": "1415c18b52b94b21bc3ae0f731c589fc1e20f924",
+  "kitCommit": "1415c18b52b94b21bc3ae0f731c589fc1e20f924"
  }
 }
