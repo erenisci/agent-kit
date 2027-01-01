@@ -37,7 +37,8 @@ Claude Code'u tamamen kapat, çünkü açık kalan oturum yeni ajanları görmez
 
 **Kurmadan önce bil:**
 
-- Claude Code'u **bütün** projelerinde değiştirir: `~/.claude/CLAUDE.md` dosyasına bir kural bölümü, ajanları, yaklaşık 95 MB'lık bir kütüphaneyi ve üç ayarı ekler. Değiştirdiği kendi dosyalarının önce kopyasını alır. Hepsi ve nasıl kaldırılacağı [INSTALL.md](INSTALL.md) içinde (İngilizce).
+- Claude Code'u **bütün** projelerinde değiştirir: `~/.claude/CLAUDE.md` dosyasına bir kural bölümü, ajanları, yaklaşık 107 MB'lık bir kütüphaneyi ve üç ayarı ekler. Değiştirdiği kendi dosyalarının önce kopyasını alır. Hepsi ve nasıl kaldırılacağı [INSTALL.md](INSTALL.md) içinde (İngilizce).
+- Bazı işler başka programlar da ister: Blender, OrcaSlicer veya bir kartın araçları gibi. Ajanlar hangisinin gerektiğini söyler, sen evet demeden hiçbir şey kurmaz.
 - Ajanlar kullanım hakkından daha fazlasını harcar: kıyaslamamızda çoğu, düz Claude'un iki ila dört katını harcadı. Küçük işlerde daha iyi değiller: [Ne kadar iyi?](#ne-kadar-iyi)
 - Windows 11'de yapıldı ve denendi. macOS ve Linux'ta henüz kimse denemedi.
 
@@ -382,7 +383,7 @@ Veriye sorulan sorular ve ürünün kendisi model ya da yapay zekâ olan işler 
 | `data-mlops-engineer` | modeli her gün doğru tutar |
 | `data-performance` | daha hızlı, küçük, ucuz |
 | `data-tester` | yeniden hesaplar, sızıntı arar, zor durumları dener |
-| `data-model-auditor` | adalet, gizlilik, AB yapay zekâ yasası gibi ödevler |
+| `data-model-auditor` | adalet, gizlilik, AB yapay zekâ yasası gibi yükümlülükler |
 | `data-publisher` | Hugging Face, Kaggle, deneme sayfası |
 
 </details>
@@ -423,9 +424,9 @@ Makaradan plastik eriten yazıcılar (FDM) için. Ölçüleri tek tek ister, ön
 | `system/` | yardımcılar: skill güncelleme, durum satırı, site taraması, Krita ve Blender'ı açma, bir projeyi bir servise bağlama, bekçi, ses kaydını yazıya dökme |
 | `rules/studio.md` | hız, duraklar, denetim |
 | `docs/` | kit nedir, nasıl kurulu, kararlar, son durum |
-| `tests/` | `check.mjs` parçalar birbirine uyuyor mu, `private.mjs` içlerinde kişisel bir şey var mı diye bakar |
+| `tests/` | `check.mjs` parçalar birbirine uyuyor mu, `private.mjs` içlerinde kişisel bir şey var mı, `guard.mjs` bekçi sözünü tutuyor mu diye bakar |
 | [INSTALL.md](INSTALL.md) | ne kurulur, güncelleme, bekçi, kaldırma |
-| [MCP.md](MCP.md) | Blender, Godot, Krita gibi programlara ve web servislerine bağlantılar. Hepsi isteğe bağlı |
+| [MCP.md](MCP.md) | Blender, Godot, Krita gibi programlara, kartlara, not defterlerine (Jupyter, Colab) ve web servislerine bağlantılar. Hepsi isteğe bağlı |
 | [CLAUDE.md](CLAUDE.md) | kitin kendisini değiştirmenin kuralları |
 | [CREDITS.md](CREDITS.md), [library/SOURCES.md](library/SOURCES.md) | kimin emeği |
 

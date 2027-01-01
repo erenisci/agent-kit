@@ -29,11 +29,11 @@ Only to `~/.claude`, about 109 MB, and it downloads nothing:
 
 If you already had an agent with the same name, a `CLAUDE.md` or a `settings.json`, the old one is kept beside it as a `.bak` file. If `~/.claude/library` exists and is not ours, nothing is changed at all.
 
-It does not install programs. It only tells you which are missing and which agents use them.
+It does not install programs. It looks for five that several agents use (git, uv, `playwright-cli`, `gh`, `ffmpeg`) and tells you which are missing. What only one field needs, such as Blender, OrcaSlicer, PlatformIO or Arduino CLI, the agent proposes when a job needs it.
 
 ## Optional connections
 
-Blender, Godot, Krita, Inkscape, Chrome and web services: [MCP.md](MCP.md). For `web-tester` also `playwright-cli install-browser webkit` and `playwright-cli install-browser firefox`: without them it can only check in Chrome.
+Blender, Godot, Krita, Inkscape, Chrome, boards, notebooks, 3D printers and web services: [MCP.md](MCP.md). For `web-tester` also `playwright-cli install-browser webkit` and `playwright-cli install-browser firefox`: without them it can only check in Chrome.
 
 ## Newer versions
 

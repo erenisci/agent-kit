@@ -38,6 +38,7 @@ Close Claude Code completely, because an open session does not see new agents. T
 **Before you install:**
 
 - It changes Claude Code for **all** your projects: it adds a block of rules to `~/.claude/CLAUDE.md`, the agents, a library of about 107 MB, and three settings. Files of yours that it changes are copied first. [INSTALL.md](INSTALL.md) lists everything and says how to remove it.
+- Some jobs need more programs, such as Blender, OrcaSlicer or the tools for a board. The agents name them and install nothing without your yes.
 - Agents use more of your plan: in our comparison mostly two to four times what plain Claude used. For small jobs they are not better: see [How good is it?](#how-good-is-it)
 - It was made and tried on Windows 11. Nobody has tried it on macOS or Linux yet.
 
@@ -423,9 +424,9 @@ For printers that melt plastic from a spool (FDM). It asks for exact sizes one a
 | `system/` | helpers: updates of skills, status line, web scan, opening Krita and Blender, connecting one project to a service, the guard, typing out recordings |
 | `rules/studio.md` | speed, stops and checks |
 | `docs/` | what the kit is, how it is built, decisions, present state |
-| `tests/` | `check.mjs` tells whether the parts fit together, `private.mjs` whether something personal is in them |
+| `tests/` | `check.mjs` tells whether the parts fit together, `private.mjs` whether something personal is in them, `guard.mjs` whether the guard finds what it promises |
 | [INSTALL.md](INSTALL.md) | what is installed, updates, the guard, removing |
-| [MCP.md](MCP.md) | connections to programs such as Blender, Godot and Krita, and to web services. All optional |
+| [MCP.md](MCP.md) | connections to programs such as Blender, Godot and Krita, to boards, notebooks and web services. All optional |
 | [CLAUDE.md](CLAUDE.md) | rules for changing the kit itself |
 | [CREDITS.md](CREDITS.md), [library/SOURCES.md](library/SOURCES.md) | whose work it is |
 
