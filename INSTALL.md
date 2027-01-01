@@ -20,9 +20,9 @@ The agents keep the documents and job notes of a project with [acta](https://git
 
 ## What it writes
 
-Only to `~/.claude`, about 96 MB, and it downloads nothing:
+Only to `~/.claude`, about 109 MB, and it downloads nothing:
 
-- `agents/`: 122 agents. `skills/`: 5 skills. `library/`: the ready-made skills. `agent-kit/`: small programs, and a list of what was installed.
+- `agents/`: 173 agents. `skills/`: 5 skills. `library/`: the ready-made skills. `agent-kit/`: small programs, and a list of what was installed.
 - `CLAUDE.md`: a block of rules between `agents:start` and `agents:end`. Your own text around it stays.
 - `rules/studio.md`: your way of working. `rules/me.md`: what the agents should know about you and your computer. Fill it in; it is never overwritten and never part of the kit.
 - `settings.json`, three settings: the lead can wait for an agent (`CLAUDE_CODE_FORK_SUBAGENT`), agents may read the library and `~/.claude/agent-kit` without asking, and a status line that shows how much of your plan is used, if you have none yet.

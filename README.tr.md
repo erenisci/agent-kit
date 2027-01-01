@@ -2,7 +2,7 @@
 
 *English: [README.md](README.md)*
 
-[Claude Code](https://code.claude.com/docs) için 122 ajandan kurulu bir ekip, tek başına çalışanlar için. Ne istediğini tek cümleyle söylersin: bir oyun, bir site, bir telefon uygulaması, bir program, bir makale. Ekip bunun için ne gerektiğini bulur, sana bir plan gösterir, görebileceğin veya deneyebileceğin adımlarla yapar ve her adımı, onu yapmamış birine denetletir. Sen evet, hayır ya da neyi beğenmediğini söylersin.
+[Claude Code](https://code.claude.com/docs) için 173 ajandan kurulu bir ekip, tek başına çalışanlar için. Ne istediğini tek cümleyle söylersin: bir oyun, bir site, bir telefon uygulaması, bir program, bir makale, bir cihaz, veriden bir yanıt, bir 3D baskı. Ekip bunun için ne gerektiğini bulur, sana bir plan gösterir, görebileceğin veya deneyebileceğin adımlarla yapar ve her adımı, onu yapmamış birine denetletir. Sen evet, hayır ya da neyi beğenmediğini söylersin.
 
 **Ajan**, kendi görevi olan bir Claude'dur: çizim, test veya hukuk gibi. Adlarını bilmen gerekmez: kimin çalışacağını konuştuğun Claude, yani **beyin** seçer.
 
@@ -68,7 +68,7 @@ Ajanlar birbirini ve sohbeti görmez, her birine işi beyin yazar. Bir ajan önc
 
 ## Ekip
 
-**122 ajan, 38 rafta 335 hazır skill, bize ait 5 skill.** Skill, bir işin nasıl iyi yapılacağını ajana anlatan metindir; raf, bir alana uyan skill'lerin listesidir.
+**173 ajan, 41 rafta 420 hazır skill, bize ait 5 skill.** Skill, bir işin nasıl iyi yapılacağını ajana anlatan metindir; raf, bir alana uyan skill'lerin listesidir.
 
 ```
 SEN  (fikir, evet, hayır)
@@ -115,19 +115,46 @@ SEN  (fikir, evet, hayır)
     │   ├── Kalite       desktop-tester, desktop-performance
     │   └── Yayın        desktop-publisher, desktop-growth, desktop-community, desktop-video
     │
-    └── AKADEMİK, okul, üniversite ve araştırma için (23)
-        ├── Dersler      academic-course-keeper, academic-transcriber, academic-note-maker, academic-tutor,
-        │                academic-problem-solver, academic-exam-maker, academic-planner
-        ├── Araştırma    academic-paper-reader, academic-literature, academic-method, academic-data-analyst,
-        │                academic-interview-analyst, academic-ethics
-        ├── Yazım        academic-writer, academic-editor, academic-source-keeper, academic-figure-maker,
-        │                academic-application-writer, academic-thesis-guide
-        └── Teslim       academic-document-maker, academic-presenter, academic-journal-publisher, academic-examiner
+    ├── AKADEMİK, okul, üniversite ve araştırma için (23)
+    │   ├── Dersler      academic-course-keeper, academic-transcriber, academic-note-maker, academic-tutor,
+    │   │                academic-problem-solver, academic-exam-maker, academic-planner
+    │   ├── Araştırma    academic-paper-reader, academic-literature, academic-method, academic-data-analyst,
+    │   │                academic-interview-analyst, academic-ethics
+    │   ├── Yazım        academic-writer, academic-editor, academic-source-keeper, academic-figure-maker,
+    │   │                academic-application-writer, academic-thesis-guide
+    │   └── Teslim       academic-document-maker, academic-presenter, academic-journal-publisher, academic-examiner
+    │
+    ├── GÖMÜLÜ, cihazlar için: Arduino, ESP32, Raspberry Pi ve diğerleri (16)
+    │   ├── Kurulum      embedded-hardware-designer, embedded-wiring-guide, embedded-circuit-designer,
+    │   │                embedded-power-engineer, embedded-interface-designer
+    │   ├── Kod          embedded-firmware-developer, embedded-linux-developer,
+    │   │                embedded-driver-developer, embedded-rtos-developer, embedded-connectivity,
+    │   │                embedded-control-engineer, embedded-ai-engineer, embedded-backend,
+    │   │                embedded-platform-engineer
+    │   ├── Kalite       embedded-tester
+    │   └── Yayın        embedded-publisher
+    │
+    ├── VERİ, analiz, makine öğrenmesi ve yapay zekâ için (20)
+    │   ├── Veri         data-planner, data-collector, data-engineer, data-annotator
+    │   ├── Yanıtlar     data-analyst, data-statistician, data-visual-designer, data-storyteller
+    │   ├── Modeller     data-ml-engineer, data-forecaster, data-deep-learner, data-vision-engineer,
+    │   │                data-audio-engineer, data-llm-engineer, data-ai-engineer
+    │   ├── Çalıştırma   data-mlops-engineer, data-performance
+    │   ├── Kalite       data-tester, data-model-auditor
+    │   └── Yayın        data-publisher
+    │
+    └── BASKI, 3D yazıcılar için (15)
+        ├── Plan         print-planner, print-measurer, print-material-engineer, print-art-director
+        ├── Model        print-designer, print-mechanism-designer, print-board-game-designer,
+        │                print-sculptor, print-mesh-engineer
+        ├── Baskı        print-slicer, print-machine-engineer, print-troubleshooter, print-finisher
+        ├── Kalite       print-tester
+        └── Yayın        print-publisher
 ```
 
 Bir ürün, bir bölüm: her bölüm yalnızca temel ekip ve kendi ajanlarıyla çalışır. Bütün bölümler birlikte kurulur ve bir proje birkaçını birden kullanabilir: site isteyen bir oyun, sitesi için web bölümünü açar. Beyin yalnızca işe gereken ajanları çağırır, küçük bir siteyi kendisi yapar.
 
-Bölümü olmayan bir alanda, örneğin elektronikte, beyin temel ajanlar ve raflarla işi kendisi yapar.
+Bölümü olmayan bir alanda, örneğin ürünün kendisi müzik olduğunda, beyin temel ajanlar ve raflarla işi kendisi yapar.
 
 Her ajan ne işe yarar:
 
@@ -303,12 +330,93 @@ Dersler, ödevler, makaleler ve tezler için. Önce Türkiye'deki üniversiteler
 
 </details>
 
+<details>
+<summary><b>Gömülü sistemler</b>, 16 ajan</summary>
+
+Masandaki parçalarla başlar ve hangi kablonun nereye takılacağını resimlerle, adım adım söyler.
+
+| Ajan | Ne işe yarar |
+| - | - |
+| `embedded-hardware-designer` | kart, parça ve pin seçimi, elindekilerden başlar |
+| `embedded-wiring-guide` | hangi kablo nereye, her adımda resimle |
+| `embedded-circuit-designer` | kendi devre kartın (KiCad) |
+| `embedded-power-engineer` | pil, uyku, çökmeyen besleme |
+| `embedded-interface-designer` | düğmeler, ışıklar, küçük ekranlar |
+| `embedded-firmware-developer` | Arduino, ESP32, Pico programı |
+| `embedded-linux-developer` | Raspberry Pi ile cihazlar |
+| `embedded-driver-developer` | hazır kütüphanesi olmayan parçalar |
+| `embedded-rtos-developer` | aynı anda birçok iş, zamanında |
+| `embedded-connectivity` | Wi-Fi, Bluetooth, MQTT, LoRa, Matter |
+| `embedded-control-engineer` | motorlar, robotlar, denetim döngüleri |
+| `embedded-ai-engineer` | cihazın üstünde ses, hareket, görüntü tanıma |
+| `embedded-backend` | Home Assistant, ölçümler, uyarılar |
+| `embedded-platform-engineer` | araçlar, yükleme, uzaktan güncelleme |
+| `embedded-tester` | bağlantıyı kodla karşılaştırır, fişi çeker, saatlerce çalıştırır |
+| `embedded-publisher` | CE, küçük seri, kılavuz, açık proje |
+
+</details>
+
+<details>
+<summary><b>Veri</b>, 20 ajan</summary>
+
+Veriye sorulan sorular ve ürünün kendisi model ya da yapay zekâ olan işler için. Site veya uygulama içindeki sohbet o bölümün işidir.
+
+| Ajan | Ne işe yarar |
+| - | - |
+| `data-planner` | soru, geçilecek eşik, yapay zekâ gerekli mi |
+| `data-collector` | lisansıyla birlikte veri bulur |
+| `data-engineer` | temizler, birleştirir, saklar |
+| `data-annotator` | doğru yanıtlı örnekler |
+| `data-analyst` | ne oldu, ne kadar, nerede |
+| `data-statistician` | deneyler, şans mı gerçek mi, nedenler |
+| `data-visual-designer` | grafikler ve panolar |
+| `data-storyteller` | karar verdiren rapor |
+| `data-ml-engineer` | tablolardan tahmin |
+| `data-forecaster` | sırada ne var, aralığıyla |
+| `data-deep-learner` | kendi sinir ağların |
+| `data-vision-engineer` | görüntü, nesne, belge tanıma |
+| `data-audio-engineer` | konuşma ve sesler |
+| `data-llm-engineer` | dil modellerinin kendisi, kendi bilgisayarında da |
+| `data-ai-engineer` | asistanlar, ajanlar, belgelerden yanıt |
+| `data-mlops-engineer` | modeli her gün doğru tutar |
+| `data-performance` | daha hızlı, küçük, ucuz |
+| `data-tester` | yeniden hesaplar, sızıntı arar, zor durumları dener |
+| `data-model-auditor` | adalet, gizlilik, AB yapay zekâ yasası gibi ödevler |
+| `data-publisher` | Hugging Face, Kaggle, deneme sayfası |
+
+</details>
+
+<details>
+<summary><b>Baskı</b>, 15 ajan</summary>
+
+Makaradan plastik eriten yazıcılar (FDM) için. Ölçüleri tek tek ister, önce küçük bir deneme parçası yapar, biten dosyayı yeniden ölçer.
+
+| Ajan | Ne işe yarar |
+| - | - |
+| `print-planner` | parçalar, malzeme, süre, yazıcının sayfası |
+| `print-measurer` | gerçek nesneden tam ölçü |
+| `print-material-engineer` | hangi plastik, dayanır mı |
+| `print-art-director` | figür, takım ve ürünlerin görünüşü |
+| `print-designer` | ölçüsüne oturan parçalar |
+| `print-mechanism-designer` | menteşe, vida dişi, dişli, geçme |
+| `print-board-game-designer` | kutu içi, tepsi, taş, kendi oyunun |
+| `print-sculptor` | figürler ve serbest biçimler (Blender) |
+| `print-mesh-engineer` | hazır model bulur, onarır, böler |
+| `print-slicer` | yazıcının dosyası (OrcaSlicer) |
+| `print-machine-engineer` | yazıcının kendisi: bakım, ayar |
+| `print-troubleshooter` | kötü çıkan baskı |
+| `print-finisher` | zımpara, yapıştırma, boya, montaj |
+| `print-tester` | ölçü, uyum, dilimlenmiş dosya |
+| `print-publisher` | Printables, MakerWorld, satış |
+
+</details>
+
 ## Klasörler
 
 | Klasör veya dosya | İçinde ne var |
 | - | - |
 | `brain.md` | beynin kuralları |
-| `agents/core`, `agents/game`, `agents/web`, `agents/mobile`, `agents/desktop`, `agents/academic` | her ajan bir dosya |
+| `agents/core`, `agents/game`, `agents/web`, `agents/mobile`, `agents/desktop`, `agents/academic`, `agents/embedded`, `agents/data`, `agents/print` | her ajan bir dosya |
 | `skills/` | kendi beş skill'imiz: `kickoff`, `studio` ve ajanların ortak kuralları |
 | `library/` | başkalarının hazır skill'leri. Raf (`<alan>.md`) o alana uyanları listeler |
 | `system/` | yardımcılar: skill güncelleme, durum satırı, site taraması, Krita ve Blender'ı açma, bir projeyi bir servise bağlama, bekçi, ses kaydını yazıya dökme |
@@ -326,10 +434,10 @@ Bir şey bozuk veya anlaşılmıyorsa ya da kütüphanedeki bir skill seninse ve
 
 ## Kimin emeği
 
-Ajan metinleri bizim, büyük açık koleksiyonlar okunduktan sonra yazıldı: [CREDITS.md](CREDITS.md). 335 skill'in 313'ü olduğu gibi alındı, bunların dördünden bazı dosyalar çıkarıldı. 21'ini biz değiştirdik veya başkalarının metinlerinden derledik, biri bizim. Her klasör yazarına ait ve lisansını taşır. Beşinin lisans dosyası yok: yazarları MIT olduğunu belirtiyor, adları [library/NOTICES.md](library/NOTICES.md) içinde.
+Ajan metinleri bizim, büyük açık koleksiyonlar okunduktan sonra yazıldı: [CREDITS.md](CREDITS.md). 420 skill'in 383'ü olduğu gibi alındı, bunların onundan bazı dosyalar çıkarıldı. 32'sini biz değiştirdik veya başkalarının metinlerinden derledik, beşi bizim. Her klasör yazarına ait ve lisansını taşır. Beşinin lisans dosyası yok: yazarları MIT olduğunu belirtiyor, adları [library/NOTICES.md](library/NOTICES.md) içinde.
 
 **Lisans.** Kendi metinlerimiz ve programlarımız [MIT](LICENSE). `library/skills` içindeki skill'ler bunun **dışında**: yazarlarının lisansını taşırlar, bazıları GPL veya CC BY-SA'dır, bazı resim, logo ve kod dosyalarının da ayrı lisansı vardır. Oradan bir ürüne bir şey almadan önce [library/NOTICES.md](library/NOTICES.md) dosyasını oku.
 
-**Dürüst kullan.** Akademik ajanlar taslak hazırlar ve çalışmana yardım eder: okulunun yapay zekâ kurallarına uy, istenen yerde bu yardımı belirt. İnsanları yalnızca izinleriyle kaydet ve yazıya dök. Web taraması kendi bilgisayarın dışındaki her adresi reddeder: yalnızca kendi yazılımında kullan.
+**Dürüst kullan.** Akademik ajanlar taslak hazırlar ve çalışmana yardım eder: okulunun yapay zekâ kurallarına uy, istenen yerde bu yardımı belirt. İnsanları yalnızca izinleriyle kaydet ve yazıya dök. Web taraması kendi bilgisayarın dışındaki her adresi reddeder: yalnızca kendi yazılımında kullan. Cihazlar ve baskılar insana zarar verebilir: hiçbir ajan şebeke gerilimi veya insan taşıyan parçalar için yönerge vermez, 3D yazıcıyı hiçbir ajan başlatmaz.
 
 Anthropic ile bağlantılı değildir, onun desteği veya onayı yoktur. Claude ve Claude Code, Anthropic'in ticari markalarıdır. Diğer bütün adlar ve logolar sahiplerine aittir.

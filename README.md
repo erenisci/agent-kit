@@ -2,7 +2,7 @@
 
 *Türkçe: [README.tr.md](README.tr.md)*
 
-A team of 122 agents for [Claude Code](https://code.claude.com/docs), for people who work alone. Say in one sentence what you want: a game, a website, a phone app, a program, a paper. The team finds out what it needs, shows you a plan, builds it in steps you can see or try, and has each step checked by somebody who did not make it. You say yes, no, or what you dislike.
+A team of 173 agents for [Claude Code](https://code.claude.com/docs), for people who work alone. Say in one sentence what you want: a game, a website, a phone app, a program, a paper, a device, an answer from data, a 3D print. The team finds out what it needs, shows you a plan, builds it in steps you can see or try, and has each step checked by somebody who did not make it. You say yes, no, or what you dislike.
 
 An **agent** is a Claude with a job of its own, such as drawing, testing or law. You never have to know their names: the Claude you talk to, the **lead**, chooses them.
 
@@ -37,7 +37,7 @@ Close Claude Code completely, because an open session does not see new agents. T
 
 **Before you install:**
 
-- It changes Claude Code for **all** your projects: it adds a block of rules to `~/.claude/CLAUDE.md`, the agents, a library of about 95 MB, and three settings. Files of yours that it changes are copied first. [INSTALL.md](INSTALL.md) lists everything and says how to remove it.
+- It changes Claude Code for **all** your projects: it adds a block of rules to `~/.claude/CLAUDE.md`, the agents, a library of about 107 MB, and three settings. Files of yours that it changes are copied first. [INSTALL.md](INSTALL.md) lists everything and says how to remove it.
 - Agents use more of your plan: in our comparison mostly two to four times what plain Claude used. For small jobs they are not better: see [How good is it?](#how-good-is-it)
 - It was made and tried on Windows 11. Nobody has tried it on macOS or Linux yet.
 
@@ -68,7 +68,7 @@ State of 31 December 2026. Each agent of the core and the game department had on
 
 ## The team
 
-**122 agents, 335 ready-made skills on 38 shelves, 5 skills of our own.** A skill is a text that tells an agent how something is done well; a shelf is the list of skills for one field.
+**173 agents, 420 ready-made skills on 41 shelves, 5 skills of our own.** A skill is a text that tells an agent how something is done well; a shelf is the list of skills for one field.
 
 ```
 YOU  (idea, yes, no)
@@ -115,19 +115,46 @@ YOU  (idea, yes, no)
     │   ├── Quality    desktop-tester, desktop-performance
     │   └── Release    desktop-publisher, desktop-growth, desktop-community, desktop-video
     │
-    └── ACADEMIC, for school, university and research (23)
-        ├── Courses    academic-course-keeper, academic-transcriber, academic-note-maker, academic-tutor,
-        │              academic-problem-solver, academic-exam-maker, academic-planner
-        ├── Research   academic-paper-reader, academic-literature, academic-method, academic-data-analyst,
-        │              academic-interview-analyst, academic-ethics
-        ├── Writing    academic-writer, academic-editor, academic-source-keeper, academic-figure-maker,
-        │              academic-application-writer, academic-thesis-guide
-        └── Handing in academic-document-maker, academic-presenter, academic-journal-publisher, academic-examiner
+    ├── ACADEMIC, for school, university and research (23)
+    │   ├── Courses    academic-course-keeper, academic-transcriber, academic-note-maker, academic-tutor,
+    │   │              academic-problem-solver, academic-exam-maker, academic-planner
+    │   ├── Research   academic-paper-reader, academic-literature, academic-method, academic-data-analyst,
+    │   │              academic-interview-analyst, academic-ethics
+    │   ├── Writing    academic-writer, academic-editor, academic-source-keeper, academic-figure-maker,
+    │   │              academic-application-writer, academic-thesis-guide
+    │   └── Handing in academic-document-maker, academic-presenter, academic-journal-publisher, academic-examiner
+    │
+    ├── EMBEDDED, for devices: Arduino, ESP32, Raspberry Pi and others (16)
+    │   ├── Build      embedded-hardware-designer, embedded-wiring-guide, embedded-circuit-designer,
+    │   │              embedded-power-engineer, embedded-interface-designer
+    │   ├── Code       embedded-firmware-developer, embedded-linux-developer,
+    │   │              embedded-driver-developer, embedded-rtos-developer, embedded-connectivity,
+    │   │              embedded-control-engineer, embedded-ai-engineer, embedded-backend,
+    │   │              embedded-platform-engineer
+    │   ├── Quality    embedded-tester
+    │   └── Release    embedded-publisher
+    │
+    ├── DATA, for analysis, machine learning and AI (20)
+    │   ├── Data       data-planner, data-collector, data-engineer, data-annotator
+    │   ├── Answers    data-analyst, data-statistician, data-visual-designer, data-storyteller
+    │   ├── Models     data-ml-engineer, data-forecaster, data-deep-learner, data-vision-engineer,
+    │   │              data-audio-engineer, data-llm-engineer, data-ai-engineer
+    │   ├── Running    data-mlops-engineer, data-performance
+    │   ├── Quality    data-tester, data-model-auditor
+    │   └── Release    data-publisher
+    │
+    └── PRINT, for 3D printers (15)
+        ├── Plan       print-planner, print-measurer, print-material-engineer, print-art-director
+        ├── Model      print-designer, print-mechanism-designer, print-board-game-designer,
+        │              print-sculptor, print-mesh-engineer
+        ├── Print      print-slicer, print-machine-engineer, print-troubleshooter, print-finisher
+        ├── Quality    print-tester
+        └── Release    print-publisher
 ```
 
 One product, one department: each works with the core and its own people only. All departments are installed together, and one project may use several: a game that needs a site gets the web department for the site. The lead opens only the agents a job needs, and builds a small site itself.
 
-Without a department for a field, electronics for example, the lead works itself, with the core and the shelves.
+Without a department for a field, music as the product for example, the lead works itself, with the core and the shelves.
 
 What each agent does:
 
@@ -303,12 +330,93 @@ For courses, homework, papers and theses. Made for universities in Türkiye firs
 
 </details>
 
+<details>
+<summary><b>Embedded</b>, 16 agents</summary>
+
+It begins with the parts you have on the table and tells your hands which wire goes where, step by step with pictures.
+
+| Agent | For |
+| - | - |
+| `embedded-hardware-designer` | board, parts, pins, from what you have |
+| `embedded-wiring-guide` | which wire goes where, a picture for each step |
+| `embedded-circuit-designer` | own circuit boards (KiCad) |
+| `embedded-power-engineer` | battery, sleep, supply that holds |
+| `embedded-interface-designer` | buttons, lights, small screens |
+| `embedded-firmware-developer` | the program for Arduino, ESP32, Pico |
+| `embedded-linux-developer` | devices with Raspberry Pi |
+| `embedded-driver-developer` | parts without a ready library |
+| `embedded-rtos-developer` | many things at once, on time |
+| `embedded-connectivity` | Wi-Fi, Bluetooth, MQTT, LoRa, Matter |
+| `embedded-control-engineer` | motors, robots, control loops |
+| `embedded-ai-engineer` | recognising sounds, movement, pictures on the device |
+| `embedded-backend` | Home Assistant, readings, alarms |
+| `embedded-platform-engineer` | tools, loading, updates over the air |
+| `embedded-tester` | wiring against code, pulled plugs, hours of running |
+| `embedded-publisher` | CE, small series, manual, open project |
+
+</details>
+
+<details>
+<summary><b>Data</b>, 20 agents</summary>
+
+For questions to data, and for models and AI as the product itself. Chat inside a site or app belongs to that department.
+
+| Agent | For |
+| - | - |
+| `data-planner` | the question, the mark to beat, whether AI is needed |
+| `data-collector` | finds data, with licence |
+| `data-engineer` | cleans, joins, stores |
+| `data-annotator` | examples with right answers |
+| `data-analyst` | what happened, how much, where |
+| `data-statistician` | experiments, chance or real, causes |
+| `data-visual-designer` | charts and dashboards |
+| `data-storyteller` | the report somebody decides with |
+| `data-ml-engineer` | prediction from tables |
+| `data-forecaster` | what comes next, with a range |
+| `data-deep-learner` | own neural networks |
+| `data-vision-engineer` | pictures, objects, documents |
+| `data-audio-engineer` | speech and sounds |
+| `data-llm-engineer` | language models themselves, on the own computer too |
+| `data-ai-engineer` | assistants, agents, answers from documents |
+| `data-mlops-engineer` | keeps a model right every day |
+| `data-performance` | faster, smaller, cheaper |
+| `data-tester` | recalculates, looks for leaks, tries hard cases |
+| `data-model-auditor` | fair, private, duties such as the EU AI Act |
+| `data-publisher` | Hugging Face, Kaggle, demo |
+
+</details>
+
+<details>
+<summary><b>Print</b>, 15 agents</summary>
+
+For printers that melt plastic from a spool (FDM). It asks for exact sizes one at a time, makes a small test piece first, and measures the finished file again.
+
+| Agent | For |
+| - | - |
+| `print-planner` | pieces, material, hours, the page of the printer |
+| `print-measurer` | exact sizes from the real object |
+| `print-material-engineer` | which plastic, does it hold |
+| `print-art-director` | the look of figures, sets and products |
+| `print-designer` | parts that fit |
+| `print-mechanism-designer` | hinges, threads, gears, snap fits |
+| `print-board-game-designer` | inserts, trays, tiles, own games |
+| `print-sculptor` | figures and free shapes (Blender) |
+| `print-mesh-engineer` | finds ready models, repairs, cuts |
+| `print-slicer` | the file for the printer (OrcaSlicer) |
+| `print-machine-engineer` | the printer itself: care, calibration |
+| `print-troubleshooter` | a print that went wrong |
+| `print-finisher` | sanding, gluing, painting, putting together |
+| `print-tester` | sizes, fit, sliced file |
+| `print-publisher` | Printables, MakerWorld, selling |
+
+</details>
+
 ## Folders
 
 | Folder or file | What is in it |
 | - | - |
 | `brain.md` | rules of the lead |
-| `agents/core`, `agents/game`, `agents/web`, `agents/mobile`, `agents/desktop`, `agents/academic` | one file per agent |
+| `agents/core`, `agents/game`, `agents/web`, `agents/mobile`, `agents/desktop`, `agents/academic`, `agents/embedded`, `agents/data`, `agents/print` | one file per agent |
 | `skills/` | our own five: `kickoff`, `studio`, and the shared rules of the agents |
 | `library/` | ready-made skills of others. A shelf (`<field>.md`) lists what fits a field |
 | `system/` | helpers: updates of skills, status line, web scan, opening Krita and Blender, connecting one project to a service, the guard, typing out recordings |
@@ -326,10 +434,10 @@ Something is broken or unclear, or a skill in the library is yours and you want 
 
 ## Whose work
 
-The agents are our own texts, written after reading the large open collections: [CREDITS.md](CREDITS.md). Of the 335 skills 313 are unchanged copies, four of them without some of their files. 21 were changed or put together by us from the texts of others, and one is our own. Each folder belongs to its author and keeps its licence. Five have no licence file: their authors state MIT, and [library/NOTICES.md](library/NOTICES.md) names them.
+The agents are our own texts, written after reading the large open collections: [CREDITS.md](CREDITS.md). Of the 420 skills 383 are unchanged copies, ten of them without some of their files. 32 were changed or put together by us from the texts of others, and five are our own. Each folder belongs to its author and keeps its licence. Five have no licence file: their authors state MIT, and [library/NOTICES.md](library/NOTICES.md) names them.
 
 **Licence.** Our own texts and programs are [MIT](LICENSE). The skills in `library/skills` are **not** covered by it: they keep the licences of their authors, some of them GPL or CC BY-SA, and some pictures, logos and code files have a licence of their own. Read [library/NOTICES.md](library/NOTICES.md) before you take something from there into a product.
 
-**Use it fairly.** The academic agents make drafts and help you study: follow the rules of your school on AI, and name the help where they ask for it. Record and transcribe people only with their permission. The web scan refuses every address except your own computer: use it only on your own software.
+**Use it fairly.** The academic agents make drafts and help you study: follow the rules of your school on AI, and name the help where they ask for it. Record and transcribe people only with their permission. The web scan refuses every address except your own computer: use it only on your own software. Devices and prints can hurt: no agent gives instructions for mains voltage or for parts that hold people, and a 3D printer is never started by an agent.
 
 Not affiliated with, sponsored or endorsed by Anthropic. Claude and Claude Code are trademarks of Anthropic. All other names and logos belong to their owners.
