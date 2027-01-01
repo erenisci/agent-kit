@@ -18,7 +18,7 @@ updated: 2027-01-01
 ## Next
 
 - All exams, the choices of the user and the trials on a real Android phone and iPhone are done (31 December 2026). Texts of all agents read and repaired, clean installation tried.
-- The short exams of the three new departments are done too (1 January 2027). Now a last look at the agents changed since, file structure and README, licences, `security`, then the first push, with the user's yes. About and topics after it.
+- The three new departments are examined, their licences checked, the guides brought up to date, and the whole read by `reviewer` in three rounds (1 January 2027). Left: `security`, then the first push, with the user's yes. About and topics after it.
 
 ## Known faults
 
