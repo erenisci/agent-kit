@@ -17,7 +17,7 @@ const servers = {
   designlang: { for: "web-art-director", does: "reads colours, type and spacing out of a public page, to learn from it", need: "", ...local("designlang@13.4.1", "mcp") },
   a11y: { for: "web-tester", does: "axe-core on a page: accessibility faults a machine can find", need: "", ...local("a11y-mcp@1.1.1") },
   next: { for: "web-frontend, web-platform-engineer", does: "sees errors and routes of a running Next.js (16 or newer)", need: "", env: { NEXT_TELEMETRY_DISABLED: "1" }, ...local("next-devtools-mcp@0.4.2") },
-  database: { for: "web-database, web-backend, mobile-backend, desktop-backend", does: "looks into Postgres, MySQL, MariaDB, SQL Server, SQLite. Reading only", need: "DATABASE_URL_READONLY in the environment", ...local("@bytebase/dbhub@2.9.0", "--config", "dbhub.toml"), file: "database" },
+  database: { for: "web-database, web-backend, mobile-backend, desktop-backend, data-engineer, data-analyst", does: "looks into Postgres, MySQL, MariaDB, SQL Server, SQLite. Reading only", need: "DATABASE_URL_READONLY in the environment", ...local("@bytebase/dbhub@2.9.0", "--config", "dbhub.toml"), file: "database" },
   shopify: { for: "web-cms", does: "Shopify's documentation, and checks Liquid and GraphQL", need: "", env: { OPT_OUT_INSTRUMENTATION: "true" }, ...local("@shopify/dev-mcp@1.19.8") },
   astro: { for: "web-frontend", does: "current documentation of Astro", need: "", ...online("https://mcp.docs.astro.build/mcp") },
   nuxt: { for: "web-frontend", does: "current documentation of Nuxt", need: "", ...online("https://nuxt.com/mcp") },
@@ -27,7 +27,20 @@ const servers = {
   "microsoft-learn": { for: "desktop-native-developer, desktop-publisher", does: "current documentation of Windows, the Microsoft Store and .NET", need: "", ...online("https://learn.microsoft.com/api/mcp") },
   zotero: { for: "academic-source-keeper, academic-literature", does: "your own library of sources in Zotero on this computer", need: "Zotero 7 or newer, open, with Settings > Advanced > Allow other applications", env: { ZOTERO_LOCAL: "true" }, uvx: ["--from", "zotero-mcp-server==0.18.0", "zotero-mcp"] },
   anki: { for: "academic-exam-maker, academic-tutor", does: "cards into your decks in Anki", need: "Anki, open, with the add-on AnkiConnect", ...local("@ankimcp/anki-mcp-server@0.28.1", "--stdio") },
+  platformio: { for: "embedded-platform-engineer, embedded-firmware-developer, embedded-tester", does: "builds, loads onto the board and reads the serial port with PlatformIO", need: "PlatformIO on this computer and a board on the cable", ...local("platformio-mcp@3.1.0") },
+  arduino: { for: "embedded-firmware-developer, embedded-tester", does: "the same with Arduino CLI, and looks up boards and pins", need: "arduino-cli on this computer", ...local("arduino-mcp-server@0.2.8") },
+  wokwi: { for: "embedded-tester, embedded-firmware-developer", does: "runs the program on a simulated board with its wiring, without hardware", need: "wokwi-cli on this computer and WOKWI_CLI_TOKEN in the environment. The program is sent to Wokwi", run: ["wokwi-cli", "mcp"] },
+  "home-assistant": { for: "embedded-backend", does: "sees and changes a smart home: devices, automations, dashboards", need: "uv, HOMEASSISTANT_URL and HOMEASSISTANT_TOKEN in the environment (better of an own account)", uvx: ["ha-mcp==10.0.1"] },
+  ros: { for: "embedded-control-engineer", does: "talks to a robot with ROS through rosbridge. It can move it", need: "uv, and rosbridge running on the robot", uvx: ["ros-mcp==3.1.2"] },
+  duckdb: { for: "data-analyst, data-engineer, data-tester", does: "questions in SQL to one DuckDB file. Reading only", need: "uv, value = path of the .duckdb file", value: /\.(duckdb|db)$/, uvx: ["mcp-server-motherduck==1.1.1", "--db-path", "{value}"] },
+  jupyter: { for: "data-analyst, data-ml-engineer, data-deep-learner", does: "works in a running Jupyter notebook, cell by cell", need: "uv, a Jupyter on localhost:8888 and JUPYTER_TOKEN in the environment", env: { JUPYTER_URL: "http://localhost:8888" }, uvx: ["jupyter-mcp-server==2.3.17"] },
+  build123d: { for: "print-designer, print-mechanism-designer", does: "builds and changes exact 3D parts step by step, with pictures and sizes. It runs Python without protection", need: "uv, about 1 GB the first time", uvx: ["--python", "3.12", "build123d-mcp==0.4.0"] },
+  klipper: { for: "print-machine-engineer, print-troubleshooter", does: "reads state, temperatures and history of a 3D printer with Klipper. Reading only, except an emergency stop", need: "uv, value = address of Moonraker such as http://192.168.1.50:7125", value: /^https?:\/\//, env: { MOONRAKER_URL: "{value}", KLIPPER_MCP_READ_ONLY: "1" }, uvx: ["--from", "git+https://github.com/MaxEllis/klipper-mcp@7329f3599c17cdf7122bc1237b214b42ad575478", "klipper-mcp"] },
+  mlflow: { for: "data-mlops-engineer, data-ml-engineer", does: "runs, numbers and models in MLflow. It can delete them", need: "uv, value = address of the MLflow server", value: /^https?:\/\//, env: { MLFLOW_TRACKING_URI: "{value}" }, uvx: ["--from", "mlflow[mcp]==3.19.0", "mlflow", "mcp", "run"] },
   // your own account
+  espressif: { for: "embedded-firmware-developer, embedded-hardware-designer, embedded-driver-developer", does: "searches the documentation of Espressif (ESP32)", need: "login", ...online("https://mcp.espressif.com/docs") },
+  huggingface: { for: "data-deep-learner, data-llm-engineer, data-vision-engineer, data-collector", does: "searches models, data sets and papers on Hugging Face", need: "login", ...online("https://huggingface.co/mcp?login") },
+  kaggle: { for: "data-collector, data-ml-engineer", does: "data sets, competitions and notebooks on Kaggle", need: "login", ...online("https://www.kaggle.com/mcp") },
   supabase: { for: "web-database, web-backend, mobile-backend, desktop-backend", does: "tables, logs and documentation of one Supabase project. Reading only", need: "login, value = project reference", value: /^[a-z0-9]{15,30}$/, url: "https://mcp.supabase.com/mcp?project_ref={value}&read_only=true" },
   stripe: { for: "web-payments, desktop-payments", does: "Stripe's documentation and your account. Choose the sandbox when you sign in", need: "login", ...online("https://mcp.stripe.com") },
   polar: { for: "web-payments, desktop-payments", does: "Polar's sandbox: products, orders, licence keys. No real money", need: "login", ...online("https://mcp.polar.sh/mcp/polar-sandbox") },
@@ -54,7 +67,7 @@ const die = (text) => { console.error(text); process.exit(1); };
 const windows = process.platform === "win32";
 
 if (command === "list") {
-  for (const [title, test] of [["Without an account", (s) => !/login|uv,/.test(s.need)], ["With your own account", (s) => /login|uv,/.test(s.need)]]) {
+  for (const [title, test] of [["Without an account", (s) => !/login|Google/.test(s.need)], ["With your own account", (s) => /login|Google/.test(s.need)]]) {
     console.log(`\n${title}`);
     for (const [key, s] of Object.entries(servers).filter(([, s]) => test(s))) console.log(`  ${key.padEnd(16)} ${s.does}. For ${s.for}${s.need ? `. Needs ${s.need}` : ""}`);
   }
@@ -73,7 +86,7 @@ if (s.url) args.push("--transport", "http", name, fill(s.url));
 else {
   args.push(name);
   for (const [key, text] of Object.entries(s.env ?? {})) args.push("-e", `${key}=${fill(text)}`);
-  args.push("--", ...(s.npx ? [...(windows ? ["cmd", "/c"] : []), "npx", "-y", ...s.npx] : ["uvx", ...s.uvx]));
+  args.push("--", ...(s.run ? s.run : s.npx ? [...(windows ? ["cmd", "/c"] : []), "npx", "-y", ...s.npx] : ["uvx", ...s.uvx.map(fill)]));
 }
 console.log(`claude ${args.join(" ")}`);
 if (command === "show") process.exit(0);

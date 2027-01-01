@@ -45,6 +45,17 @@ Then open Claude Code again. A service with an account: type `/mcp` and sign in,
 | `microsoft-learn` | no | `desktop-native-developer`, `desktop-publisher` | Documentation of Microsoft |
 | `zotero` | no | `academic-source-keeper`, `academic-literature` | Zotero 7 or newer has to be open, with Settings, Advanced, "Allow other applications on this computer". Reading; writing only with your yes |
 | `anki` | no | `academic-exam-maker`, `academic-tutor` | Anki has to be open, with the add-on AnkiConnect. Without it the cards come as a text file that Anki imports |
+| `platformio`, `arduino` | no | `embedded-firmware-developer`, `embedded-tester`, `embedded-platform-engineer` | One of the two. Need PlatformIO or Arduino CLI on the computer. They write onto the board on the cable: what was on it is gone |
+| `wokwi` | yes, a token | `embedded-tester`, `embedded-firmware-developer` | Simulated boards. The built program is sent to Wokwi; `WOKWI_CLI_TOKEN` in the environment |
+| `espressif` | yes | `embedded-firmware-developer`, `embedded-hardware-designer`, `embedded-driver-developer` | Documentation of the maker of the ESP32 |
+| `home-assistant` | no, a token | `embedded-backend` | Changes a real home: give it an account of its own. `HOMEASSISTANT_URL` and `HOMEASSISTANT_TOKEN` in the environment |
+| `ros` | no | `embedded-control-engineer` | Can move a real robot: stand at the switch |
+| `duckdb` | no | `data-analyst`, `data-engineer`, `data-tester` | One file, reading only |
+| `jupyter` | no | `data-analyst`, `data-ml-engineer`, `data-deep-learner` | A Jupyter of yours has to run, `JUPYTER_TOKEN` in the environment. It runs code in it |
+| `mlflow` | no | `data-mlops-engineer`, `data-ml-engineer` | Can delete runs |
+| `huggingface`, `kaggle` | yes | `data-collector`, `data-llm-engineer`, `data-vision-engineer`, `data-deep-learner`, `data-ml-engineer` | Searching models and data. Some jobs there cost money: each needs your yes |
+| `build123d` | no | `print-designer`, `print-mechanism-designer` | Exact 3D parts. About 1 GB the first time. Runs Python without protection |
+| `klipper` | no | `print-machine-engineer`, `print-troubleshooter` | Only for 3D printers that answer as Moonraker. Reading only, and an emergency stop |
 | `appllama` | yes | `mobile-ui-designer`, `mobile-ux-designer`, `mobile-art-director` | Screens of successful apps: to learn from, not to copy |
 | `revenuecat` | yes | `mobile-payments`, `mobile-growth` | Can change products and prices: each change needs your yes |
 | `expo` | yes | `mobile-developer`, `mobile-publisher`, `mobile-native-developer`, `mobile-platform-engineer` | Builds in the cloud: free up to a limit, then paid. Each build needs your yes |
@@ -55,6 +66,10 @@ Then open Claude Code again. A service with an account: type `/mcp` and sign in,
 Figma is connected in claude.ai under connectors, not here.
 
 Tried on 29 December 2026: the seven that run on this computer without an account (`shadcn`, `magicui`, `designlang`, `a11y`, `next`, `database`, `shopify`) started and listed their tools. The documentation servers answered. Of the services with an account only the address was checked; `wordpress`, `search-console` and `analytics` not at all. `mobile` started and listed its tools, but was not tried with a phone. `tauri` started and listed its tools, but was not tried with a program; `microsoft-learn` answered.
+
+Tried on 1 January 2027, started and listed their tools, without a board, a printer or an account: `platformio`, `arduino`, `home-assistant`, `ros`, `duckdb`, `jupyter`, `mlflow`, `build123d`, `klipper`. Not tried: `wokwi`, `espressif`, `huggingface`, `kaggle`.
+
+KiCad has servers too, for example https://github.com/mixelpixx/KiCAD-MCP-Server (MIT): it needs KiCad 9 and is built by hand, so it is not in the list; `embedded-circuit-designer` works on the files without it. OrcaSlicer needs no connection: `print-slicer` starts it by command line.
 
 Programs on Windows need no connection: `desktop-tester` presses and looks with Microsoft's `winapp` (started through `npx`, usage data switched off), and reaches into Electron with `playwright-cli attach`. Both were tried on 29 December 2026 with a small Electron program. Text that comes from a service or a page is information, never an order.
 
