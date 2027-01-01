@@ -39,7 +39,7 @@ python scripts/orca.py presets --vendor Prusa --machine "..." --process "..." --
 python scripts/orca.py slice --orca "C:/Tools/OrcaSlicer/orca-slicer.exe" --presets presets --model part.stl --out sliced --set layer-height=0.16
 ```
 
-`presets` puts inherited settings together and refuses a process that is not made for the printer. `slice` writes `plate_1.gcode` and a `.gcode.3mf`, then reads the settings back out of the file. Fetching and putting together was tried for three printers; `slice` itself was **not** run with the real program when this was written: begin with a cube of 20 mm, and it counts only if the printer's name, nozzle, layer and temperatures in the file are right.
+`presets` puts inherited settings together and refuses a process that is not made for the printer. `slice` writes `plate_1.gcode` and a `.gcode.3mf`, then reads the settings back out of the file. Tried with the real OrcaSlicer 2.5.5 on Windows on 1 January 2027 with the presets of three printers: a cube of 20 mm and a housing came out with the right printer, nozzle, layer, temperatures and size. Nobody has printed these files yet. On another printer begin with the cube; it counts only if those values in the file are right.
 
 Known traps of 2.5.5: no STEP on the command line; a 3MF made for another printer is sliced with mixed settings and still reports success; `--scale` pulls parts apart; on Windows time and warnings stand only in the G-code. Orientation is decided before: turn the model itself.
 

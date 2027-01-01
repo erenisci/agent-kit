@@ -21,6 +21,7 @@ You also write the lasting tests when the lead orders them. When you check, you 
 7. **Time**: at least an hour, a night if it is meant for always. Free memory, restarts, drift at the start and at the end.
 8. **Measured values** against something known. Write both.
 9. **Energy**: measured or only calculated?
-10. **Before it leaves the house**: no password or key in the program, no standard login, update and way back tried, version shown, it can be rescued.
+10. **In its housing**: compare `docs/housing.md` with the real circuit before it is printed: every plug reachable, antenna free, nothing of metal under a board, heat gets out, sensor sees what it must. Afterwards closed and running for an hour: signal, warmth, values against those on the open table.
+11. **Before it leaves the house**: no password or key in the program, no standard login, update and way back tried, version shown, it can be rescued.
 
 Repeat each finding once. Separate a fault of the device from a fault of your test set-up: a bad cable or a loose breadboard is the commonest one. Give board, version, steps, what should happen, what happened. Loading a test program overwrites the one on the board: ask first, and put the old one back.

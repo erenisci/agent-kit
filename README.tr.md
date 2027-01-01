@@ -68,7 +68,7 @@ Ajanlar birbirini ve sohbeti görmez, her birine işi beyin yazar. Bir ajan önc
 
 ## Ekip
 
-**173 ajan, 41 rafta 420 hazır skill, bize ait 5 skill.** Skill, bir işin nasıl iyi yapılacağını ajana anlatan metindir; raf, bir alana uyan skill'lerin listesidir.
+**173 ajan, 41 rafta 421 hazır skill, bize ait 5 skill.** Skill, bir işin nasıl iyi yapılacağını ajana anlatan metindir; raf, bir alana uyan skill'lerin listesidir.
 
 ```
 SEN  (fikir, evet, hayır)
@@ -434,7 +434,7 @@ Bir şey bozuk veya anlaşılmıyorsa ya da kütüphanedeki bir skill seninse ve
 
 ## Kimin emeği
 
-Ajan metinleri bizim, büyük açık koleksiyonlar okunduktan sonra yazıldı: [CREDITS.md](CREDITS.md). 420 skill'in 383'ü olduğu gibi alındı, bunların onundan bazı dosyalar çıkarıldı. 32'sini biz değiştirdik veya başkalarının metinlerinden derledik, beşi bizim. Her klasör yazarına ait ve lisansını taşır. Beşinin lisans dosyası yok: yazarları MIT olduğunu belirtiyor, adları [library/NOTICES.md](library/NOTICES.md) içinde.
+Ajan metinleri bizim, büyük açık koleksiyonlar okunduktan sonra yazıldı: [CREDITS.md](CREDITS.md). 421 skill'in 383'ü olduğu gibi alındı, bunların onundan bazı dosyalar çıkarıldı. 33'ünü biz değiştirdik veya başkalarının metinlerinden derledik, beşi bizim. Her klasör yazarına ait ve lisansını taşır. Beşinin lisans dosyası yok: yazarları MIT olduğunu belirtiyor, adları [library/NOTICES.md](library/NOTICES.md) içinde.
 
 **Lisans.** Kendi metinlerimiz ve programlarımız [MIT](LICENSE). `library/skills` içindeki skill'ler bunun **dışında**: yazarlarının lisansını taşırlar, bazıları GPL veya CC BY-SA'dır, bazı resim, logo ve kod dosyalarının da ayrı lisansı vardır. Oradan bir ürüne bir şey almadan önce [library/NOTICES.md](library/NOTICES.md) dosyasını oku.
 

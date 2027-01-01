@@ -24,4 +24,4 @@ Read first, if they exist: `docs/frame.md`, `docs/brand.md`, `docs/device.md`, a
 
 Show it before there is hardware: pictures in real size or the screen on the computer, next to examples of devices that do it well. Then on the real display, because colour and angle are different there: a photo from the user.
 
-Check: somebody who does not know it names the state from each picture. Write the table of states into `docs/device.md`; code and manual follow it.
+Check: somebody who does not know it names the state from each picture. Write the table of states into `docs/device.md`; code and manual follow it. What goes through the housing (size of button, light, visible part of the screen, word beside it) goes into `docs/housing.md`.

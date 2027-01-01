@@ -6,6 +6,7 @@ Open `skills/<name>/SKILL.md` next to this file. Paths inside a skill start at i
 | - | - | - |
 | monoradio102--breadboard-viewer | Draws the breadboard step by step and checks the connections: board, parts, wires in their colours. With Uno, Nano, Pico, Raspberry Pi, ESP32. | 1690 |
 | wedsamuel1230--embedded-engineering | 26 guides in one: board and pins, wiring safety, power, Arduino CLI, MicroPython, Pico, Raspberry Pi as a device, faults, sensors, updates, tests, housing. Start here. | 722 |
+| alexlenk--electronics-enclosure | Sizes of common boards, breadboards and sensors (`references/components`), and what a housing needs from them. The print department builds with it. | 3071 |
 | alirezarezvani--embedded-iot-mentor | From the idea to the first device: which board, which tools, which plan, before parts are bought. | 2563 |
 | tonylofgren--esphome | ESPHome: a sensor or switch for the smart home without writing code. Ready files for many parts. | 6632 |
 | homeassistant-ai--home-assistant | Home Assistant: automations, helpers, dashboards, renaming without breaking things. | 6159 |
