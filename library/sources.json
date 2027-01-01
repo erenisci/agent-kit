@@ -2199,12 +2199,6 @@
   "commit": "a59341a672191f53d63157755606af3c3c3b2194",
   "kitCommit": "a59341a672191f53d63157755606af3c3c3b2194"
  },
- "huggingface--train-sentence-transformers": {
-  "repo": "huggingface/skills",
-  "path": "skills/train-sentence-transformers",
-  "commit": "a59341a672191f53d63157755606af3c3c3b2194",
-  "kitCommit": "a59341a672191f53d63157755606af3c3c3b2194"
- },
  "huggingface--huggingface-vision-trainer": {
   "repo": "huggingface/skills",
   "path": "skills/huggingface-vision-trainer",
@@ -2245,7 +2239,10 @@
   "repo": "duckdb/duckdb-skills",
   "path": "skills",
   "commit": "44dfbbb414e54187964a2212eae28495f6ae21d9",
-  "kitCommit": "44dfbbb414e54187964a2212eae28495f6ae21d9"
+  "kitCommit": "44dfbbb414e54187964a2212eae28495f6ae21d9",
+  "without": [
+   "read-memories"
+  ]
  },
  "marimo-team--marimo-notebook": {
   "repo": "marimo-team/skills",

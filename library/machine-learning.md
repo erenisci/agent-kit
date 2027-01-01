@@ -13,13 +13,13 @@ Open `skills/<name>/SKILL.md` next to this file. Paths inside a skill start at i
 | k-dense--pytorch-lightning | Own networks in PyTorch without repeating the same code. | 2617 |
 | orchestra-research--ml-training-recipes | What to try first when training a network, and what to do when it does not learn. | 2870 |
 | k-dense--transformers | Ready models for text, pictures, sound: loading, using, fine-tuning. | 2861 |
-| agent-kit--local-models | Small graphics card: does it fit, Ollama, GGUF, training with LoRA in 4 bit, **and training elsewhere** on Kaggle, Colab or a rented card. | 1754 |
+| agent-kit--local-models | Small graphics card: does it fit, Ollama, GGUF, training with LoRA in 4 bit, **and training elsewhere** on Kaggle, Colab or a rented card. | 1755 |
 | kaggle--kaggle-cli | Sending a training to Kaggle and fetching the result, data sets, competitions. | 1191 |
 | googlecolab--colab-operator | Google Colab from the command line. Linux and macOS only; on Windows take the connection `colab`. | 2912 |
 | huggingface--hf-mem | How much memory a model takes, before it is loaded. | 483 |
 | huggingface--trl-training | Fine-tuning language models: examples, preferences, rewards. | 1100 |
-| huggingface--train-sentence-transformers | Search by meaning for an own subject or language. | 2652 |
-| huggingface--huggingface-vision-trainer | Finding and naming things in pictures. Written for rented machines of Hugging Face, which cost money. | 7691 |
+| huggingface--train-sentence-transformers | Search by meaning for an own subject or language. | 2673 |
+| huggingface--huggingface-vision-trainer | Finding and naming things in pictures. Written for rented machines of Hugging Face, which cost money. Its examples publish the model (`--push_to_hub`): leave that out. | 7691 |
 | huggingface--huggingface-datasets | Looking into data sets on the Hub without loading them. | 1167 |
 | huggingface--hf-cli | Models and data from and to the Hub. Uploading only with a yes. | 2392 |
 | huggingface--huggingface-trackio | Writing down every run: settings, curves, results. | 1311 |

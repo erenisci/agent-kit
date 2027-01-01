@@ -32,12 +32,12 @@ const servers = {
   wokwi: { for: "embedded-tester, embedded-firmware-developer", does: "runs the program on a simulated board with its wiring, without hardware", need: "wokwi-cli on this computer and WOKWI_CLI_TOKEN in the environment. The program is sent to Wokwi", run: ["wokwi-cli", "mcp"] },
   "home-assistant": { for: "embedded-backend", does: "sees and changes a smart home: devices, automations, dashboards", need: "uv, HOMEASSISTANT_URL and HOMEASSISTANT_TOKEN in the environment (better of an own account)", uvx: ["ha-mcp==10.0.1"] },
   ros: { for: "embedded-control-engineer", does: "talks to a robot with ROS through rosbridge. It can move it", need: "uv, and rosbridge running on the robot", uvx: ["ros-mcp==3.1.2"] },
-  duckdb: { for: "data-analyst, data-engineer, data-tester", does: "questions in SQL to one DuckDB file. Reading only", need: "uv, value = path of the .duckdb file", value: /\.(duckdb|db)$/, uvx: ["mcp-server-motherduck==1.1.1", "--db-path", "{value}"] },
+  duckdb: { for: "data-analyst, data-engineer, data-tester", does: "questions in SQL to one DuckDB file. Reading only", need: "uv, value = path of the .duckdb file", value: /\.(duckdb|db)$/, uvx: ["mcp-server-motherduck==1.1.1", "--db-path", "{value}", "--init-sql", "SET enable_external_access=false; SET lock_configuration=true"] },
   jupyter: { for: "data-analyst, data-ml-engineer, data-deep-learner", does: "works in a running Jupyter notebook, cell by cell", need: "uv, a Jupyter on localhost:8888 and JUPYTER_TOKEN in the environment", env: { JUPYTER_URL: "http://localhost:8888" }, uvx: ["jupyter-mcp-server==2.3.17"] },
   build123d: { for: "print-designer, print-mechanism-designer", does: "builds and changes exact 3D parts step by step, with pictures and sizes. It runs Python without protection", need: "uv, about 1 GB the first time", uvx: ["--python", "3.12", "build123d-mcp==0.4.0"] },
-  klipper: { for: "print-machine-engineer, print-troubleshooter", does: "reads state, temperatures and history of a 3D printer with Klipper. Reading only, except an emergency stop", need: "uv, value = address of Moonraker such as http://192.168.1.50:7125", value: /^https?:\/\//, env: { MOONRAKER_URL: "{value}", KLIPPER_MCP_READ_ONLY: "1" }, uvx: ["--from", "git+https://github.com/MaxEllis/klipper-mcp@7329f3599c17cdf7122bc1237b214b42ad575478", "klipper-mcp"] },
+  klipper: { for: "print-machine-engineer, print-troubleshooter", does: "reads state, temperatures and history of a 3D printer with Klipper. Reading only, except an emergency stop", need: "uv, value = address of Moonraker such as http://192.168.1.50:7125", value: /^https?:\/\/[^@]+$/, env: { MOONRAKER_URL: "{value}", KLIPPER_MCP_READ_ONLY: "1" }, uvx: ["--from", "git+https://github.com/MaxEllis/klipper-mcp@7329f3599c17cdf7122bc1237b214b42ad575478", "klipper-mcp"] },
   colab: { for: "data-deep-learner, data-llm-engineer, data-vision-engineer, data-audio-engineer", does: "works in a Google Colab notebook that is open in your browser: cells, graphics card of Google. What you put there leaves this computer", need: "uv, a browser on this computer signed in to Google", uvx: ["--python", "3.13", "--from", "git+https://github.com/googlecolab/colab-mcp@b9ab3899e0f1fa493390b1fd6d54aa2e464ecdf1", "colab-mcp"] },
-  mlflow: { for: "data-mlops-engineer, data-ml-engineer", does: "runs, numbers and models in MLflow. It can delete them", need: "uv, value = address of the MLflow server", value: /^https?:\/\//, env: { MLFLOW_TRACKING_URI: "{value}" }, uvx: ["--from", "mlflow[mcp]==3.19.0", "mlflow", "mcp", "run"] },
+  mlflow: { for: "data-mlops-engineer, data-ml-engineer", does: "runs, numbers and models in MLflow. It can delete them", need: "uv, value = address of the MLflow server", value: /^https?:\/\/[^@]+$/, env: { MLFLOW_TRACKING_URI: "{value}" }, uvx: ["--from", "mlflow[mcp]==3.19.0", "mlflow", "mcp", "run"] },
   // your own account
   espressif: { for: "embedded-firmware-developer, embedded-hardware-designer, embedded-driver-developer", does: "searches the documentation of Espressif (ESP32)", need: "login", ...online("https://mcp.espressif.com/docs") },
   huggingface: { for: "data-deep-learner, data-llm-engineer, data-vision-engineer, data-collector", does: "searches models, data sets and papers on Hugging Face", need: "login", ...online("https://huggingface.co/mcp?login") },
@@ -89,7 +89,7 @@ else {
   for (const [key, text] of Object.entries(s.env ?? {})) args.push("-e", `${key}=${fill(text)}`);
   args.push("--", ...(s.run ? s.run : s.npx ? [...(windows ? ["cmd", "/c"] : []), "npx", "-y", ...s.npx] : ["uvx", ...s.uvx.map(fill)]));
 }
-console.log(`claude ${args.join(" ")}`);
+console.log(`claude ${args.map((a) => (/[ ;&]/.test(a) ? `"${a}"` : a)).join(" ")}`);
 if (command === "show") process.exit(0);
 
 if (s.file === "database" && !fs.existsSync("dbhub.toml")) {

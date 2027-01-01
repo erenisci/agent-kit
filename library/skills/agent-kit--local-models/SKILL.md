@@ -11,7 +11,7 @@ Checked against the documentation of llama.cpp, Ollama, PEFT and TRL on 1 Januar
 ## Does it fit
 
 - Ask first: `nvidia-smi --query-gpu=name,memory.total,memory.used --format=csv`. The screen itself takes some hundred MB. Other programs with the card (Blender, an engine, a picture model) are closed before.
-- Then count: `uvx hf-mem <org/model> -o json --gpu-memory 4` (`library/skills/huggingface--hf-mem`). By hand: parameters x bytes for each. 16 bit = 2, 8 bit = 1, 4 bit about 0.55 to 0.6. Plus the context, which grows with its length, plus about half a GB.
+- Then count: `uvx hf-mem==1.1.5 <org/model> -o json --gpu-memory 4` (`library/skills/huggingface--hf-mem`). By hand: parameters x bytes for each. 16 bit = 2, 8 bit = 1, 4 bit about 0.55 to 0.6. Plus the context, which grows with its length, plus about half a GB.
 - 4 GB: about 3 to 4 billion parameters in 4 bit with a short context. 8 GB: 7 to 8 billion. What does not fit runs partly on the processor: correct but several times slower.
 - Measure, do not believe: seconds to the first word, words a second, memory at the highest point, temperature after ten minutes.
 

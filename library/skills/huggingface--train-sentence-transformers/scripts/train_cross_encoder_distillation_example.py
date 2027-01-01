@@ -241,13 +241,8 @@ def main() -> None:
         logging.info("SMOKE_TEST=1: skipping Hub push")
         return
 
-    try:
-        commit_url = model.push_to_hub(RUN_NAME)
-        logging.info(f"Pushed model to {commit_url.rsplit('/commit/', 1)[0]}")
-    except Exception:
-        import traceback
-
-        logging.error(f"Hub push failed:\n{traceback.format_exc()}")
+    # Changed by agent-kit on 1 January 2027: the script published the model here, for everybody to see.
+    # Publishing is a step of its own, with the yes of the user: model.push_to_hub(RUN_NAME, private=True)
 
 
 if __name__ == "__main__":

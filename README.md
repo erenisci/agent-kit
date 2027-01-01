@@ -436,7 +436,7 @@ Something is broken or unclear, or a skill in the library is yours and you want 
 
 ## Whose work
 
-The agents are our own texts, written after reading the large open collections: [CREDITS.md](CREDITS.md). Of the 423 skills 385 are unchanged copies, ten of them without some of their files. 33 were changed or put together by us from the texts of others, and five are our own. Each folder belongs to its author and keeps its licence. Five have no licence file: their authors state MIT, and [library/NOTICES.md](library/NOTICES.md) names them.
+The agents are our own texts, written after reading the large open collections: [CREDITS.md](CREDITS.md). Of the 423 skills 384 are unchanged copies, eleven of them without some of their files. 34 were changed or put together by us from the texts of others, and five are our own. Each folder belongs to its author and keeps its licence. Five have no licence file: their authors state MIT, and [library/NOTICES.md](library/NOTICES.md) names them.
 
 **Licence.** Our own texts and programs are [MIT](LICENSE). The skills in `library/skills` are **not** covered by it: they keep the licences of their authors, some of them GPL or CC BY-SA, and some pictures, logos and code files have a licence of their own. Read [library/NOTICES.md](library/NOTICES.md) before you take something from there into a product.
 

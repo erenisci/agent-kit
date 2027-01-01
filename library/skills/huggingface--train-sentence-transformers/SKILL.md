@@ -5,6 +5,8 @@ description: Train or fine-tune sentence-transformers models across `SentenceTra
 
 # Train a sentence-transformers Model
 
+> Changed by agent-kit on 1 January 2027: nothing is published at the end of a run. Uploading a model is a step of its own, only with the yes of the user, and private.
+
 **This SKILL.md is a router, not a manual.** It tells you which references and example scripts to load for your task. The actual content (recommended losses, evaluators, training-script structure, model selection, training-arg knobs, troubleshooting) lives in `references/` and `scripts/`.
 
 **Do not synthesize a training script from this file alone.** Open the per-type production template (`scripts/train_<type>_example.py`) and copy it as your starting point. The templates contain load-bearing scaffolding (autocast helper, model-card class, logger silencing list, `force=True`, `seed`, TF32, version-compatible imports, named-evaluator metric handling) that prior agent runs have repeatedly missed when rolling their own from a synthesized snippet.
@@ -71,7 +73,7 @@ Tiebreakers when the request is ambiguous: "embedding model" / "vector search" /
 Override only if the user specifies otherwise:
 - **Local execution.** Pitch HF Jobs only if local hardware can't fit the job.
 - **Single run.** After it completes, propose experimentation if the user would benefit (weak/marginal verdict, "see how high you can push it" framing, etc.). Iteration rules in `references/training_args.md` (Experimentation section).
-- **Public Hub push at end-of-run, wrapped in try-except.** On HF Jobs (ephemeral env) ALSO enable in-trainer push (`push_to_hub=True` + `hub_strategy="every_save"`). Details in `references/hf_jobs_execution.md`.
+- **No Hub push.** The model is saved on this computer. On HF Jobs, where the machine is deleted afterwards, a push needs the yes of the user and `private=True` (`hub_private_repo=True` in the trainer). Details in `references/hf_jobs_execution.md`.
 
 ## 4. Constraints the produced script must satisfy
 
@@ -81,7 +83,7 @@ These are non-negotiable contracts. Implementation lives in the production templ
 - Emit a single end-of-run line: `VERDICT: WIN|MARGINAL|REGRESSION | score=... | baseline=... | delta=...`. A monitor scrapes for this.
 - Silence `httpx`, `httpcore`, `huggingface_hub`, `urllib3`, `filelock`, `fsspec` to WARNING (otherwise HF download URLs flood the agent's context).
 - Tee logs to `logs/{RUN_NAME}.log`.
-- End with `model.push_to_hub(...)` wrapped in `try/except`.
+- End with `model.save_pretrained(...)`. No `push_to_hub`.
 - Smoke-test before any long run (`max_steps=1` + tiny dataset slice). The production templates show one common pattern (`SMOKE_TEST` env var).
 - **[CrossEncoder]** Include `EarlyStoppingCallback(patience>=3)`. CE rerankers often peak mid-training and regress.
 - **[SparseEncoder]** Log `query_active_dims` / `corpus_active_dims` on the verdict line. High nDCG with collapsed sparsity is not a win. The keys come back name-prefixed (e.g. `..._query_active_dims`). Use suffix matching to pluck them. See the SPARSE production template for the exact pattern.
