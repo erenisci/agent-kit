@@ -1,5 +1,7 @@
 # Retrieving Metrics with Trackio CLI
 
+> Changed by agent-kit on 1 January 2027: two project names in one example.
+
 The `trackio` CLI provides direct terminal access to query Trackio experiment tracking data locally without needing to start the MCP server.
 
 ## Quick Command Reference

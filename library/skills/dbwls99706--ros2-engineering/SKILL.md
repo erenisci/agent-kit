@@ -18,6 +18,8 @@ metadata:
 
 # ROS 2 Engineering Skills
 
+> Changed by agent-kit on 1 January 2027: only the skill, its references, scripts and two documents were taken.
+
 ## Operating contract
 
 Use this skill for ROS 2 engineering, not unrelated programming or a claim of
@@ -192,5 +194,3 @@ Remaining: <unexecuted checks, uncertainty, or required authorization>
 
 When a prior claim is invalidated, add `Retracted: <claim, reason, replacement
 and evidence>`; preserve the original record and correct dependent conclusions.
-
-<!-- Changed by agent-kit on 1 January 2027: only the skill, its references, scripts and two documents were taken. -->

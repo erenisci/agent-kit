@@ -80,7 +80,7 @@ The own card is no limit, only the first choice. Read on 1 January 2027 in the p
 | - | - | - |
 | Free card | two T4 (16 GB each); `kaggle quota` shows what is left | differs by day, nothing promised, not published |
 | Free time | about 30 hours a week | at most 12 hours in one piece, ends earlier when idle |
-| From here | sends a script, it runs alone, result comes back. Works on Windows | connection `colab`: works in an open browser tab of the user. Its command line program is for Linux and macOS only |
+| From here | sends a script, it runs alone, result comes back. Works on Windows | connection `colab`: works in an open browser tab of the user. Its command line program is for Linux and macOS only. Without payment no `colab ssh`: the rules do not allow remote control there |
 | Good for | training that runs for hours | trying, looking, short training |
 | Paid | no | units or subscription |
 

@@ -441,4 +441,4 @@ Ajan metinleri bizim, büyük açık koleksiyonlar okunduktan sonra yazıldı: [
 
 **Dürüst kullan.** Akademik ajanlar taslak hazırlar ve çalışmana yardım eder: okulunun yapay zekâ kurallarına uy, istenen yerde bu yardımı belirt. İnsanları yalnızca izinleriyle kaydet ve yazıya dök. Web taraması kendi bilgisayarın dışındaki her adresi reddeder: yalnızca kendi yazılımında kullan. Cihazlar ve baskılar insana zarar verebilir: hiçbir ajan şebeke gerilimi veya insan taşıyan parçalar için yönerge vermez, 3D yazıcıyı hiçbir ajan başlatmaz.
 
-Anthropic ile bağlantılı değildir, onun desteği veya onayı yoktur. Claude ve Claude Code, Anthropic'in ticari markalarıdır. Diğer bütün adlar ve logolar sahiplerine aittir.
+Anthropic ile bağlantılı değildir, onun desteği veya onayı yoktur. Claude ve Claude Code, Anthropic'in ticari markalarıdır. Klasör adının ilk bölümü kimin işinin alındığını söyler, bu kiti kimin desteklediğini değil. Bütün adlar ve logolar sahiplerine aittir; hiçbiri ortak ya da sponsor değildir.

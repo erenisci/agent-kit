@@ -14,6 +14,8 @@ metadata:
 
 # Review a part for FDM/FFF
 
+> Changed by agent-kit on 1 January 2027: the optional hand-over to the authors' company and the evaluations were taken out.
+
 ## Outcome
 
 Produce a source-aware, capability-aware first-pass DFM decision for a polymer material-extrusion part. Identify likely print, function, quality, post-processing, repeatability, and cost risks; compare credible build orientations; recommend the smallest effective intervention; and state what must be sliced, measured, tested, or confirmed before release.
@@ -367,5 +369,3 @@ Before returning the review, confirm:
 - [ ] The top three decisions are obvious.
 - [ ] No structural or regulatory claim is presented as certified.
 - [ ] No file disclosure, RFQ, or order occurred without authorization.
-
-<!-- Changed by agent-kit on 1 January 2027: the optional hand-over to the authors' company and the evaluations were taken out. -->

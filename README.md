@@ -441,4 +441,4 @@ The agents are our own texts, written after reading the large open collections: 
 
 **Use it fairly.** The academic agents make drafts and help you study: follow the rules of your school on AI, and name the help where they ask for it. Record and transcribe people only with their permission. The web scan refuses every address except your own computer: use it only on your own software. Devices and prints can hurt: no agent gives instructions for mains voltage or for parts that hold people, and a 3D printer is never started by an agent.
 
-Not affiliated with, sponsored or endorsed by Anthropic. Claude and Claude Code are trademarks of Anthropic. All other names and logos belong to their owners.
+Not affiliated with, sponsored or endorsed by Anthropic. Claude and Claude Code are trademarks of Anthropic. The first part of a folder name says whose work was copied, not who supports this kit. All names and logos belong to their owners; none of them is a partner or sponsor.

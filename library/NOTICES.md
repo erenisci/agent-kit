@@ -22,7 +22,16 @@ The photographs are not MIT. Author, source page and licence of each stand in `a
 `assets/components/fx-map/sample-map.json` contains information from OpenStreetMap, © OpenStreetMap contributors, made available under the Open Database License, https://opendatacommons.org/licenses/odbl/1-0/
 Icons: sources and licences in `icons-credits.json` (Gil Barbara and Simple Icons CC0, vscode-icons MIT, Lucide ISC).
 
-## metabuild3d--* (text CC BY 4.0, programs MIT)
+## k-dense--* (licence of each skill as its own SKILL.md names it)
+Copyright (c) 2025 K-Dense Inc. The MIT text in the folders is the one of the whole collection. By their own heads these differ:
+- BSD-3-Clause, text in `licenses/BSD-3-Clause.txt`: k-dense--aeon, k-dense--scikit-learn, k-dense--statsmodels
+- Apache-2.0, text in `licenses/Apache-2.0.txt`: k-dense--pymc, k-dense--pytorch-lightning, k-dense--transformers, k-dense--timesfm-forecasting (author: Clayton Young / Superior Byte Works, LLC)
+- k-dense--polars points to the licence of Polars, which is MIT: Copyright (c) 2025 Ritchie Vink, Copyright (c) 2024 (Some portions) NVIDIA CORPORATION & AFFILIATES.
+
+## huggingface--hf-mem (MIT)
+Copyright (c) 2026-present Alvaro Bartolome, https://github.com/alvarobartt/hf-mem. MIT License, text in `licenses/MIT.txt`. The Apache-2.0 text in the folder is the one of the whole collection of Hugging Face.
+
+## metabuild3d--* (text CC BY 4.0, unchanged)
 MetaBuild3D - https://metabuild3d.com. Text: https://creativecommons.org/licenses/by/4.0/legalcode
 
 ## Logos and trademarks

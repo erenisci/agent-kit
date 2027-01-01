@@ -1,6 +1,6 @@
 # Raspberry Pi 4 and 5
 
-**Status:** read from the maker's drawings; they say "approximate and for reference only"
+**Status:** read from the maker's drawings; they say "approximate and for reference only" and "should not be used for producing production data"
 **Links:** [Pi 5](https://datasheets.raspberrypi.com/rpi5/raspberry-pi-5-mechanical-drawing.pdf) · [Pi 4](https://datasheets.raspberrypi.com/rpi4/raspberry-pi-4-mechanical-drawing.pdf)
 
 ## Board frame

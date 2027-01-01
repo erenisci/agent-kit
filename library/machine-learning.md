@@ -13,7 +13,7 @@ Open `skills/<name>/SKILL.md` next to this file. Paths inside a skill start at i
 | k-dense--pytorch-lightning | Own networks in PyTorch without repeating the same code. | 2617 |
 | orchestra-research--ml-training-recipes | What to try first when training a network, and what to do when it does not learn. | 2870 |
 | k-dense--transformers | Ready models for text, pictures, sound: loading, using, fine-tuning. | 2861 |
-| agent-kit--local-models | Small graphics card: does it fit, Ollama, GGUF, training with LoRA in 4 bit, **and training elsewhere** on Kaggle, Colab or a rented card. | 1722 |
+| agent-kit--local-models | Small graphics card: does it fit, Ollama, GGUF, training with LoRA in 4 bit, **and training elsewhere** on Kaggle, Colab or a rented card. | 1741 |
 | kaggle--kaggle-cli | Sending a training to Kaggle and fetching the result, data sets, competitions. | 1191 |
 | googlecolab--colab-operator | Google Colab from the command line. Linux and macOS only; on Windows take the connection `colab`. | 2912 |
 | huggingface--hf-mem | How much memory a model takes, before it is loaded. | 483 |

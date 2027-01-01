@@ -49,7 +49,7 @@ for (const s of shelves)
     if (!lib.includes(n)) bad.push(`shelf ${s}: ${n} does not exist`)
   }
 const sources = r(at('library/SOURCES.md'), 'utf8')
-for (const f of ['NOTICES.md', 'licenses/MIT.txt', 'licenses/GPL-2.0.txt', 'licenses/ST-SLA0044.txt']) if (!e(at('library', f))) bad.push(`library/${f}: missing, the copied skills may not be passed on without it`)
+for (const f of ['NOTICES.md', 'licenses/MIT.txt', 'licenses/GPL-2.0.txt', 'licenses/Apache-2.0.txt', 'licenses/BSD-3-Clause.txt', 'licenses/ST-SLA0044.txt']) if (!e(at('library', f))) bad.push(`library/${f}: missing, the copied skills may not be passed on without it`)
 for (const n of lib) {
   if (!onShelf.has(n)) hint.push(`${n}: on no shelf, nobody will find it`)
   if (!sources.includes(n)) bad.push(`${n}: no origin in SOURCES.md`)
