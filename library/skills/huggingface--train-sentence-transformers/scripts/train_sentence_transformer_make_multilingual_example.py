@@ -5,7 +5,6 @@
 #     "sentence-transformers[train]>=5.0",
 #     "datasets>=2.19.0",
 #     "accelerate>=0.26.0",
-#     "trackio",
 # ]
 # ///
 """Multilingual teacher-student distillation: extend an English bi-encoder to other languages.
@@ -67,20 +66,6 @@ def autocast_ctx():
         return nullcontext()
     dtype = torch.bfloat16 if torch.cuda.is_bf16_supported() else torch.float16
     return torch.autocast("cuda", dtype=dtype)
-
-
-def log_trackio_dashboard():
-    """Surface the Trackio dashboard URL so the user can watch training live."""
-    try:
-        from huggingface_hub import whoami
-
-        hf_user = whoami().get("name")
-        if hf_user:
-            logging.info(
-                f"Trackio dashboard (live training progress): https://huggingface.co/spaces/{hf_user}/trackio"
-            )
-    except Exception:
-        pass
 
 
 TEACHER_MODEL_NAME = "sentence-transformers/all-mpnet-base-v2"
@@ -263,7 +248,7 @@ def main() -> None:
         load_best_model_at_end=True,
         metric_for_best_model="eval_sequential_score",
         greater_is_better=True,
-        report_to="none" if SMOKE_TEST else "trackio",
+        report_to="none",  # changed by agent-kit: "trackio" opens a page on the Hub, which can be public
         run_name=RUN_NAME,
         seed=12,
     )
@@ -276,8 +261,6 @@ def main() -> None:
         loss=loss,
         evaluator=evaluator,
     )
-    if not SMOKE_TEST:
-        log_trackio_dashboard()
     trainer.train()
 
     logging.info("Final student evaluation:")

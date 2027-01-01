@@ -68,6 +68,7 @@ Add these to your `TrainingArguments`:
 args = SentenceTransformerTrainingArguments(
     ...,
     push_to_hub=True,
+    hub_private_repo=True,
     hub_model_id="your-username/my-model",
     hub_strategy="every_save",        # push each checkpoint; timeout-safe
     save_strategy="steps",
@@ -120,7 +121,7 @@ Hugging Face datasets are cached at `~/.cache/huggingface/datasets` by default. 
 For large datasets (>5 GB), this matters. Options:
 
 - **Persistent `/data` volume** (Jobs feature, check current documentation): set `HF_DATASETS_CACHE=/data/datasets` so caches persist across jobs.
-- **Pre-cache locally, push to Hub**: if the dataset is on Hub already, nothing to do. If it's local-only, `dataset.push_to_hub(...)` once so subsequent jobs load from Hub.
+- **Pre-cache locally, push to Hub**: if the dataset is on Hub already, nothing to do. If it's local-only, `dataset.push_to_hub(..., private=True)` once, with the yes of the user, so subsequent jobs load from Hub.
 
 ## Monitoring a running job
 
@@ -147,7 +148,7 @@ schedules. `hf jobs scheduled ps/suspend/delete` manages.
 
 The run succeeded but `push_to_hub` was not enabled. The container is gone. The weights are gone.
 
-Fix: always set `push_to_hub=True` + `hub_model_id=...` + `secrets={"HF_TOKEN": "$HF_TOKEN"}`.
+Fix: with the yes of the user set `push_to_hub=True` + `hub_private_repo=True` + `hub_model_id=...` + `secrets={"HF_TOKEN": "$HF_TOKEN"}`.
 
 ### Tracker not connecting
 

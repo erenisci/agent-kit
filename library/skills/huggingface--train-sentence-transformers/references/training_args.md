@@ -50,7 +50,7 @@ args = SentenceTransformerTrainingArguments(
     logging_steps=0.01,                    # fraction: ~100 log lines/epoch
     logging_first_step=True,
     run_name="my-model",
-    report_to="trackio",                   # or "wandb", "tensorboard", "mlflow", "none"
+    report_to="none",                      # or "tensorboard", "mlflow"; "trackio" and "wandb" send the run to a service
 )
 ```
 
@@ -175,7 +175,7 @@ State that persists across resumption: optimizer, scheduler, random seeds, train
 
 ## Hub push
 
-`push_to_hub=True` + `hub_model_id="your-username/my-model"` + `hub_strategy="every_save"` is the standard pattern. On HF Jobs, also pass `secrets={"HF_TOKEN": "$HF_TOKEN"}` on the job submission. The four `hub_strategy` values: `"every_save"` (each checkpoint, mandatory for HF Jobs), `"end"` (final only), `"checkpoint"` (latest, overwrite), `"all_checkpoints"` (each as a separate commit).
+`push_to_hub=True` + `hub_model_id="your-username/my-model"` + `hub_strategy="every_save"` + `hub_private_repo=True` is the pattern, only with the yes of the user. On HF Jobs, also pass `secrets={"HF_TOKEN": "$HF_TOKEN"}` on the job submission. The four `hub_strategy` values: `"every_save"` (each checkpoint, mandatory for HF Jobs), `"end"` (final only), `"checkpoint"` (latest, overwrite), `"all_checkpoints"` (each as a separate commit).
 
 ## Logging
 
@@ -183,12 +183,12 @@ State that persists across resumption: optimizer, scheduler, random seeds, train
 logging_steps=0.01,             # fraction: ~100 log lines per epoch (use an int for a fixed cadence)
 logging_first_step=True,        # log before any training; useful sanity check
 logging_dir=None,               # defaults to output_dir/runs
-report_to="trackio",            # or ["trackio", "tensorboard"] for multiple; "none" disables all
+report_to="tensorboard",        # stays on this computer; "none" disables all
 run_name="meaningful-name",     # shown in the tracker UI
 ```
 
 **Tracker recommendation:**
-- **Trackio** (default) for solo / small-team work: zero friction beyond `HF_TOKEN`. Auto-creates a Space at `https://huggingface.co/spaces/<your-username>/trackio` on the first run. Subsequent runs append and group by `run_name`.
+- **Trackio** (only with the yes of the user: its page on the Hub can be public) for solo / small-team work: zero friction beyond `HF_TOKEN`. Auto-creates a Space at `https://huggingface.co/spaces/<your-username>/trackio` on the first run. Subsequent runs append and group by `run_name`.
 - **W&B** for larger teams or sweep / report features. `pip install wandb && wandb login` (or set `WANDB_API_KEY`).
 - **TensorBoard** for air-gapped environments. No remote dashboard.
 - **MLflow** when it's already the org standard.

@@ -5,7 +5,6 @@
 #     "sentence-transformers[train]>=5.0",
 #     "datasets>=2.19.0",
 #     "accelerate>=0.26.0",
-#     "trackio",
 # ]
 # ///
 """CrossEncoder distillation: train a small reranker from a stronger one's scores.
@@ -68,20 +67,6 @@ def autocast_ctx():
         return nullcontext()
     dtype = torch.bfloat16 if torch.cuda.is_bf16_supported() else torch.float16
     return torch.autocast("cuda", dtype=dtype)
-
-
-def log_trackio_dashboard():
-    """Surface the Trackio dashboard URL so the user can watch training live."""
-    try:
-        from huggingface_hub import whoami
-
-        hf_user = whoami().get("name")
-        if hf_user:
-            logging.info(
-                f"Trackio dashboard (live training progress): https://huggingface.co/spaces/{hf_user}/trackio"
-            )
-    except Exception:
-        pass
 
 
 MODEL_NAME = "microsoft/MiniLM-L12-H384-uncased"
@@ -208,7 +193,7 @@ def main() -> None:
         load_best_model_at_end=True,
         metric_for_best_model=metric_key,
         greater_is_better=True,
-        report_to="none" if SMOKE_TEST else "trackio",
+        report_to="none",  # changed by agent-kit: "trackio" opens a page on the Hub, which can be public
         run_name=RUN_NAME,
         seed=12,
     )
@@ -222,8 +207,6 @@ def main() -> None:
         evaluator=evaluator,
         callbacks=[EarlyStoppingCallback(early_stopping_patience=3)],  # CE rerankers peak mid-training
     )
-    if not SMOKE_TEST:
-        log_trackio_dashboard()
     trainer.train()
 
     logging.info("Post-training evaluation:")

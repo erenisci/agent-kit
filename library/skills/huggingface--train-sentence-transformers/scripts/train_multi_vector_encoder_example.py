@@ -5,7 +5,6 @@
 #     "sentence-transformers[train]>=6.0",
 #     "datasets>=2.19.0",
 #     "accelerate>=0.26.0",
-#     "trackio",
 # ]
 # ///
 """Production-ready multi-vector (ColBERT / late-interaction) training template.
@@ -38,11 +37,8 @@ Runs identically in two modes:
     })
 
 Adjust MODEL_NAME, DATASET_NAME, OUTPUT_DIR, RUN_NAME at the top of the script.
-Default Hub push: at end of run, public, under your authenticated user as
-`{user}/{RUN_NAME}`, wrapped in try/except. To skip the push, comment out the
-push_to_hub call. For HF Jobs (ephemeral env), also enable in-trainer push:
-add `push_to_hub=True`, `hub_model_id=RUN_NAME`, `hub_strategy="every_save"`
-to TrainingArguments.
+Nothing is published: the model stays in OUTPUT_DIR (changed by agent-kit). On HF Jobs, where the machine is
+deleted afterwards, a push needs the yes of the user: `push_to_hub=True`, `hub_private_repo=True`.
 """
 
 from __future__ import annotations
@@ -72,20 +68,6 @@ def autocast_ctx():
         return nullcontext()
     dtype = torch.bfloat16 if torch.cuda.is_bf16_supported() else torch.float16
     return torch.autocast("cuda", dtype=dtype)
-
-
-def log_trackio_dashboard():
-    """Surface the Trackio dashboard URL so the user can watch training live."""
-    try:
-        from huggingface_hub import whoami
-
-        hf_user = whoami().get("name")
-        if hf_user:
-            logging.info(
-                f"Trackio dashboard (live training progress): https://huggingface.co/spaces/{hf_user}/trackio"
-            )
-    except Exception:
-        pass
 
 
 # Bare HF encoder. MVE grafts a fresh 128-dim token projection on top.
@@ -195,7 +177,7 @@ def main() -> None:
         load_best_model_at_end=True,
         metric_for_best_model=metric_key,
         greater_is_better=True,
-        report_to="none" if SMOKE_TEST else "trackio",
+        report_to="none",  # changed by agent-kit: "trackio" opens a page on the Hub, which can be public
         run_name=RUN_NAME,
         seed=12,
     )
@@ -208,8 +190,6 @@ def main() -> None:
         loss=loss,
         evaluator=evaluator,
     )
-    if not SMOKE_TEST:
-        log_trackio_dashboard()
     trainer.train()
 
     logging.info("Post-training evaluation (full NanoBEIR suite):")
