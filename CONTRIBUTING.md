@@ -30,7 +30,7 @@ export HOME="$(mktemp -d)"
 export USERPROFILE="$HOME"
 ```
 
-PowerShell:
+PowerShell, on Windows only:
 
 ```
 $env:USERPROFILE = Join-Path $env:TEMP "agent-kit-try"

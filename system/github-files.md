@@ -66,7 +66,7 @@ gh api "search/repositories?q=topic:NAME&sort=stars&per_page=30" --jq '.total_co
 gh api "search/repositories?q=WORD+WORD+repo:OWNER/NAME" --jq .total_count
 # our place for a phrase, in the first 100 (30 searches a minute are allowed)
 gh api "search/repositories?q=WORD+WORD&per_page=100" --jq '[.items[].full_name] | index("OWNER/NAME")'
-# visitors of the last 14 days; write them into docs/, GitHub forgets them
+# visitors of the last 14 days; write them into the job folder, GitHub forgets them; not into files of a public project
 gh api "repos/{owner}/{repo}/traffic/views" --jq '{count,uniques}'
 gh api "repos/{owner}/{repo}/traffic/popular/referrers"
 gh api "repos/{owner}/{repo}/community/profile" --jq .health_percentage
