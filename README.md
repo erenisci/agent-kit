@@ -58,12 +58,13 @@ Agents do not see each other or your conversation. The lead gives each one a bri
 
 ## How good is it?
 
-State of 31 December 2026. Each agent of the core and the game department had one or two short questions, once, on 26 December.
+State of 1 January 2027. Each agent of the core and the game department had one or two short questions, once, on 26 December.
 
 - All of them passed, `defender`, added on the same day, included.
 - 15 agents of the core were compared with plain Claude: 5 were better (`architect`, `lawyer`, `market-strategist`, `naming-strategist`, `research-practice`), 10 equal, mostly at two to four times the cost. The game department was not compared.
 - The 22 web agents were examined on 30 and 31 December 2026, and all passed: nine built a part of a real site, thirteen had one question of a few minutes. Their trial site then opened on one real Android phone. Not tried yet: an iPhone, a real payment account, a real language model.
 - The 23 academic agents had one question of a few minutes each on 31 December 2026, and all passed. So did the 20 mobile agents, in the browser and with tests; their trial app then ran on one real Android phone and one iPhone, in the test app Expo Go and not as a build of its own. The 20 desktop agents passed too, two of them on the second round, on one Windows 11 computer only: no macOS, no Linux, and the installer was built but never run.
+- The 16 embedded and the 20 data agents had one question of a few minutes each on 1 January 2027, with a hidden trap, and all passed; the numbers of the data agents were calculated again by the lead. Of the 15 print agents only three were tried (`print-planner`, `print-designer`, `print-mechanism-designer`), with five everyday wishes: a holder for a remote, a napkin holder, a toy that moves, a keyring, a plan for a desk set. The four models were closed and went through the real slicer. Not tried: a real board, a real print, training on Kaggle or Colab.
 - So small, clear jobs are better done by the lead alone. Agents are for long work, special programs, and a second pair of eyes.
 
 ## The team

@@ -28,6 +28,8 @@ PARAMETER num_ctx 4096
 
 `ollama create my-model -f Modelfile`. Ollama does not quantize a GGUF while importing: do it before, with llama.cpp. A long context is taken from the same memory: set it as short as the job allows.
 
+**Thinking models.** One question by hand before a script with many. Some think aloud first and cannot be stopped: `qwen3:4b` did so even with `"think": false`, used 1500 tokens and a minute or more, and gave no answer (tried 1 January 2027 on a small card). Read on the page of the model whether thinking can be switched off, and write every answer to the file as soon as it is there.
+
 ## GGUF with llama.cpp
 
 Ready programs for Windows, macOS and Linux lie in the releases of ggml-org/llama.cpp. Building is done with CMake; `make` is gone.

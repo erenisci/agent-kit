@@ -58,12 +58,13 @@ Ajanlar birbirini ve sohbeti görmez, her birine işi beyin yazar. Bir ajan önc
 
 ## Ne kadar iyi?
 
-31 Aralık 2026 durumu. Temeldeki ve oyun bölümündeki her ajana 26 Aralık'ta bir kez, bir iki kısa soru soruldu.
+1 Ocak 2027 durumu. Temeldeki ve oyun bölümündeki her ajana 26 Aralık'ta bir kez, bir iki kısa soru soruldu.
 
 - Hepsi geçti, aynı gün eklenen `defender` dahil.
 - Temeldeki 15 ajan düz Claude ile kıyaslandı: 5'i daha iyi (`architect`, `lawyer`, `market-strategist`, `naming-strategist`, `research-practice`), 10'u aynı, çoğu 2-4 kat pahalı. Oyun bölümü kıyaslanmadı.
 - 22 web ajanı 30 ve 31 Aralık 2026'da sınandı, hepsi geçti: dokuzu gerçek bir sitenin bir parçasını yaptı, on üçü birkaç dakikalık tek bir soru aldı. Deneme siteleri sonra gerçek bir Android telefonda açıldı. iPhone'da, gerçek ödeme hesabıyla ve gerçek dil modeliyle henüz denenmediler.
 - 23 akademik ajanın her biri 31 Aralık 2026'da birkaç dakikalık tek bir soru aldı, hepsi geçti. 20 mobil ajan da öyle, tarayıcıda ve testlerle; deneme uygulamaları sonra gerçek bir Android telefonda ve bir iPhone'da çalıştı, kendi kurulum dosyasıyla değil, Expo Go içinde. 20 masaüstü ajanı da geçti, ikisi ikinci turda; yalnızca tek bir Windows 11 bilgisayarda denendiler: macOS ve Linux yok, kurulum dosyası üretildi ama çalıştırılmadı.
+- 16 gömülü sistem ve 20 veri ajanının her biri 1 Ocak 2027'de, içinde gizli bir tuzak olan birkaç dakikalık tek bir soru aldı, hepsi geçti; veri ajanlarının sayılarını beyin yeniden hesapladı. 15 baskı ajanından yalnızca üçü denendi (`print-planner`, `print-designer`, `print-mechanism-designer`), beş gündelik istekle: kumanda tutucu, peçetelik, hareketli oyuncak, anahtarlık ve masa takımı planı. Dört model de kapalıydı ve gerçek dilimleyiciden geçti. Denenmeyenler: gerçek bir kart, gerçek bir baskı, Kaggle ya da Colab'da eğitim.
 - Yani küçük ve net işleri beynin tek başına yapması daha iyi. Ajanlar uzun işler, özel programlar ve ikinci bir göz için.
 
 ## Ekip
