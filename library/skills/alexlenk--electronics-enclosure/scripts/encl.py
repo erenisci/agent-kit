@@ -194,8 +194,11 @@ class Enclosure:
         elif "align" in o:                              # slot or hole in front of a part of a board
             bid, pname = o["align"].split("/")
             b = self.board(bid)
-            x0, y0, z0, x1, y1, z1 = next(p for p in b["parts"] if p["name"] == pname)["box"]
+            part = next(p for p in b["parts"] if p["name"] == pname)
+            x0, y0, z0, x1, y1, z1 = part["box"]
             bb = self.local_aabb_to_inner(b, x0, y0, x1, y1)
+            if part.get("metal") or part.get("socket"):   # a socket: check.py looks whether the plug gets there
+                o["_socket_aabb"] = bb
             o["u"] = (bb[0] + bb[1]) / 2 if o["wall"] in ("front", "back") else (bb[2] + bb[3]) / 2
             o["z"] = b["_top"] + (z0 + z1) / 2
         return o

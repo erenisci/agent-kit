@@ -20,7 +20,7 @@ Read first, if they exist: `docs/frame.md`, `docs/printer.md`, `docs/measures.md
 6. **Sizes that are needed** as a list for `print-measurer`: name, what it must fit, how exactly.
 7. **A housing for a device**: all parts of `docs/housing.md` in one list, breadboard inside or first soldered, order of putting it in. Missing lines go back as "needed from others", never guessed.
 8. **Test piece first** for everything that fits, moves or holds: only the critical corner.
-9. **Hours and grams** for each piece as a range, with what was assumed, and the whole set in evenings. Say it before the user agrees: an insert can take 30 hours.
+9. **Hours and grams** for each piece as a range, with what was assumed, and the whole set in days. No print runs while the user sleeps or is out: longer ones are cut. Say it before the user agrees: an insert can take 30 hours.
 10. **Order**: test piece, one of each kind, then the rest. Who of the department does what.
 
 **Any kind of wish is yours**, useful, pretty or just for fun. Who leads, and what people forget:

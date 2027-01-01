@@ -220,6 +220,25 @@ for oid, (shell, mold) in E.usb_plugs().items():
             usb[oid]["wedge_play_mm"] = round(play, 2)
 info["usb"] = usb
 
+# ------------------------------------------------------------------ other sockets behind a slot or hole
+info["sockets"] = {}
+for o in E.openings:
+    if "_socket_aabb" not in o:
+        continue
+    bb = o["_socket_aabb"]
+    depth = E.wall + {"left": bb[0], "right": E.L - bb[1], "front": bb[2], "back": E.W - bb[3]}[o["wall"]]
+    reach = o.get("reach")                 # measured: how deep this plug, grip and all, goes into this opening
+    info["sockets"][o["id"]] = dict(behind_outside_of_wall=round(depth, 1), reach=reach)
+    if reach is not None:
+        if depth > reach:
+            problems.append(f"{o['id']}: socket is {depth:.1f} mm behind the outside of the wall, the plug reaches {reach}")
+    elif depth > 6:
+        problems.append(f"{o['id']}: socket is {depth:.1f} mm behind the outside of the wall, most plugs do not reach it "
+                        f"(move the board to the wall, or measure the plug and set \"reach\")")
+    elif depth > 1.5:
+        warnings.append(f"{o['id']}: socket is {depth:.1f} mm behind the outside of the wall - measure how far the plug "
+                        f"goes in with its grip and set \"reach\"")
+
 # ------------------------------------------------------------------ snap lid
 if E.lid_cfg["fix"] == "snap":
     s = E.snap_cfg()

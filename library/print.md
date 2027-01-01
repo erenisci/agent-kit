@@ -5,9 +5,9 @@ For FDM printers (plastic from a spool). Free shapes and figures in Blender: she
 | Name | What for | Tokens |
 | - | - | - |
 | agent-kit--measure-and-fit | Sizes from a person into one sheet in mm, play between parts, and measuring the finished file. Two small programs. **Start here.** | 939 |
-| agent-kit--printer-and-slicer | Getting to know the printer, slicing with OrcaSlicer by command line, checking, how the file reaches the printer. | 947 |
+| agent-kit--printer-and-slicer | Getting to know the printer, slicing with OrcaSlicer by command line, checking, how the file reaches the printer. | 1023 |
 | agent-kit--board-game-parts | Inserts, card trays, dice towers, tiles, figures: what to measure and numbers to start with. | 877 |
-| alexlenk--electronics-enclosure | Housing for electronics: boards, breadboard, sensors and plugs in one list of sizes become base and lid, checked for collisions, antenna, plugs, printer and place. With sizes of common boards. | 3071 |
+| alexlenk--electronics-enclosure | Housing for electronics: boards, breadboard, sensors and plugs in one list of sizes become base and lid, checked for collisions, antenna, plugs, printer and place. With sizes of common boards. | 3120 |
 | github--3d-printing | The thick book: fits, screws, inserts, snap fits, mesh check, check of the G-code, print hosts. Open its `references` for what you need. | 9031 |
 | earthtojake--cad | Parts as build123d code: how to write them, place parts, take pictures, measure again. Its program `cad` only with a yes. | 3866 |
 | earthtojake--print3d | OrcaSlicer and its presets, the way to Bambu printers. | 1949 |

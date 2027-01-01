@@ -16,7 +16,7 @@ status: open | sizes complete | model fits | printed and fitted
 | Id | Part, exact model | L x W x H | Kind | Held by | Reachable from outside | Needs |
 | - | - | - | - | - | - | - |
 | bb | breadboard, 400 holes | 84 x 54.3 x 8.5 | measured | cradle | no | 25 above for wires |
-| esp | ESP32 DevKit V1, 30 pins | 51.5 x 28.5 x 1.6 | measured | plugged into bb, pin 1 in e5 | USB, left side | 15 free around the antenna |
+| esp | ESP32 DevKit V1, 30 pins | 51.5 x 28.5 x 1.6 | measured | plugged into bb, pin 1 in b5 | USB, left side | 15 free around the antenna |
 | eye | HC-SR04 | 45 x 20 x 15 | data sheet | two holes in the wall | both eyes, looking forward | nothing in front |
 
 ## Plugs and cables

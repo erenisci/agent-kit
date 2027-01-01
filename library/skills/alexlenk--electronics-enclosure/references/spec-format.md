@@ -85,7 +85,7 @@ Set `"cradle": null` for a dummy only (collision / layout checks, no walls).
 ```
 `label_pos`: above (default) / below / left / right; labels slide sideways automatically when
 crowded. `recess`: true or {"w": 13, "h": 7.5, "wall": 0.8}. `wedge`: true or {"len": 1.6}.
-`align` works for slots and holes too. Slots get 45° chamfered top corners (`window_chamfer`, keeps bridges short); holes get a
+`align` works for slots and holes too. In front of a part with `"metal": true` or `"socket": true` `check.py` measures how far it stands behind the outside of the wall: more than 6 mm is a problem, more than 1.5 a warning, until `"reach"` of the opening says how deep this plug goes in, grip and all (measured). Slots get 45° chamfered top corners (`window_chamfer`, keeps bridges short); holes get a
 teardrop top (`teardrop`).
 
 ## vents

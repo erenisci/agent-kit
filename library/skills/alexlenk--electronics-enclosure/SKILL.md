@@ -170,6 +170,6 @@ When the library cannot express something the user needs, extend `scripts/encl.p
 
 ## Limits
 
-The author printed boxes with it; the additions of this kit were built and checked in the model only. `check.py` sees boxes, not wires: the way of the cables is looked at in the picture. No tightness against water, no proof of strength or heat.
+The author printed boxes with it; the additions of this kit were built and checked in the model only. `check.py` sees boxes, not wires: the way of the cables is looked at in the picture. It knows a socket only if the opening is aligned to it (`align`) and the part is marked `"metal"` or `"socket"`; every other plug is measured by hand, from the outside of the wall to the socket. No tightness against water, no proof of strength or heat.
 
 Made by Alexander Lenk, github.com/alexlenk/3d-printing, MIT. Changed for this kit.

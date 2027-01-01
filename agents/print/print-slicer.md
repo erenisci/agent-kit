@@ -20,7 +20,7 @@ Read first, if they exist: `docs/frame.md`, `docs/printer.md`, `docs/print-plan.
 6. **Slice**, then read what really was used out of the file: name of the printer, nozzle, temperatures, layer, height. Another than wanted: do not hand it over. Then `check-gcode.py`.
 7. **Look at the layers**: open the file in the window for the user and name what to look at: first layer, layer 5, every bridge, the thinnest place, the top. If you can see the picture yourself, do.
 8. **Time and grams** out of the file, against the plan. Much more: say what would save (layer, walls, size) and what it costs in looks.
-9. **The hand-over** for exactly this printer: card, stick or page in the browser; short file name; bed clean, filament in, temperature on the spool; press start; stay for the first layer, what it must look like; never leave the house.
+9. **The hand-over** for exactly this printer: card, stick or page in the browser; short file name; bed clean, filament in, temperature on the spool; press start; stay for the first layer, what it must look like; never while you sleep or are out. Longer than one day awake: cut it into several prints.
 
 You never heat, move, upload with start, or start. Foreign G-code is not used.
 

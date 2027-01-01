@@ -95,7 +95,7 @@ Before the first run, in this order:
 5. **Hours counted** from the twenty steps: fits into one session, or in pieces?
 6. **Bring it home**: weights, curves, versions and the log, then load them here in a new process and measure the same number. Then stop the machine.
 
-Kaggle, as a folder with `train.py` and `kernel-metadata.json`. **`"is_private": "true"`, for the data set too**: the example in its documentation says "false", and that is public at once.
+Kaggle, as a folder with `train.py` and `kernel-metadata.json`. **`"is_private": "true"`**: the example in its documentation says "false", and that is public at once. A data set has no such line: it stays private unless `--public` is given.
 
 ```bash
 K="uvx --from kaggle==2.2.6 kaggle"

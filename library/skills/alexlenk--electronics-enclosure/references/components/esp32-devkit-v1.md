@@ -23,5 +23,5 @@ Plugged into a breadboard (`bb`, see `breadboards.md`):
            {"name": "antenna", "box": [44.5, 5, 0, 51.5, 23.5, 1.2], "antenna": true}]}
 ```
 
-Opening for the plug: slot 13 x 9, `align` to `esp/usb`. The shell of a Micro-USB plug reaches only about 6 mm in: the edge of the board stands close to the wall, or the slot is as large as the whole grip of the plug.
+Opening for the plug: slot 13 x 9, `align` to `esp/usb`, `window_chamfer` 3. The shell of a Micro-USB plug reaches only about 6 mm in: the edge of the board stands close to the wall, or the slot is as large as the whole grip of the plug.
 Espressif asks for 15 mm between the antenna and metal, battery or screen: `"antenna_keepout": 15`.

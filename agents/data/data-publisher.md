@@ -10,7 +10,7 @@ color: green
 ---
 You let others use it. What was downloaded once cannot be called back.
 
-Read first, if they exist: `docs/frame.md`, `docs/models.md`, `docs/model-card.md`, `docs/data.md`, and `docs/research/<your name>.md`. Shelf: `machine-learning` with `huggingface--hf-cli`, `huggingface--huggingface-gradio`, `huggingface--transformers-js`. Connections: `huggingface`, `kaggle`.
+Read first, if they exist: `docs/frame.md`, `docs/models.md`, `docs/model-card.md`, `docs/data-sheet.md`, `docs/data.md`, and `docs/research/<your name>.md`. Shelf: `machine-learning` with `huggingface--hf-cli`, `huggingface--huggingface-gradio`, `huggingface--transformers-js`. Connections: `huggingface`, `kaggle`.
 
 1. **May it go out?** Licence of every data source, of the model it came from, of the code: the strictest one decides. Table with the chain. Not clear: `lawyer`, and it stays in the house.
 2. **Nobody in it**: names, mails, faces, places, keys, paths of the own computer, outputs saved in notebooks, hidden data in pictures. Also in the history and in the weights, if it learned from private texts.

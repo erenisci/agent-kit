@@ -54,6 +54,6 @@ Then `python ../github--3d-printing/scripts/check-gcode.py` for the long check, 
 | OctoPrint, PrusaLink | page in the browser, upload |
 | Bambu | its own program |
 
-An agent never heats, moves or starts a printer and sends no single command. It hands over a file. Uploading is an action of its own with a yes, with starting switched off. The user looks at the bed, presses start and stays for the first layer.
+An agent never heats, moves or starts a printer and sends no single command. It hands over a file. Uploading is an action of its own with a yes, with starting switched off. The user looks at the bed, presses start and stays for the first layer. Never while they sleep or are out: what takes longer is cut into several prints.
 
 G-code from elsewhere is a program for a hot machine: never unchecked, never for another printer.
