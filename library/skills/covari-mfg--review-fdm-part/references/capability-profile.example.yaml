@@ -1,0 +1,215 @@
+# Threshold class for all numeric values in this file: illustrative-example
+# (and, within the fiction of the example, pretend validated-capability only
+# where state: validated). Not production capability.
+profile:
+  id: covari-example-fdm-asa-001
+  version: 0.2.1
+  status: example-only
+  owner: Example Manufacturing Engineering
+  effective_date: "2026-07-21"
+  review_due: "2027-01-21"
+  disclaimer: Fictional values for demonstrating schema and reasoning; not production capability.
+
+process:
+  family: polymer-material-extrusion
+  common_names: [FDM, FFF]
+
+machine:
+  manufacturer: Example
+  model: Enclosed-MEX-300
+  cell_id: CELL-07
+  usable_build_volume_mm: [280, 240, 260]
+  chamber:
+    controlled: true
+    setpoint_c: 55
+  model_tools:
+    - nozzle_mm: 0.4
+      material_compatibility: [EXAMPLE-ASA-BLK]
+  support:
+    type: breakaway
+    soluble: false
+  prerequisites:
+    - machine calibration current
+    - nozzle wear check passed
+    - build plate inspection passed
+
+software:
+  slicer: ExampleSlicer
+  version: 7.4.1
+  base_profile: asa-standard-v7
+  profile_hash: sha256:example-not-a-real-hash
+
+material:
+  manufacturer: Example Polymers
+  sku: EXAMPLE-ASA-BLK
+  family: ASA
+  color: black
+  lot_traceability: true
+  conditioning:
+    required: true
+    method_id: MAT-DRY-ASA-02
+  regrind_allowed: false
+
+build_profile:
+  model_nozzle_mm: 0.4
+  nominal_line_width_mm: 0.45
+  layer_height_mm: 0.20
+  raster_strategy: profile-controlled
+  support_profile: asa-breakaway-v3
+  postbuild_conditioning: 24 h at 23 C and 50 percent RH before dimensional inspection
+
+capabilities:
+  geometry_rules:
+    - id: GEO-WALL-001
+      feature: isolated_vertical_wall
+      state: validated
+      scope:
+        height_mm: [5, 40]
+        orientation_deg_from_vertical: [0, 5]
+      result:
+        nominal_thickness_mm_min: 0.90
+        acceptance: continuous wall; no visible gaps; thickness within drawing tolerance
+      evidence_ids: [EV-GEO-014]
+
+    - id: GEO-OVERHANG-001
+      feature: planar_overhang
+      state: review-required
+      scope:
+        angle_convention: degrees from vertical wall
+        angle_deg: [45, 65]
+      conditions:
+        support: none
+      review_reason: Surface and edge quality depend on local geometry and face criticality.
+      evidence_ids: [EV-OVH-003]
+
+    - id: GEO-BRIDGE-001
+      feature: bridge
+      state: validated
+      scope:
+        span_mm: [0, 12]
+        bridge_width_mm: [3, 20]
+        anchor_length_mm_min: 4
+      result:
+        acceptance: no layer separation; maximum measured sag 0.35 mm
+      evidence_ids: [EV-BRG-006]
+
+    - id: GEO-HOLE-001
+      feature: vertical_through_hole
+      state: validated
+      scope:
+        nominal_diameter_mm: [4, 12]
+        axis_deg_from_build: [0, 10]
+        depth_mm: [3, 30]
+      result:
+        diameter_error_mm: [-0.25, -0.05]
+        circularity_mm_max: 0.30
+      evidence_ids: [EV-DIM-ASA-007]
+
+    - id: GEO-FIT-001
+      feature: sliding_fit_coupon
+      state: validated
+      scope:
+        total_diametral_clearance_mm: [0.35, 0.55]
+        nominal_size_mm: [8, 20]
+      result:
+        acceptance: assembly by hand after conditioning; no sanding
+      evidence_ids: [EV-FIT-004]
+
+  dimensional_classes:
+    - id: DIM-CLASS-A
+      state: validated
+      feature_types: [external_length, vertical_bore, slot_width]
+      size_range_mm: [10, 100]
+      orientation_notes: See feature-specific evidence; class is not a universal printer accuracy.
+      tolerance_mm: 0.30
+      measurement_method: CMM or calibrated digital comparator per INS-DIM-03
+      sample_size: 30
+      evidence_ids: [EV-DIM-ASA-007, EV-DIM-ASA-009]
+
+  surface_classes:
+    - id: SURF-AS-BUILT-NONSUPPORT
+      state: validated
+      applicable_faces: non-support, non-bed-contact
+      acceptance: Visual comparator class V2; no delamination or open gaps
+      evidence_ids: [EV-SURF-002]
+
+  manual_review_triggers:
+    - safety-critical or regulated use
+    - sustained service above 70 C
+    - dimension tighter than matching dimensional class
+    - trapped breakaway support
+    - part footprint over 180 by 180 mm
+    - build time estimate over 24 h
+    - critical load primarily opening layer interfaces
+
+postprocessing:
+  offered:
+    - support removal
+    - drilling
+    - reaming
+    - tapping
+    - heat-set insert installation
+    - light sanding
+  not_offered:
+    - vapor smoothing
+    - certified pressure testing
+
+inspection:
+  methods:
+    - calibrated calipers
+    - height gauge
+    - CMM
+    - optical comparator
+  traceability: lot, machine, profile, operator, build file, inspection record
+
+commercial:
+  preferred_quantity_range: [5, 200]
+  preferred_part_mass_g_max: 1500
+  quote_requires_manual_review_when:
+    - post-machined datum scheme
+    - more than 20 inserts per part
+    - overnight unattended build prohibited by customer
+
+evidence:
+  - id: EV-GEO-014
+    type: coupon-study
+    title: ASA isolated wall study
+    date: "2026-05-14"
+    artifact: internal://evidence/EV-GEO-014
+    scope_complete: true
+  - id: EV-OVH-003
+    type: coupon-study
+    title: ASA overhang visual and dimensional study
+    date: "2026-04-02"
+    artifact: internal://evidence/EV-OVH-003
+    scope_complete: partial
+  - id: EV-BRG-006
+    type: coupon-study
+    title: ASA bridge span study
+    date: "2026-06-01"
+    artifact: internal://evidence/EV-BRG-006
+    scope_complete: true
+  - id: EV-DIM-ASA-007
+    type: capability-study
+    title: ASA dimensional artifact study
+    date: "2026-06-12"
+    artifact: internal://evidence/EV-DIM-ASA-007
+    scope_complete: true
+  - id: EV-DIM-ASA-009
+    type: production-data
+    title: ASA production dimensional sample
+    date: "2026-07-02"
+    artifact: internal://evidence/EV-DIM-ASA-009
+    scope_complete: true
+  - id: EV-FIT-004
+    type: coupon-study
+    title: ASA sliding fit coupon
+    date: "2026-06-18"
+    artifact: internal://evidence/EV-FIT-004
+    scope_complete: true
+  - id: EV-SURF-002
+    type: visual-standard
+    title: ASA as-built surface comparator
+    date: "2026-03-20"
+    artifact: internal://evidence/EV-SURF-002
+    scope_complete: true

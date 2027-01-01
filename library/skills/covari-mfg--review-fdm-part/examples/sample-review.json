@@ -1,0 +1,335 @@
+{
+  "part": {
+    "name": "Fictional sensor bracket",
+    "revision": "A",
+    "units": "mm",
+    "intended_use": "Hold a sensor under a 120 N service load with repeated vibration",
+    "failure_consequence": "moderate"
+  },
+  "decision": "Select an FDM build plan for a pilot and identify evidence needed before production release.",
+  "verdict": "conditionally-ready",
+  "evidence": [
+    {
+      "id": "CAD-REV-A",
+      "kind": "cad",
+      "source": "fictional-sensor-bracket-rev-a.step",
+      "revision": "A",
+      "status": "supplied",
+      "supports": [
+        "feature geometry",
+        "hole axes",
+        "candidate orientations"
+      ],
+      "limitations": [
+        "does not reveal deposited toolpaths or physical capability"
+      ]
+    },
+    {
+      "id": "DWG-REV-A",
+      "kind": "drawing",
+      "source": "fictional-sensor-bracket-rev-a.pdf",
+      "revision": "A",
+      "status": "supplied",
+      "supports": [
+        "120 N load",
+        "locating datum",
+        "bore requirements"
+      ],
+      "limitations": [
+        "does not establish printed-material allowables"
+      ]
+    },
+    {
+      "id": "SLICE-A",
+      "kind": "toolpath",
+      "source": "candidate-a slice preview",
+      "revision": "pilot-profile-1",
+      "status": "calculated",
+      "supports": [
+        "actual path layout",
+        "support plan",
+        "time and material estimate"
+      ],
+      "limitations": [
+        "not proof of physical conformance"
+      ]
+    },
+    {
+      "id": "SLICE-B",
+      "kind": "toolpath",
+      "source": "candidate-b slice preview",
+      "revision": "pilot-profile-1",
+      "status": "calculated",
+      "supports": [
+        "actual path layout",
+        "support plan",
+        "thin-feature widening"
+      ],
+      "limitations": [
+        "not proof of physical conformance"
+      ]
+    }
+  ],
+  "claim_ceiling": [
+    "Feature-level CAD and drawing review",
+    "Toolpath-specific observations for the two supplied slices",
+    "No supplier-specific release because the capability profile is fictional",
+    "No structural certification"
+  ],
+  "capability_context": {
+    "profile_id": null,
+    "profile_version": null,
+    "match_status": "absent",
+    "machine": "enclosed FDM printer, not selected",
+    "material": "ASA, exact SKU not selected",
+    "nozzle_mm": null,
+    "layer_height_mm": null,
+    "slicer_profile": "pilot-profile-1, unvalidated",
+    "limitations": [
+      "No matching real supplier or machine capability evidence"
+    ]
+  },
+  "orientation_comparison": [
+    {
+      "id": "A",
+      "description": "Broad locating face on the bed",
+      "disposition": "credible-alternative",
+      "metrics": {
+        "estimated_time": "2 h 18 min",
+        "estimated_material": "64 g"
+      },
+      "tradeoffs": [
+        "large footprint and low build height",
+        "critical locating face becomes a first-layer surface",
+        "load-bearing arm has an unfavorable layer transition"
+      ],
+      "evidence_ids": [
+        "CAD-REV-A",
+        "DWG-REV-A",
+        "SLICE-A"
+      ]
+    },
+    {
+      "id": "B",
+      "description": "Bracket on edge with locating face away from the bed",
+      "disposition": "recommended",
+      "metrics": {
+        "estimated_time": "2 h 54 min",
+        "estimated_material": "78 g"
+      },
+      "tradeoffs": [
+        "more continuous arm load path and protected locating face",
+        "greater build height and support burden",
+        "critical M4 bores become horizontal and need a controlled secondary operation"
+      ],
+      "evidence_ids": [
+        "CAD-REV-A",
+        "DWG-REV-A",
+        "SLICE-B"
+      ]
+    }
+  ],
+  "top_decisions": [
+    {
+      "decision": "Pilot candidate B with a defined bore-finishing plan.",
+      "why": "It better serves the arm load path and locating-face requirement, but changes bore manufacturability.",
+      "action": "Print undersize pilots, fixture from the locating datum, drill/ream, and inspect.",
+      "owner": "manufacturing engineer",
+      "evidence_needed": [
+        "work instruction",
+        "first-article bore inspection",
+        "assembly check"
+      ]
+    },
+    {
+      "decision": "Redesign or formally accept the widened cable-clip tip.",
+      "why": "The selected variable-width path generator changes the sliced tip relative to CAD.",
+      "action": "Increase the local section or revise the functional clearance to the intended sliced geometry.",
+      "owner": "design engineer",
+      "evidence_needed": [
+        "revised CAD/requirement",
+        "three-part envelope and insertion check"
+      ]
+    },
+    {
+      "decision": "Do not release the load-bearing application without process-specific mechanical evidence.",
+      "why": "The 120 N load and vibration requirement are known, but no matching allowable or representative test exists.",
+      "action": "Define and execute a representative load/deflection and cyclic test.",
+      "owner": "qualified engineer",
+      "evidence_needed": [
+        "approved test plan",
+        "production-profile specimens",
+        "acceptance results"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "ORIENT-01",
+      "title": "Candidate B has the better functional tradeoff",
+      "category": "orientation",
+      "condition": "Candidate B keeps the locating face away from bed contact and offers more continuous deposited contours through the loaded arm than candidate A.",
+      "affected_features": [
+        "loaded arm",
+        "locating face"
+      ],
+      "affected_requirement": "Bracket stiffness and locating-face flatness",
+      "mechanism": "Material-extrusion response and surface condition depend on build direction, road direction, layer interfaces, and bed contact.",
+      "evidence": [
+        "CAD-REV-A",
+        "DWG-REV-A",
+        "SLICE-A",
+        "SLICE-B"
+      ],
+      "rule_type": "process-principle",
+      "source_ids": [
+        "LIT-04",
+        "LIT-06"
+      ],
+      "severity": "high",
+      "confidence": "medium",
+      "recommendation": "Use candidate B for the pilot subject to bore and mechanical validation.",
+      "alternative": "Use candidate A only if the locating face and load response are validated in that orientation.",
+      "validation": "Measure datum flatness and loaded deflection on production-profile first articles."
+    },
+    {
+      "id": "TOOLPATH-02",
+      "title": "Cable-clip tip is printable but altered",
+      "category": "wall-feature",
+      "condition": "The CAD taper reaches 0.34 mm and the selected variable-width path generator widens the top 6 mm to its minimum perimeter width.",
+      "affected_features": [
+        "cable-clip tip"
+      ],
+      "affected_requirement": "Cable clearance and geometric fidelity",
+      "mechanism": "The path generator widens a thin region rather than preserving its nominal section.",
+      "evidence": [
+        "CAD-REV-A",
+        "SLICE-B"
+      ],
+      "rule_type": "capability-rule",
+      "source_ids": [
+        "DOC-01",
+        "DOC-03"
+      ],
+      "severity": "medium",
+      "confidence": "high",
+      "recommendation": "Increase clearance around the widened tip or redesign the taper to remain above a validated path width.",
+      "alternative": "Revise the CAD and requirement to intentionally represent the accepted sliced geometry.",
+      "validation": "Measure the tip envelope on three pilot parts and perform a cable insertion test."
+    },
+    {
+      "id": "HOLE-03",
+      "title": "Horizontal M4 bores need a controlled secondary operation",
+      "category": "hole-fit",
+      "condition": "In candidate B, the two M4 holes are horizontal while their diameter and position are controlled from the locating face.",
+      "affected_features": [
+        "two M4 bores",
+        "locating datum"
+      ],
+      "affected_requirement": "Fastener assembly and sensor location",
+      "mechanism": "The unsupported upper arc and path approximation can create orientation-dependent bore size and shape; drilling corrects size only when location is controlled by fixturing.",
+      "evidence": [
+        "CAD-REV-A",
+        "DWG-REV-A",
+        "SLICE-B"
+      ],
+      "rule_type": "user-requirement",
+      "source_ids": [
+        "LIT-02",
+        "LIT-03"
+      ],
+      "severity": "high",
+      "confidence": "medium",
+      "recommendation": "Print undersize pilots with stock, fixture from the locating datum, drill/ream, and inspect diameter and position.",
+      "alternative": "Reconsider candidate A if first-layer locating-face performance is demonstrated.",
+      "validation": "First-article CMM or equivalent datum-based bore inspection and assembly check."
+    },
+    {
+      "id": "MECH-04",
+      "title": "Structural release lacks process-specific evidence",
+      "category": "mechanical",
+      "condition": "A 120 N offset load and vibration are specified, but no matching printed-material allowable or representative bracket test is supplied.",
+      "affected_features": [
+        "loaded arm",
+        "arm root"
+      ],
+      "affected_requirement": "Functional safety and service life",
+      "mechanism": "Printed response depends on material, deposited roads, layer welds, thermal history, defects, geometry, orientation, and environment.",
+      "evidence": [
+        "DWG-REV-A"
+      ],
+      "rule_type": "user-requirement",
+      "source_ids": [
+        "LIT-04",
+        "LIT-05"
+      ],
+      "severity": "high",
+      "confidence": "high",
+      "recommendation": "Use qualified analysis with matching process data plus representative bracket or coupon testing.",
+      "alternative": "Reduce the consequence with a mechanical stop or redundant retention and validate the revised system.",
+      "validation": "Execute a defined load/deflection and cyclic test with approved acceptance criteria."
+    }
+  ],
+  "required_before_release": [
+    {
+      "item": "Real supplier capability profile",
+      "why": "The bundled profile is fictional.",
+      "owner": "supplier/Covari",
+      "evidence": "Current approved machine, material, profile, and evidence IDs"
+    },
+    {
+      "item": "Bore operation and inspection plan",
+      "why": "Candidate B depends on it.",
+      "owner": "manufacturing engineer",
+      "evidence": "Work instruction and first-article results"
+    },
+    {
+      "item": "Mechanical acceptance",
+      "why": "Load adequacy is not established.",
+      "owner": "qualified engineer",
+      "evidence": "Approved analysis/test plan and passing results"
+    },
+    {
+      "item": "Cable-clip clearance decision",
+      "why": "The slicer alters the tip.",
+      "owner": "design engineer",
+      "evidence": "Revised CAD/requirement or measured acceptance"
+    }
+  ],
+  "validation_plan": [
+    {
+      "uncertainty": "Bore position and size after candidate-B printing and finishing",
+      "test": "Build and finish three first articles",
+      "conditions": "Production ASA profile, conditioning, support removal, and datum-based drill/ream operation",
+      "sample_count": 3,
+      "measurement": "Diameter and true position from locating datum",
+      "acceptance": "Drawing requirement",
+      "profile_update": "Record results against the approved machine/material/profile revision"
+    },
+    {
+      "uncertainty": "Arm stiffness, strength, and vibration durability",
+      "test": "Representative bracket static and cyclic load test",
+      "conditions": "Production orientation/profile and service temperature",
+      "sample_count": null,
+      "measurement": "Deflection, permanent set, failure load, and cycle count",
+      "acceptance": "Engineer-defined limits",
+      "profile_update": "Link results to the part/process qualification record"
+    },
+    {
+      "uncertainty": "Cable-clip envelope after slicer widening",
+      "test": "Measure and assemble three pilot parts",
+      "conditions": "Production profile",
+      "sample_count": 3,
+      "measurement": "Maximum envelope and cable insertion force",
+      "acceptance": "Assembly requirement",
+      "profile_update": "Record accepted geometry or redesign requirement"
+    }
+  ],
+  "limitations": [
+    "All part names and data in this example are fictional.",
+    "No real supplier or machine capability evidence was supplied.",
+    "No structural certification is provided.",
+    "Cost excludes inspection, drilling/reaming, failure allowance, and supplier margin.",
+    "No RFQ, file sharing, or order was performed."
+  ]
+}

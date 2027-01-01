@@ -1919,5 +1919,445 @@
   "path": "plugins/paideia/skills/course-builder",
   "commit": "e31672fd03302e815645cdb8d18a5436fba78b0a",
   "kitCommit": "e31672fd03302e815645cdb8d18a5436fba78b0a"
+ },
+ "aklofas--bom": {
+  "repo": "aklofas/kicad-happy",
+  "path": "skills/bom",
+  "commit": "84dd153ff6bb4f9489d8d2d1876bdc94b338bda1",
+  "kitCommit": "84dd153ff6bb4f9489d8d2d1876bdc94b338bda1"
+ },
+ "aklofas--datasheets": {
+  "repo": "aklofas/kicad-happy",
+  "path": "skills/datasheets",
+  "commit": "84dd153ff6bb4f9489d8d2d1876bdc94b338bda1",
+  "kitCommit": "84dd153ff6bb4f9489d8d2d1876bdc94b338bda1"
+ },
+ "aklofas--emc": {
+  "repo": "aklofas/kicad-happy",
+  "path": "skills/emc",
+  "commit": "84dd153ff6bb4f9489d8d2d1876bdc94b338bda1",
+  "kitCommit": "84dd153ff6bb4f9489d8d2d1876bdc94b338bda1",
+  "without": [
+   "scripts/test_analyze_harmonic_limits.py"
+  ]
+ },
+ "aklofas--jlcpcb": {
+  "repo": "aklofas/kicad-happy",
+  "path": "skills/jlcpcb",
+  "commit": "84dd153ff6bb4f9489d8d2d1876bdc94b338bda1",
+  "kitCommit": "84dd153ff6bb4f9489d8d2d1876bdc94b338bda1"
+ },
+ "aklofas--kicad": {
+  "repo": "aklofas/kicad-happy",
+  "path": "skills/kicad",
+  "commit": "84dd153ff6bb4f9489d8d2d1876bdc94b338bda1",
+  "kitCommit": "84dd153ff6bb4f9489d8d2d1876bdc94b338bda1"
+ },
+ "aklofas--lcsc": {
+  "repo": "aklofas/kicad-happy",
+  "path": "skills/lcsc",
+  "commit": "84dd153ff6bb4f9489d8d2d1876bdc94b338bda1",
+  "kitCommit": "84dd153ff6bb4f9489d8d2d1876bdc94b338bda1",
+  "without": [
+   "scripts/test_search_lcsc.py"
+  ]
+ },
+ "aklofas--spice": {
+  "repo": "aklofas/kicad-happy",
+  "path": "skills/spice",
+  "commit": "84dd153ff6bb4f9489d8d2d1876bdc94b338bda1",
+  "kitCommit": "84dd153ff6bb4f9489d8d2d1876bdc94b338bda1",
+  "without": [
+   "scripts/test_spice_simulator.py"
+  ]
+ },
+ "alirezarezvani--embedded-iot-mentor": {
+  "repo": "alirezarezvani/claude-skills",
+  "path": "engineering-team/skills/embedded-iot-mentor",
+  "commit": "7c0ac67af0f9f4043685519f9913c84b31fc658e",
+  "kitCommit": "7c0ac67af0f9f4043685519f9913c84b31fc658e"
+ },
+ "arpitg1304--physical-safety-protocol": {
+  "repo": "arpitg1304/robotics-agent-skills",
+  "path": "skills/physical-safety-protocol",
+  "commit": "d55c5290d0876ea758fcf5f5af983105ad67e30b",
+  "kitCommit": "d55c5290d0876ea758fcf5f5af983105ad67e30b"
+ },
+ "beriberikix--zephyr": {
+  "repo": "beriberikix/zephyr-agent-skills",
+  "path": "skills",
+  "commit": "ed63cdfb8cdfbeb5946ea39c33f4aa6bcf3a5cce",
+  "kitCommit": "ed63cdfb8cdfbeb5946ea39c33f4aa6bcf3a5cce"
+ },
+ "homeassistant-ai--home-assistant": {
+  "repo": "homeassistant-ai/skills",
+  "path": "skills/home-assistant-best-practices",
+  "commit": "a053569573d011a895f596e730a396cab433c230",
+  "kitCommit": "a053569573d011a895f596e730a396cab433c230"
+ },
+ "josverl--mpremote": {
+  "repo": "Josverl/mp-agents",
+  "path": "plugins/mpremote/skills/mpremote",
+  "commit": "49edd4c730607978f99da397e8494725263b6f02",
+  "kitCommit": "49edd4c730607978f99da397e8494725263b6f02"
+ },
+ "lordofthesticks0--lvgl-v9": {
+  "repo": "lordofthesticks0/lvgl-v9-skill",
+  "path": "skills/lvgl-v9",
+  "commit": "35d37c3be26dff6917c72201d4dd3ef463adb714",
+  "kitCommit": "35d37c3be26dff6917c72201d4dd3ef463adb714"
+ },
+ "mohitmishra786--baremetal-startup": {
+  "repo": "mohitmishra786/low-level-dev-skills",
+  "path": "skills/baremetal/baremetal-startup",
+  "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+  "kitCommit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c"
+ },
+ "mohitmishra786--datasheet-and-refmanual-reading": {
+  "repo": "mohitmishra786/low-level-dev-skills",
+  "path": "skills/baremetal/datasheet-and-refmanual-reading",
+  "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+  "kitCommit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c"
+ },
+ "mohitmishra786--device-tree": {
+  "repo": "mohitmishra786/low-level-dev-skills",
+  "path": "skills/kernel-dev/device-tree",
+  "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+  "kitCommit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c"
+ },
+ "mohitmishra786--dma-baremetal": {
+  "repo": "mohitmishra786/low-level-dev-skills",
+  "path": "skills/baremetal/dma-baremetal",
+  "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+  "kitCommit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c"
+ },
+ "mohitmishra786--embedded-rust": {
+  "repo": "mohitmishra786/low-level-dev-skills",
+  "path": "skills/embedded/embedded-rust",
+  "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+  "kitCommit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c"
+ },
+ "mohitmishra786--freertos": {
+  "repo": "mohitmishra786/low-level-dev-skills",
+  "path": "skills/embedded/freertos",
+  "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+  "kitCommit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c"
+ },
+ "mohitmishra786--interrupts-and-exceptions-baremetal": {
+  "repo": "mohitmishra786/low-level-dev-skills",
+  "path": "skills/baremetal/interrupts-and-exceptions-baremetal",
+  "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+  "kitCommit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c"
+ },
+ "mohitmishra786--linker-scripts": {
+  "repo": "mohitmishra786/low-level-dev-skills",
+  "path": "skills/embedded/linker-scripts",
+  "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+  "kitCommit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c"
+ },
+ "mohitmishra786--openocd-jtag": {
+  "repo": "mohitmishra786/low-level-dev-skills",
+  "path": "skills/embedded/openocd-jtag",
+  "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+  "kitCommit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c"
+ },
+ "mohitmishra786--qemu-embedded-simulation": {
+  "repo": "mohitmishra786/low-level-dev-skills",
+  "path": "skills/qemu/qemu-embedded-simulation",
+  "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+  "kitCommit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c"
+ },
+ "mohitmishra786--stm32-baremetal": {
+  "repo": "mohitmishra786/low-level-dev-skills",
+  "path": "skills/baremetal/stm32-baremetal",
+  "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+  "kitCommit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c"
+ },
+ "mohitmishra786--writing-char-drivers": {
+  "repo": "mohitmishra786/low-level-dev-skills",
+  "path": "skills/kernel-dev/writing-char-drivers",
+  "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+  "kitCommit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c"
+ },
+ "wedsamuel1230--lvgl-preview": {
+  "repo": "wedsamuel1230/lvgl-preview-agent-skill",
+  "path": "skills/lvgl-preview",
+  "commit": "eabb57229da78f5f1df030ab9f59b4bad82a2ff8",
+  "kitCommit": "eabb57229da78f5f1df030ab9f59b4bad82a2ff8"
+ },
+ "wokwi--simulation": {
+  "repo": "wokwi/skills",
+  "path": "skills",
+  "commit": "9088be33feac37f19150ae8ed1c29632a5aec7b7",
+  "kitCommit": "9088be33feac37f19150ae8ed1c29632a5aec7b7"
+ },
+ "k-dense--scikit-learn": {
+  "repo": "K-Dense-AI/claude-scientific-skills",
+  "path": "skills/scikit-learn",
+  "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+  "kitCommit": "cf1d86a151032053f89089b79f24642240b754cb"
+ },
+ "k-dense--shap": {
+  "repo": "K-Dense-AI/claude-scientific-skills",
+  "path": "skills/shap",
+  "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+  "kitCommit": "cf1d86a151032053f89089b79f24642240b754cb"
+ },
+ "k-dense--statsmodels": {
+  "repo": "K-Dense-AI/claude-scientific-skills",
+  "path": "skills/statsmodels",
+  "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+  "kitCommit": "cf1d86a151032053f89089b79f24642240b754cb"
+ },
+ "k-dense--pymc": {
+  "repo": "K-Dense-AI/claude-scientific-skills",
+  "path": "skills/pymc",
+  "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+  "kitCommit": "cf1d86a151032053f89089b79f24642240b754cb"
+ },
+ "k-dense--exploratory-data-analysis": {
+  "repo": "K-Dense-AI/claude-scientific-skills",
+  "path": "skills/exploratory-data-analysis",
+  "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+  "kitCommit": "cf1d86a151032053f89089b79f24642240b754cb"
+ },
+ "k-dense--experimental-design": {
+  "repo": "K-Dense-AI/claude-scientific-skills",
+  "path": "skills/experimental-design",
+  "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+  "kitCommit": "cf1d86a151032053f89089b79f24642240b754cb"
+ },
+ "k-dense--statistical-power": {
+  "repo": "K-Dense-AI/claude-scientific-skills",
+  "path": "skills/statistical-power",
+  "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+  "kitCommit": "cf1d86a151032053f89089b79f24642240b754cb"
+ },
+ "k-dense--polars": {
+  "repo": "K-Dense-AI/claude-scientific-skills",
+  "path": "skills/polars",
+  "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+  "kitCommit": "cf1d86a151032053f89089b79f24642240b754cb"
+ },
+ "k-dense--aeon": {
+  "repo": "K-Dense-AI/claude-scientific-skills",
+  "path": "skills/aeon",
+  "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+  "kitCommit": "cf1d86a151032053f89089b79f24642240b754cb"
+ },
+ "k-dense--timesfm-forecasting": {
+  "repo": "K-Dense-AI/claude-scientific-skills",
+  "path": "skills/timesfm-forecasting",
+  "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+  "kitCommit": "cf1d86a151032053f89089b79f24642240b754cb"
+ },
+ "k-dense--pytorch-lightning": {
+  "repo": "K-Dense-AI/claude-scientific-skills",
+  "path": "skills/pytorch-lightning",
+  "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+  "kitCommit": "cf1d86a151032053f89089b79f24642240b754cb"
+ },
+ "k-dense--stable-baselines3": {
+  "repo": "K-Dense-AI/claude-scientific-skills",
+  "path": "skills/stable-baselines3",
+  "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+  "kitCommit": "cf1d86a151032053f89089b79f24642240b754cb"
+ },
+ "k-dense--transformers": {
+  "repo": "K-Dense-AI/claude-scientific-skills",
+  "path": "skills/transformers",
+  "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+  "kitCommit": "cf1d86a151032053f89089b79f24642240b754cb"
+ },
+ "k-dense--optimize-for-gpu": {
+  "repo": "K-Dense-AI/claude-scientific-skills",
+  "path": "skills/optimize-for-gpu",
+  "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+  "kitCommit": "cf1d86a151032053f89089b79f24642240b754cb"
+ },
+ "k-dense--geopandas": {
+  "repo": "K-Dense-AI/claude-scientific-skills",
+  "path": "skills/geopandas",
+  "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+  "kitCommit": "cf1d86a151032053f89089b79f24642240b754cb"
+ },
+ "orchestra-research--ml-training-recipes": {
+  "repo": "Orchestra-Research/AI-Research-SKILLs",
+  "path": "10-optimization/ml-training-recipes",
+  "commit": "773a52944ba4747a18bd4ae9ade53fff041adcbc",
+  "kitCommit": "773a52944ba4747a18bd4ae9ade53fff041adcbc"
+ },
+ "orchestra-research--lm-evaluation-harness": {
+  "repo": "Orchestra-Research/AI-Research-SKILLs",
+  "path": "11-evaluation/lm-evaluation-harness",
+  "commit": "773a52944ba4747a18bd4ae9ade53fff041adcbc",
+  "kitCommit": "773a52944ba4747a18bd4ae9ade53fff041adcbc"
+ },
+ "huggingface--trl-training": {
+  "repo": "huggingface/skills",
+  "path": "skills/trl-training",
+  "commit": "a59341a672191f53d63157755606af3c3c3b2194",
+  "kitCommit": "a59341a672191f53d63157755606af3c3c3b2194"
+ },
+ "huggingface--train-sentence-transformers": {
+  "repo": "huggingface/skills",
+  "path": "skills/train-sentence-transformers",
+  "commit": "a59341a672191f53d63157755606af3c3c3b2194",
+  "kitCommit": "a59341a672191f53d63157755606af3c3c3b2194"
+ },
+ "huggingface--huggingface-vision-trainer": {
+  "repo": "huggingface/skills",
+  "path": "skills/huggingface-vision-trainer",
+  "commit": "a59341a672191f53d63157755606af3c3c3b2194",
+  "kitCommit": "a59341a672191f53d63157755606af3c3c3b2194"
+ },
+ "huggingface--huggingface-datasets": {
+  "repo": "huggingface/skills",
+  "path": "skills/huggingface-datasets",
+  "commit": "a59341a672191f53d63157755606af3c3c3b2194",
+  "kitCommit": "a59341a672191f53d63157755606af3c3c3b2194"
+ },
+ "huggingface--hf-mem": {
+  "repo": "huggingface/skills",
+  "path": "skills/hf-mem",
+  "commit": "a59341a672191f53d63157755606af3c3c3b2194",
+  "kitCommit": "a59341a672191f53d63157755606af3c3c3b2194"
+ },
+ "huggingface--huggingface-gradio": {
+  "repo": "huggingface/skills",
+  "path": "skills/huggingface-gradio",
+  "commit": "a59341a672191f53d63157755606af3c3c3b2194",
+  "kitCommit": "a59341a672191f53d63157755606af3c3c3b2194"
+ },
+ "huggingface--hf-cli": {
+  "repo": "huggingface/skills",
+  "path": "skills/hf-cli",
+  "commit": "a59341a672191f53d63157755606af3c3c3b2194",
+  "kitCommit": "a59341a672191f53d63157755606af3c3c3b2194"
+ },
+ "huggingface--transformers-js": {
+  "repo": "huggingface/skills",
+  "path": "skills/transformers-js",
+  "commit": "a59341a672191f53d63157755606af3c3c3b2194",
+  "kitCommit": "a59341a672191f53d63157755606af3c3c3b2194"
+ },
+ "duckdb--duckdb": {
+  "repo": "duckdb/duckdb-skills",
+  "path": "skills",
+  "commit": "44dfbbb414e54187964a2212eae28495f6ae21d9",
+  "kitCommit": "44dfbbb414e54187964a2212eae28495f6ae21d9"
+ },
+ "marimo-team--marimo-notebook": {
+  "repo": "marimo-team/skills",
+  "path": "skills/marimo-notebook",
+  "commit": "d5783f16066d6b05576e8a8637466c11f2433734",
+  "kitCommit": "d5783f16066d6b05576e8a8637466c11f2433734"
+ },
+ "marimo-team--jupyter-to-marimo": {
+  "repo": "marimo-team/skills",
+  "path": "skills/jupyter-to-marimo",
+  "commit": "d5783f16066d6b05576e8a8637466c11f2433734",
+  "kitCommit": "d5783f16066d6b05576e8a8637466c11f2433734"
+ },
+ "mlflow--mlflow-evaluation": {
+  "repo": "mlflow/skills",
+  "path": "mlflow-evaluation",
+  "commit": "5ca5553403df3a434fba01782b06d0cf1f42f469",
+  "kitCommit": "5ca5553403df3a434fba01782b06d0cf1f42f469"
+ },
+ "mlflow--mlflow-onboarding": {
+  "repo": "mlflow/skills",
+  "path": "mlflow-onboarding",
+  "commit": "5ca5553403df3a434fba01782b06d0cf1f42f469",
+  "kitCommit": "5ca5553403df3a434fba01782b06d0cf1f42f469"
+ },
+ "mlflow--mlflow-docs": {
+  "repo": "mlflow/skills",
+  "path": "mlflow-docs",
+  "commit": "5ca5553403df3a434fba01782b06d0cf1f42f469",
+  "kitCommit": "5ca5553403df3a434fba01782b06d0cf1f42f469"
+ },
+ "dbt-labs--using-dbt-for-analytics-engineering": {
+  "repo": "dbt-labs/dbt-agent-skills",
+  "path": "skills/dbt/skills/using-dbt-for-analytics-engineering",
+  "commit": "b8facde20b7a92c40ce3e6b86b71c4b92aa44040",
+  "kitCommit": "b8facde20b7a92c40ce3e6b86b71c4b92aa44040"
+ },
+ "dbt-labs--adding-dbt-unit-test": {
+  "repo": "dbt-labs/dbt-agent-skills",
+  "path": "skills/dbt/skills/adding-dbt-unit-test",
+  "commit": "b8facde20b7a92c40ce3e6b86b71c4b92aa44040",
+  "kitCommit": "b8facde20b7a92c40ce3e6b86b71c4b92aa44040"
+ },
+ "anthropics--sql-queries": {
+  "repo": "anthropics/knowledge-work-plugins",
+  "path": "data/skills/sql-queries",
+  "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+  "kitCommit": "cda82fc853026cda5cfac488ea6d931cf5c89859"
+ },
+ "anthropics--validate-data": {
+  "repo": "anthropics/knowledge-work-plugins",
+  "path": "data/skills/validate-data",
+  "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+  "kitCommit": "cda82fc853026cda5cfac488ea6d931cf5c89859"
+ },
+ "anthropics--explore-data": {
+  "repo": "anthropics/knowledge-work-plugins",
+  "path": "data/skills/explore-data",
+  "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+  "kitCommit": "cda82fc853026cda5cfac488ea6d931cf5c89859"
+ },
+ "anthropics--build-dashboard": {
+  "repo": "anthropics/knowledge-work-plugins",
+  "path": "data/skills/build-dashboard",
+  "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+  "kitCommit": "cda82fc853026cda5cfac488ea6d931cf5c89859"
+ },
+ "github--3d-printing": {
+  "repo": "github/awesome-copilot",
+  "path": "skills/3d-printing",
+  "commit": "a76e5d427864407dd014a49602153da65083da3e",
+  "kitCommit": "a76e5d427864407dd014a49602153da65083da3e",
+  "without": [
+   "tests"
+  ]
+ },
+ "metabuild3d--fdm-design-for-printing": {
+  "repo": "Metabuild3D/Claude-CAD-3D-Printing",
+  "path": "skills/fdm-design-for-printing",
+  "commit": "8fb97d09039ef946e0b528d3f9d87b3b7631b022",
+  "kitCommit": "8fb97d09039ef946e0b528d3f9d87b3b7631b022"
+ },
+ "metabuild3d--polymaker-materials": {
+  "repo": "Metabuild3D/Claude-CAD-3D-Printing",
+  "path": "skills/polymaker-materials",
+  "commit": "8fb97d09039ef946e0b528d3f9d87b3b7631b022",
+  "kitCommit": "8fb97d09039ef946e0b528d3f9d87b3b7631b022"
+ },
+ "v0v1kkk--fdm-structural-review": {
+  "repo": "v0v1kkk/freecad-engineering",
+  "path": "skills/fdm-structural-review",
+  "commit": "6d4836236cc857353afa419d148028c71677eefd",
+  "kitCommit": "6d4836236cc857353afa419d148028c71677eefd",
+  "without": [
+   "agents",
+   "scripts/test_validate_material_profile.py"
+  ]
+ },
+ "v0v1kkk--mechanical-strength-review": {
+  "repo": "v0v1kkk/freecad-engineering",
+  "path": "skills/mechanical-strength-review",
+  "commit": "6d4836236cc857353afa419d148028c71677eefd",
+  "kitCommit": "6d4836236cc857353afa419d148028c71677eefd",
+  "without": [
+   "agents",
+   "scripts/test_mechanics_check.py"
+  ]
+ },
+ "gjaloyan--print3d-designer": {
+  "repo": "gjaloyan/print3d-designer",
+  "path": "skills/print3d-designer",
+  "commit": "a166a5e3c796d5fc6607d85564c2a8f917690646",
+  "kitCommit": "a166a5e3c796d5fc6607d85564c2a8f917690646"
  }
 }

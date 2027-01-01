@@ -166,6 +166,76 @@ Copied unchanged, except that tests, demos and large media files were left out. 
 | majidmanzarpour--threejs-game-ui-designer | majidmanzarpour/threejs-game-skills | skills/threejs-game-ui-designer |
 | majidmanzarpour--threejs-debug-profiler | majidmanzarpour/threejs-game-skills | skills/threejs-debug-profiler |
 | mattpocock--codebase-design | mattpocock/skills | skills/engineering/codebase-design |
+| aklofas--bom | aklofas/kicad-happy | skills/bom |
+| aklofas--datasheets | aklofas/kicad-happy | skills/datasheets |
+| aklofas--emc | aklofas/kicad-happy | skills/emc |
+| aklofas--jlcpcb | aklofas/kicad-happy | skills/jlcpcb |
+| aklofas--kicad | aklofas/kicad-happy | skills/kicad |
+| aklofas--lcsc | aklofas/kicad-happy | skills/lcsc |
+| aklofas--spice | aklofas/kicad-happy | skills/spice |
+| alirezarezvani--embedded-iot-mentor | alirezarezvani/claude-skills | engineering-team/skills/embedded-iot-mentor |
+| arpitg1304--physical-safety-protocol | arpitg1304/robotics-agent-skills | skills/physical-safety-protocol |
+| beriberikix--zephyr | beriberikix/zephyr-agent-skills | skills |
+| homeassistant-ai--home-assistant | homeassistant-ai/skills | skills/home-assistant-best-practices |
+| josverl--mpremote | Josverl/mp-agents | plugins/mpremote/skills/mpremote |
+| lordofthesticks0--lvgl-v9 | lordofthesticks0/lvgl-v9-skill | skills/lvgl-v9 |
+| mohitmishra786--baremetal-startup | mohitmishra786/low-level-dev-skills | skills/baremetal/baremetal-startup |
+| mohitmishra786--datasheet-and-refmanual-reading | mohitmishra786/low-level-dev-skills | skills/baremetal/datasheet-and-refmanual-reading |
+| mohitmishra786--device-tree | mohitmishra786/low-level-dev-skills | skills/kernel-dev/device-tree |
+| mohitmishra786--dma-baremetal | mohitmishra786/low-level-dev-skills | skills/baremetal/dma-baremetal |
+| mohitmishra786--embedded-rust | mohitmishra786/low-level-dev-skills | skills/embedded/embedded-rust |
+| mohitmishra786--freertos | mohitmishra786/low-level-dev-skills | skills/embedded/freertos |
+| mohitmishra786--interrupts-and-exceptions-baremetal | mohitmishra786/low-level-dev-skills | skills/baremetal/interrupts-and-exceptions-baremetal |
+| mohitmishra786--linker-scripts | mohitmishra786/low-level-dev-skills | skills/embedded/linker-scripts |
+| mohitmishra786--openocd-jtag | mohitmishra786/low-level-dev-skills | skills/embedded/openocd-jtag |
+| mohitmishra786--qemu-embedded-simulation | mohitmishra786/low-level-dev-skills | skills/qemu/qemu-embedded-simulation |
+| mohitmishra786--stm32-baremetal | mohitmishra786/low-level-dev-skills | skills/baremetal/stm32-baremetal |
+| mohitmishra786--writing-char-drivers | mohitmishra786/low-level-dev-skills | skills/kernel-dev/writing-char-drivers |
+| wedsamuel1230--lvgl-preview | wedsamuel1230/lvgl-preview-agent-skill | skills/lvgl-preview |
+| wokwi--simulation | wokwi/skills | skills |
+| k-dense--scikit-learn | K-Dense-AI/claude-scientific-skills | skills/scikit-learn |
+| k-dense--shap | K-Dense-AI/claude-scientific-skills | skills/shap |
+| k-dense--statsmodels | K-Dense-AI/claude-scientific-skills | skills/statsmodels |
+| k-dense--pymc | K-Dense-AI/claude-scientific-skills | skills/pymc |
+| k-dense--exploratory-data-analysis | K-Dense-AI/claude-scientific-skills | skills/exploratory-data-analysis |
+| k-dense--experimental-design | K-Dense-AI/claude-scientific-skills | skills/experimental-design |
+| k-dense--statistical-power | K-Dense-AI/claude-scientific-skills | skills/statistical-power |
+| k-dense--polars | K-Dense-AI/claude-scientific-skills | skills/polars |
+| k-dense--aeon | K-Dense-AI/claude-scientific-skills | skills/aeon |
+| k-dense--timesfm-forecasting | K-Dense-AI/claude-scientific-skills | skills/timesfm-forecasting |
+| k-dense--pytorch-lightning | K-Dense-AI/claude-scientific-skills | skills/pytorch-lightning |
+| k-dense--stable-baselines3 | K-Dense-AI/claude-scientific-skills | skills/stable-baselines3 |
+| k-dense--transformers | K-Dense-AI/claude-scientific-skills | skills/transformers |
+| k-dense--optimize-for-gpu | K-Dense-AI/claude-scientific-skills | skills/optimize-for-gpu |
+| k-dense--geopandas | K-Dense-AI/claude-scientific-skills | skills/geopandas |
+| orchestra-research--ml-training-recipes | Orchestra-Research/AI-Research-SKILLs | 10-optimization/ml-training-recipes |
+| orchestra-research--lm-evaluation-harness | Orchestra-Research/AI-Research-SKILLs | 11-evaluation/lm-evaluation-harness |
+| huggingface--trl-training | huggingface/skills | skills/trl-training |
+| huggingface--train-sentence-transformers | huggingface/skills | skills/train-sentence-transformers |
+| huggingface--huggingface-vision-trainer | huggingface/skills | skills/huggingface-vision-trainer |
+| huggingface--huggingface-datasets | huggingface/skills | skills/huggingface-datasets |
+| huggingface--hf-mem | huggingface/skills | skills/hf-mem |
+| huggingface--huggingface-gradio | huggingface/skills | skills/huggingface-gradio |
+| huggingface--hf-cli | huggingface/skills | skills/hf-cli |
+| huggingface--transformers-js | huggingface/skills | skills/transformers-js |
+| duckdb--duckdb | duckdb/duckdb-skills | skills |
+| marimo-team--marimo-notebook | marimo-team/skills | skills/marimo-notebook |
+| marimo-team--jupyter-to-marimo | marimo-team/skills | skills/jupyter-to-marimo |
+| mlflow--mlflow-evaluation | mlflow/skills | mlflow-evaluation |
+| mlflow--mlflow-onboarding | mlflow/skills | mlflow-onboarding |
+| mlflow--mlflow-docs | mlflow/skills | mlflow-docs |
+| dbt-labs--using-dbt-for-analytics-engineering | dbt-labs/dbt-agent-skills | skills/dbt/skills/using-dbt-for-analytics-engineering |
+| dbt-labs--adding-dbt-unit-test | dbt-labs/dbt-agent-skills | skills/dbt/skills/adding-dbt-unit-test |
+| anthropics--sql-queries | anthropics/knowledge-work-plugins | data/skills/sql-queries |
+| anthropics--validate-data | anthropics/knowledge-work-plugins | data/skills/validate-data |
+| anthropics--explore-data | anthropics/knowledge-work-plugins | data/skills/explore-data |
+| anthropics--build-dashboard | anthropics/knowledge-work-plugins | data/skills/build-dashboard |
+| github--3d-printing | github/awesome-copilot | skills/3d-printing |
+| metabuild3d--fdm-design-for-printing | Metabuild3D/Claude-CAD-3D-Printing | skills/fdm-design-for-printing |
+| metabuild3d--polymaker-materials | Metabuild3D/Claude-CAD-3D-Printing | skills/polymaker-materials |
+| v0v1kkk--fdm-structural-review | v0v1kkk/freecad-engineering | skills/fdm-structural-review |
+| v0v1kkk--mechanical-strength-review | v0v1kkk/freecad-engineering | skills/mechanical-strength-review |
+| gjaloyan--print3d-designer | gjaloyan/print3d-designer | skills/print3d-designer |
 
 The ten rows just above `anthropics--frontend-design` came from design-skills-kit.zip. `devmartinese--awwwards-animations` and `vercel-labs--web-design-guidelines` state "MIT" in their repository README and have no separate licence file. `vercel-labs--react-best-practices` and `vercel-labs--react-view-transitions` say "license: MIT" in the skill itself. `kajisho5--ffmpeg-skill` is kept without its installer and the notes for its own developers (`without` in `sources.json`).
 | oguzhankayan--turkish-native | oguzhankayan/turkish-native | . |
@@ -374,3 +444,19 @@ Changed or our own, 30 December 2026, for the academic department (no entry in `
 The folders `alterlab--...` carry a NOTICE: many of them go back to K-Dense-AI/scientific-agent-skills (MIT). The four skills of that collection under CC BY-NC (deep-research, paper-writer, paper-reviewer, research-pipeline) were not taken: this kit is MIT.
 
 The 1,432 logos in `kaankiziltug--logo-design` probably come from gilbarbara/logos (CC0): most file names are the same, the skill itself does not say. `vincentwei1021--video-shotcraft` is kept without the ten Mixkit sounds of its template, which may not be passed on, and without two sponsor pictures (`without` in `sources.json`).
+
+Changed on 1 January 2027, for the departments embedded and print (no entry in `sources.json`):
+
+- `monoradio102--breadboard-viewer`: monoradio102/breadboard-viewer, `dist/bb.mjs` and the skill, commit 74cf0e3534b857abe9817765554593fcb853d5ce (MIT). Texts of the program translated from Japanese, own instructions, own `boards.json`.
+- `wedsamuel1230--embedded-engineering`: wedsamuel1230/embedded-engineering-skills, commit 74a744030161e6c974ac34bf60b2622927fef0b8 (MIT). 26 skills as guides under one own index; tests, evaluations and its installers left out.
+- `tonylofgren--esphome`: tonylofgren/aurora-smart-home, `esphome`, commit d6b807077efc34262cc77229f706a2c5e2a95450 (MIT). Without pictures and the roles of its team; last section our own.
+- `dbwls99706--ros2-engineering`: dbwls99706/ros2-engineering-skills, commit 1bce49e5a28ea7dd7868667f64eabdc7fc3586c6 (Apache-2.0). Only the skill, its references and scripts.
+- `mohitmishra786--bootloaders-embedded` and `mohitmishra786--peripherals-from-datasheet`: mohitmishra786/low-level-dev-skills, commit 92ded2dd7e5bd291ad798571dfca5b226b229a2c (MIT). One fault repaired in each: interrupts stayed off after the jump, a missing bracket in the wait for the PLL.
+- `earthtojake--cad` and `earthtojake--print3d`: earthtojake/text-to-cad, `skills/cad` and `skills/print3d`, commit 825a155b1671101006e07857d8d7e95758cc1b39 (MIT). Installing by itself taken out.
+- `covari-mfg--review-fdm-part`: covari-mfg/manufacturing-skills, `skills/review-fdm-part`, commit 9ce8f86dbfbb9c80cc85597c1b26975fdc802be8 (Apache-2.0, NOTICE in the folder). The hand-over to the company of its authors taken out, without evaluations.
+- `woliveiras--fdm-printing-and-care`: woliveiras/k2-3d-printing-skill, `skills/k2-3d-printing`, commit 5043239c2567e69cd701fb819a62ca4e0cff3c26 (MIT). Written for one printer; own, general `SKILL.md`, without the memory of printers and the part about its filament changer.
+- `huggingface--huggingface-trackio`: huggingface/skills, `skills/huggingface-trackio`, commit a59341a672191f53d63157755606af3c3c3b2194 (Apache-2.0). Two names in one example changed.
+
+Our own, 1 January 2027: `agent-kit--local-models` (from the documentation of llama.cpp, Ollama, PEFT and TRL), `agent-kit--measure-and-fit`, `agent-kit--board-game-parts`, `agent-kit--printer-and-slicer` (numbers from the skills beside them, from the makers' pages and the presets of OrcaSlicer 2.5.5).
+
+`metabuild3d--...`: text under CC BY 4.0, "MetaBuild3D - https://metabuild3d.com". The `anthropics--...` data skills mention a `CONNECTORS.md` that was not taken. Looked at and not taken: The Boardgame Insert Toolkit (not for selling), OrcaSlicer's own skills (AGPL-3.0 and only for 2.6).

@@ -1,0 +1,496 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://covari.io/schemas/fdm-dfm-report.schema.json",
+  "title": "Covari FDM DFM report",
+  "type": "object",
+  "required": [
+    "part",
+    "decision",
+    "verdict",
+    "evidence",
+    "claim_ceiling",
+    "capability_context",
+    "orientation_comparison",
+    "top_decisions",
+    "findings",
+    "required_before_release",
+    "validation_plan",
+    "limitations"
+  ],
+  "properties": {
+    "part": {
+      "type": "object",
+      "required": [
+        "name",
+        "revision"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revision": {
+          "type": "string",
+          "minLength": 1
+        },
+        "units": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "intended_use": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "failure_consequence": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "negligible",
+            "minor",
+            "moderate",
+            "serious",
+            "critical",
+            "unknown",
+            null
+          ]
+        }
+      },
+      "additionalProperties": true
+    },
+    "decision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "verdict": {
+      "enum": [
+        "ready-for-matching-validated-profile",
+        "conditionally-ready",
+        "not-ready-for-selected-profile",
+        "insufficient-evidence-for-release"
+      ]
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "kind",
+          "status",
+          "supports",
+          "limitations"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "kind": {
+            "enum": [
+              "image",
+              "mesh",
+              "cad",
+              "drawing",
+              "requirements",
+              "slicer-project",
+              "toolpath",
+              "capability-profile",
+              "physical-part",
+              "inspection-data",
+              "test-data",
+              "other"
+            ]
+          },
+          "source": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "revision": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "status": {
+            "enum": [
+              "supplied",
+              "measured",
+              "calculated",
+              "inferred",
+              "unknown"
+            ]
+          },
+          "supports": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "limitations": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "claim_ceiling": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "capability_context": {
+      "type": "object",
+      "required": [
+        "match_status"
+      ],
+      "properties": {
+        "profile_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "profile_version": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "match_status": {
+          "enum": [
+            "matching",
+            "partial",
+            "absent"
+          ]
+        },
+        "machine": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "material": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "nozzle_mm": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "layer_height_mm": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "slicer_profile": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": true
+    },
+    "orientation_comparison": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "description",
+          "disposition",
+          "tradeoffs"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "disposition": {
+            "enum": [
+              "recommended",
+              "credible-alternative",
+              "hold",
+              "rejected",
+              "fixed-by-requirement"
+            ]
+          },
+          "metrics": {
+            "type": "object"
+          },
+          "tradeoffs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "top_decisions": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "required": [
+          "decision",
+          "why",
+          "action",
+          "evidence_needed"
+        ],
+        "properties": {
+          "decision": {
+            "type": "string"
+          },
+          "why": {
+            "type": "string"
+          },
+          "action": {
+            "type": "string"
+          },
+          "owner": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "evidence_needed": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "category",
+          "condition",
+          "affected_requirement",
+          "mechanism",
+          "evidence",
+          "rule_type",
+          "severity",
+          "confidence",
+          "recommendation",
+          "validation"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Z0-9_-]+$"
+          },
+          "title": {
+            "type": "string"
+          },
+          "category": {
+            "enum": [
+              "digital-model",
+              "capacity",
+              "toolpath",
+              "orientation",
+              "support",
+              "bridge",
+              "overhang",
+              "wall-feature",
+              "hole-fit",
+              "fastener-insert",
+              "mechanical",
+              "material-environment",
+              "thermal-distortion",
+              "dimensional",
+              "surface",
+              "postprocessing",
+              "inspection",
+              "production",
+              "cost",
+              "other"
+            ]
+          },
+          "condition": {
+            "type": "string"
+          },
+          "affected_features": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "affected_requirement": {
+            "type": "string"
+          },
+          "mechanism": {
+            "type": "string"
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "rule_type": {
+            "enum": [
+              "process-principle",
+              "literature-guidance",
+              "capability-rule",
+              "shop-preference",
+              "user-requirement"
+            ]
+          },
+          "source_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "severity": {
+            "enum": [
+              "blocker",
+              "high",
+              "medium",
+              "low",
+              "information"
+            ]
+          },
+          "confidence": {
+            "enum": [
+              "high",
+              "medium",
+              "low"
+            ]
+          },
+          "recommendation": {
+            "type": "string"
+          },
+          "alternative": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "validation": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "required_before_release": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "item",
+          "why",
+          "evidence"
+        ],
+        "properties": {
+          "item": {
+            "type": "string"
+          },
+          "why": {
+            "type": "string"
+          },
+          "owner": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "evidence": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "validation_plan": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "uncertainty",
+          "test",
+          "conditions",
+          "measurement",
+          "acceptance"
+        ],
+        "properties": {
+          "uncertainty": {
+            "type": "string"
+          },
+          "test": {
+            "type": "string"
+          },
+          "conditions": {
+            "type": "string"
+          },
+          "sample_count": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 1
+          },
+          "measurement": {
+            "type": "string"
+          },
+          "acceptance": {
+            "type": "string"
+          },
+          "profile_update": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": true
+}

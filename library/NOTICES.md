@@ -22,6 +22,9 @@ The photographs are not MIT. Author, source page and licence of each stand in `a
 `assets/components/fx-map/sample-map.json` contains information from OpenStreetMap, © OpenStreetMap contributors, made available under the Open Database License, https://opendatacommons.org/licenses/odbl/1-0/
 Icons: sources and licences in `icons-credits.json` (Gil Barbara and Simple Icons CC0, vscode-icons MIT, Lucide ISC).
 
+## metabuild3d--* (text CC BY 4.0, programs MIT)
+MetaBuild3D - https://metabuild3d.com. Text: https://creativecommons.org/licenses/by/4.0/legalcode
+
 ## Logos and trademarks
 Logos in `kaankiziltug--logo-design/assets/library`, `leonxlnx--design-taste-frontend` and anywhere else are trademarks of their owners. No licence here covers them. They are for study and for naming the real product, never for a mark of your own, and do not mean that anybody supports this kit.
 
