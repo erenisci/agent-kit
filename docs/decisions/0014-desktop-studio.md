@@ -1,5 +1,5 @@
 ---
-summary: A desktop studio of 12 agents for programs on Windows, macOS and Linux, built on Tauri or Electron, that borrows from the web studio what is the same everywhere.
+summary: A desktop studio for programs on Windows, macOS and Linux, built on Tauri or Electron. Its borrowing from the web studio ended with decision 0015, today it has 20 agents.
 status: accepted
 date: 2026-12-29
 ---

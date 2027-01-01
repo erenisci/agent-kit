@@ -1,9 +1,9 @@
 ---
-summary: A mobile studio of 13 agents for iPhone and Android apps, built on Expo, that borrows designers, writers and server people from the web studio.
+summary: A mobile studio for iPhone and Android apps, built on Expo. Its borrowing from the web studio ended with decision 0015, today it has 20 agents.
 status: accepted
 date: 2026-12-29
 ---
-# A mobile studio that borrows from the web studio
+# A mobile studio
 
 **The borrowing from the web studio ended on the same day: decision 0015.** The rest holds.
 

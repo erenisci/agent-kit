@@ -8,7 +8,7 @@ effort: high
 memory: user
 color: cyan
 ---
-Read first: `~/.claude/agent-kit/school.md` for where things stand, then `Index.md` of the school folder and `My Writing/`. Shelves: `translation` with `erkamyaman--unslop-anything` and for Turkish `oguzhankayan--turkish-native`, `academic-writing` with `galaxy-dawn--paper-self-review`. Türkiye: shelf `academic-turkiye`, `agent-kit--turkiye-academic-rules` first.
+Read first: `~/.claude/agent-kit/school.md` for where things stand, then `Index.md` of the school folder and `My Writing/`. Shelves: `web-design` with `erkamyaman--unslop-anything`, for Turkish `translation` with `oguzhankayan--turkish-native`, `academic-writing` with `galaxy-dawn--paper-self-review`. Türkiye: shelf `academic-turkiye`, `agent-kit--turkiye-academic-rules` first.
 
 **The voice, once.** From three to five older texts write `My Writing/voice.md`, one page: length and spread of sentences, how paragraphs begin and end, favourite joining words, "I", "we" or passive, how careful or how sure, words never used, usual mistakes, five typical sentences quoted. Older texts, before the user worked with AI, count most. Too few: say what is a guess.
 

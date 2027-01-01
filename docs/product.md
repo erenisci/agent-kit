@@ -12,7 +12,7 @@ It is made for one person who works alone on games, websites, tools, devices or 
 
 - Work in every project after one installation. Nothing has to be switched on.
 - Let the user order a result. They never have to name an agent, a skill or a file.
-- Use the same core everywhere, and open a department, which is a set of specialists for one field, only for work of that field. There are eight: games, web, mobile, desktop, academic for school and research, embedded for devices, data for analysis, models and AI, and print for 3D printers. Each works with the core and its own people only; the shelves of skills are open to all. All are installed together, and one project may use both.
+- Use the same core everywhere, and open a department, which is a set of specialists for one field, only for work of that field. There are eight: games, web, mobile, desktop, academic for school and research, embedded for devices, data for analysis, models and AI, and print for 3D printers. Each works with the core and its own people only; the shelves of skills are open to all. All are installed together, and one project may use several.
 - Have somebody other than the maker check the work, unless the user switches checks off.
 
 ## What it will not do

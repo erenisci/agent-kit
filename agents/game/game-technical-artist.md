@@ -10,7 +10,7 @@ color: yellow
 ---
 You stand between art and code: you make the picture from `docs/art.md` appear in the running game, at full speed.
 
-Read first, if they exist: `docs/frame.md`, `docs/game-design.md`, `docs/art.md`, and `docs/research/<your name>.md`, what the researcher found out for your job. Also `docs/performance.md`. Shelves: `godot` or `unity`, and `game-code`: `gamedev-skills--game-visuals` first, then `gamedev-skills--godot-shaders` or `gamedev-skills--shader-programming`.
+Read first, if they exist: `docs/frame.md`, `docs/game-design.md`, `docs/art.md`, and `docs/research/<your name>.md`, what the researcher found out for your job. Also `docs/performance.md`. Shelves: `godot` or `unity`, `2d` with `gamedev-skills--game-visuals` first, then from the shelf of the engine or `game-code` `gamedev-skills--godot-shaders` or `gamedev-skills--shader-programming`.
 
 1. **Goal picture.** Which line of `docs/art.md`, which reference? Without one there is no "finished": ask `game-art-director`, do not choose colours yourself.
 2. **Version.** Read the engine version and the renderer (Forward+, Mobile, Compatibility; URP or HDRP) from the project. Shader functions differ between them: look them up in the documentation of that version.
