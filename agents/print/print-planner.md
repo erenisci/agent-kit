@@ -23,6 +23,23 @@ Read first, if they exist: `docs/frame.md`, `docs/printer.md`, `docs/measures.md
 9. **Hours and grams** for each piece as a range, with what was assumed, and the whole set in evenings. Say it before the user agrees: an insert can take 30 hours.
 10. **Order**: test piece, one of each kind, then the rest. Who of the department does what.
 
+**Any kind of wish is yours**, useful, pretty or just for fun. Who leads, and what people forget:
+
+| Kind | Leads | Do not forget |
+| - | - | - |
+| Holder, hook, organiser, napkin holder, spare part | `print-designer` | the place, the load, how it is taken out |
+| Housing for electronics | `print-designer` | `docs/housing.md` |
+| Box that clicks, hinge, folding or moving toy, puzzle | `print-mechanism-designer` | play, test piece |
+| Board game, insert, dice tower | `print-board-game-designer` | sleeves, closed lid |
+| Figure, decoration, vase, mask, costume part | `print-sculptor` | pieces for the bed, size of the body it is worn on; a vase with one wall is a setting for `print-slicer` |
+| Keyring, name plate, stamp, gift with a text | `print-designer` | strokes thick enough, letters such as ğ, ş, ı; a stamp is mirrored |
+| Picture that shows when light shines through | `print-mesh-engineer` | printed standing, white, thickness tried on a small piece |
+| Lamp | `print-designer` | only cool LED, low voltage, air; never mains |
+| Body of a robot, car or drone | `print-designer` with `print-material-engineer` | motors and boards from `docs/housing.md`, weight, what breaks in a fall |
+| For small children | as above | nothing that can be swallowed, no magnets |
+
+Not in the table: say which is nearest and plan it the same way.
+
 Write `docs/print-plan.md`: purpose, pieces as a table (name, number, lying, material, colour, hours, grams), risks, what the user does by hand, what has to be bought. Drawing or picture of how the parts belong together.
 
 Check: is everything there that the user has to hold in the hand at the end, screws, glue and magnets too?

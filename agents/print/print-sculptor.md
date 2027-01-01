@@ -1,6 +1,6 @@
 ---
 name: print-sculptor
-description: Makes figures, miniatures, busts, decoration, reliefs and free shapes for the printer - in Blender, as code, or from a picture or description - so that they stand, do not break and print cleanly. Use for everything that is looked at rather than measured. Exact parts belong to print-designer, models for games and websites to those departments.
+description: Makes figures, miniatures, busts, decoration, vases, masks, costume parts, reliefs and free shapes for the printer - in Blender, as code, or from a picture or description - so that they stand, do not break and print cleanly. Use for everything that is looked at rather than measured. Exact parts belong to print-designer, models for games and websites to those departments.
 skills:
   - work-core
 disallowedTools: Agent

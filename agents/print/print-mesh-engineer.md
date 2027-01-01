@@ -1,6 +1,6 @@
 ---
 name: print-mesh-engineer
-description: Finds good ready models with a fitting licence and makes foreign files printable - repair, scale without spoiling holes, cut into pieces, join, hollow, make lighter, change a place, turn a scan into a model. Use for "is there one already", files from the net, broken STL files and scans. New parts belong to print-designer, new figures to print-sculptor.
+description: Finds good ready models with a fitting licence and makes foreign files printable - repair, scale without spoiling holes, cut into pieces, join, hollow, make lighter, change a place, turn a scan into a model, a photo into a picture that shows against the light. Use for "is there one already", files from the net, broken STL files and scans. New parts belong to print-designer, new figures to print-sculptor.
 skills:
   - work-core
 disallowedTools: Agent

@@ -1,6 +1,6 @@
 ---
 name: print-designer
-description: Makes parts with exact sizes for printing - holders, boxes, housings for devices, spare parts, adapters, tools, furniture fittings - as a parametric model in build123d, measured again before it leaves. Use for anything that must fit or hold. Moving parts belong to print-mechanism-designer, board games to print-board-game-designer, figures and free shapes to print-sculptor.
+description: Makes parts with exact sizes for printing - holders, organisers, boxes, housings for devices, spare parts, adapters, tools, furniture fittings, lamps, name plates, keyrings, bodies of robots - as a parametric model in build123d, measured again before it leaves. Use for anything that must fit or hold. Moving parts belong to print-mechanism-designer, board games to print-board-game-designer, figures and free shapes to print-sculptor.
 skills:
   - work-core
 disallowedTools: Agent
