@@ -14,7 +14,8 @@ var BOARD_TYPES = {
 };
 var ROWS = "abcdefghij";
 var RAILS = ["T+", "T-", "B+", "B-"];
-var ROW_Y = { a: 4, b: 5, c: 6, d: 7, e: 8, f: 11, g: 12, h: 13, i: 14, j: 15 };
+// changed by agent-kit: with column 1 at the left, real boards have j at the top and a at the bottom
+var ROW_Y = { j: 4, i: 5, h: 6, g: 7, f: 8, e: 11, d: 12, c: 13, b: 14, a: 15 };
 var RAIL_Y = { "T+": 1, "T-": 2, "B+": 17, "B-": 18 };
 var HOLE_RE = /^([a-j])(\d+)$|^([TB][+-])(\d+)$/;
 function colX(col) {
@@ -1247,7 +1248,7 @@ var xiao = {
   type: "xiao",
   name: "XIAO ESP32 (C3 / S3 / C6)",
   category: "Microcontroller board",
-  description: "Seeed Studio XIAO. 2x7 pins, rows 6 holes apart, across the gap in the middle (for example at h10). USB is at pin 1 (D0). With USB at the top the left row is D0-D6, the right row from the top 5V, GND, 3V3, D10, D9, D8, D7. Which GPIO a D number is differs by model: see the official wiki. D4=SDA, D5=SCL, D6=TX, D7=RX, D8=SCK, D9=MISO, D10=MOSI.",
+  description: "Seeed Studio XIAO. 2x7 pins, rows 6 holes apart, across the gap in the middle (for example at c10). USB is at pin 1 (D0). With USB at the top the left row is D0-D6, the right row from the top 5V, GND, 3V3, D10, D9, D8, D7. Which GPIO a D number is differs by model: see the official wiki. D4=SDA, D5=SCL, D6=TX, D7=RX, D8=SCK, D9=MISO, D10=MOSI.",
   mount: "rigid",
   extent: [-1.75, -0.45, 7.15, 0.45],
   // the USB connector overhangs (the rows set the height)
@@ -2080,7 +2081,7 @@ function stripOf(hole) {
   const h = parseHole(hole);
   if (!h) return null;
   if (h.kind === "rail") return h.rail;
-  return `${h.col}:${"abcde".includes(h.row) ? "top" : "bottom"}`;
+  return `${h.col}:${"abcde".includes(h.row) ? "bottom" : "top"}`;
 }
 function findFreeSpot(result, def, params = {}) {
   const full = {};

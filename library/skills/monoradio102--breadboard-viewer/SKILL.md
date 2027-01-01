@@ -18,7 +18,7 @@ Write `BB` for `node <this folder>/bb.mjs`. Put circuits and pictures in the pro
 BB parts                                   # every part: type, pins, parameters
 BB parts --json --type esp32               # one part exactly
 BB new circuit.json half                   # empty board: full, half or mini
-BB place esp32 --at i5 --in circuit.json   # which holes its pins take, before placing it
+BB place esp32 --at b5 --in circuit.json   # which holes its pins take, before placing it
 BB apply circuit.json ops.json             # do the operations of a file (or of a JSON text)
 BB check circuit.json --layout             # faults, nets, NOTE hints, overlaps
 BB render circuit.json -o circuit.svg      # picture; -o circuit.png too
@@ -37,13 +37,13 @@ On Windows write the operations into a file: quotes in PowerShell break JSON on 
 
 ```json
 [
-  {"op": "addPart", "type": "esp32", "at": "i5"},
-  {"op": "addPart", "type": "led", "pins": {"A": "c32", "K": "c33"}, "color": "red"},
-  {"op": "addPart", "type": "resistor", "pins": ["d28", "d32"], "value": "220"},
+  {"op": "addPart", "type": "esp32", "at": "b5"},
+  {"op": "addPart", "type": "led", "pins": {"A": "h32", "K": "h33"}, "color": "red"},
+  {"op": "addPart", "type": "resistor", "pins": ["g28", "g32"], "value": "220"},
   {"op": "autoWire", "nets": {"GND": ["U1.GND", "LED1.K", "T-"], "LED": ["U1.IO26", "R1.1"]}},
   {"op": "setSteps", "steps": [
     {"text": "Push the ESP32 into the board, USB to the right", "items": ["U1"]},
-    {"text": "LED: long leg in c32, short leg in c33", "items": ["LED1"]}
+    {"text": "LED: long leg in h32, short leg in h33", "items": ["LED1"]}
   ]}
 ]
 ```
@@ -54,7 +54,7 @@ On Windows write the operations into a file: quotes in PowerShell break JSON on 
 
 ## Holes
 
-- `a1` to `j63`: row and column. In one column a to e are connected, and f to j. The gap lies between e and f.
+- `a1` to `j63`: row and column. In one column a to e are connected, and f to j. The gap lies between e and f. Drawn as the board lies with column 1 at the left: j at the top, a at the bottom. Chips and boards have a left and a right: if the letters of the real board run the other way, turn it, and if they still do, stop and ask for a photo.
 - Rails: `T+5`, `T-5` at the top, `B+5`, `B-5` at the bottom. Each runs from end to end. Red line is +, blue line is -. Top and bottom are not connected until a wire does it. Some real boards are broken in the middle of a rail: say so, or measure.
 - One hole takes one leg or one wire end.
 - Columns: full 63, half 30, mini 17 without rails.
@@ -83,7 +83,7 @@ All in one `apply` happen together or not at all.
 
 Wire colours: red, black, blue, green, yellow, orange, white, purple, gray, brown or `#rrggbb`. Automatic numbers of wires are `W1`, `W2`: `check --json` shows them.
 
-Column n lies at x = n + 1; row a at y = 4, e at 8, f at 11, j at 15. Above the board y is negative.
+Column n lies at x = n + 1; row j at y = 4, f at 8, e at 11, a at 15. Above the board y is negative.
 
 ## Own parts
 

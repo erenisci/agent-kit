@@ -447,7 +447,7 @@ The 1,432 logos in `kaankiziltug--logo-design` probably come from gilbarbara/log
 
 Changed on 1 January 2027, for the departments embedded and print (no entry in `sources.json`):
 
-- `monoradio102--breadboard-viewer`: monoradio102/breadboard-viewer, `dist/bb.mjs` and the skill, commit 74cf0e3534b857abe9817765554593fcb853d5ce (MIT). Texts of the program translated from Japanese, own instructions, own `boards.json`.
+- `monoradio102--breadboard-viewer`: monoradio102/breadboard-viewer, `dist/bb.mjs` and the skill, commit 74cf0e3534b857abe9817765554593fcb853d5ce (MIT). Texts of the program translated from Japanese, own instructions, own `boards.json`, row j drawn at the top as on real boards.
 - `wedsamuel1230--embedded-engineering`: wedsamuel1230/embedded-engineering-skills, commit 74a744030161e6c974ac34bf60b2622927fef0b8 (MIT). 26 skills as guides under one own index; tests, evaluations and its installers left out.
 - `tonylofgren--esphome`: tonylofgren/aurora-smart-home, `esphome`, commit d6b807077efc34262cc77229f706a2c5e2a95450 (MIT). Without pictures and the roles of its team; last section our own.
 - `dbwls99706--ros2-engineering`: dbwls99706/ros2-engineering-skills, commit 1bce49e5a28ea7dd7868667f64eabdc7fc3586c6 (Apache-2.0). Only the skill, its references and scripts.
