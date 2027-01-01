@@ -2359,5 +2359,17 @@
   "path": "skills/print3d-designer",
   "commit": "a166a5e3c796d5fc6607d85564c2a8f917690646",
   "kitCommit": "a166a5e3c796d5fc6607d85564c2a8f917690646"
+ },
+ "kaggle--kaggle-cli": {
+  "repo": "Kaggle/kaggle-cli",
+  "path": "skills",
+  "commit": "241fe47220bd8b960b2055d9bfa1e736104f63f6",
+  "kitCommit": "241fe47220bd8b960b2055d9bfa1e736104f63f6"
+ },
+ "googlecolab--colab-operator": {
+  "repo": "googlecolab/google-colab-cli",
+  "path": "skills/colab-operator",
+  "commit": "8ba63ff1702dc15a7ac47bf68d187ca826f1d9b7",
+  "kitCommit": "8ba63ff1702dc15a7ac47bf68d187ca826f1d9b7"
  }
 }

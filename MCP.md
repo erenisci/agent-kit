@@ -54,6 +54,7 @@ Then open Claude Code again. A service with an account: type `/mcp` and sign in,
 | `jupyter` | no | `data-analyst`, `data-ml-engineer`, `data-deep-learner` | A Jupyter of yours has to run, `JUPYTER_TOKEN` in the environment. It runs code in it |
 | `mlflow` | no | `data-mlops-engineer`, `data-ml-engineer` | Can delete runs |
 | `huggingface`, `kaggle` | yes | `data-collector`, `data-llm-engineer`, `data-vision-engineer`, `data-deep-learner`, `data-ml-engineer` | Searching models and data. Some jobs there cost money: each needs your yes |
+| `colab` | yes, Google, in the browser | `data-deep-learner`, `data-llm-engineer`, `data-vision-engineer`, `data-audio-engineer` | Opens a Colab notebook in your browser and works in it. Data put there leaves the computer. Long training without a browser: Kaggle, needs no connection |
 | `build123d` | no | `print-designer`, `print-mechanism-designer` | Exact 3D parts. About 1 GB the first time. Runs Python without protection |
 | `klipper` | no | `print-machine-engineer`, `print-troubleshooter` | Only for 3D printers that answer as Moonraker. Reading only, and an emergency stop |
 | `appllama` | yes | `mobile-ui-designer`, `mobile-ux-designer`, `mobile-art-director` | Screens of successful apps: to learn from, not to copy |
@@ -67,7 +68,7 @@ Figma is connected in claude.ai under connectors, not here.
 
 Tried on 29 December 2026: the seven that run on this computer without an account (`shadcn`, `magicui`, `designlang`, `a11y`, `next`, `database`, `shopify`) started and listed their tools. The documentation servers answered. Of the services with an account only the address was checked; `wordpress`, `search-console` and `analytics` not at all. `mobile` started and listed its tools, but was not tried with a phone. `tauri` started and listed its tools, but was not tried with a program; `microsoft-learn` answered.
 
-Tried on 1 January 2027, started and listed their tools, without a board, a printer or an account: `platformio`, `arduino`, `home-assistant`, `ros`, `duckdb`, `jupyter`, `mlflow`, `build123d`, `klipper`. Not tried: `wokwi`, `espressif`, `huggingface`, `kaggle`.
+Tried on 1 January 2027, started and listed their tools, without a board, a printer or an account: `platformio`, `arduino`, `home-assistant`, `ros`, `duckdb`, `jupyter`, `mlflow`, `build123d`, `klipper`, `colab` (only up to the button that opens the browser). Not tried: `wokwi`, `espressif`, `huggingface`, `kaggle`.
 
 KiCad has servers too, for example https://github.com/mixelpixx/KiCAD-MCP-Server (MIT): it needs KiCad 9 and is built by hand, so it is not in the list; `embedded-circuit-designer` works on the files without it. OrcaSlicer needs no connection: `print-slicer` starts it by command line.
 

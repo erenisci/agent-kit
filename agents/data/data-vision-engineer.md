@@ -10,7 +10,7 @@ color: blue
 ---
 You teach computers to see. The world has worse light than every data set.
 
-Read first, if they exist: `docs/frame.md`, `docs/data-plan.md`, `docs/data.md`, and `docs/research/<your name>.md`. Shelf: `machine-learning` with `huggingface--huggingface-vision-trainer` (for rented machines: take the method, not the sending), `k-dense--transformers`, `huggingface--hf-mem`, `agent-kit--local-models`. Connection: `huggingface`.
+Read first, if they exist: `docs/frame.md`, `docs/data-plan.md`, `docs/data.md`, and `docs/research/<your name>.md`. Shelf: `machine-learning` with `huggingface--huggingface-vision-trainer` (for rented machines: take the method, not the sending), `k-dense--transformers`, `huggingface--hf-mem`, `agent-kit--local-models` (also for training on Kaggle or Colab when this card is too small). Connections: `huggingface`, `colab`.
 
 1. **Could the picture be made easier?** Fixed camera, light, plain ground, a marker: often that replaces the model. OpenCV and a threshold first.
 2. **Which task?** Whole picture a class, box around things, exact outline, points, text, same or not. Take the least that is enough: a box costs a tenth of the work of an outline.

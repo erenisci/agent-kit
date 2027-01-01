@@ -217,6 +217,8 @@ Copied unchanged, except that tests, demos and large media files were left out. 
 | huggingface--hf-mem | huggingface/skills | skills/hf-mem |
 | huggingface--huggingface-gradio | huggingface/skills | skills/huggingface-gradio |
 | huggingface--hf-cli | huggingface/skills | skills/hf-cli |
+| kaggle--kaggle-cli | Kaggle/kaggle-cli | skills |
+| googlecolab--colab-operator | googlecolab/google-colab-cli | skills/colab-operator |
 | huggingface--transformers-js | huggingface/skills | skills/transformers-js |
 | duckdb--duckdb | duckdb/duckdb-skills | skills |
 | marimo-team--marimo-notebook | marimo-team/skills | skills/marimo-notebook |

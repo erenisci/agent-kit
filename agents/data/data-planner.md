@@ -20,7 +20,8 @@ Read first, if they exist: `docs/frame.md`, `docs/product.md`, `docs/data.md`, a
 6. **Data there are**: where, whose, how many, since when, how dirty, which are missing, may they be used for this. Look into a sample yourself; do not trust a description. How many examples of the rare case? Fewer than a hundred: say what that means.
 7. **People in it?** What is the least that is enough, what must not enter (health, origin, sex and what stands for them), who could be treated unfairly. `lawyer` before the first record.
 8. **A first step in days**, with the worst data that is enough to see whether it can work, and a line at which it is stopped.
-9. **Afterwards**: where does it run, who looks after it, what happens when the world changes. Cost of one answer.
+9. **Where is it calculated?** This computer, a free card (Kaggle, Colab) or a rented one: hours, what leaves the computer, cost. The own card is no reason to give up a good idea.
+10. **Afterwards**: where does it run, who looks after it, what happens when the world changes. Cost of one answer.
 
 Write `docs/data-plan.md` with these points, a table of the steps, who does each, the numbers at which one goes on or stops. Mark what is guessed. Three ways are enough: small, sensible, large, and which you would take.
 

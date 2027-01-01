@@ -68,7 +68,7 @@ State of 31 December 2026. Each agent of the core and the game department had on
 
 ## The team
 
-**173 agents, 421 ready-made skills on 41 shelves, 5 skills of our own.** A skill is a text that tells an agent how something is done well; a shelf is the list of skills for one field.
+**173 agents, 423 ready-made skills on 41 shelves, 5 skills of our own.** A skill is a text that tells an agent how something is done well; a shelf is the list of skills for one field.
 
 ```
 YOU  (idea, yes, no)
@@ -434,7 +434,7 @@ Something is broken or unclear, or a skill in the library is yours and you want 
 
 ## Whose work
 
-The agents are our own texts, written after reading the large open collections: [CREDITS.md](CREDITS.md). Of the 421 skills 383 are unchanged copies, ten of them without some of their files. 33 were changed or put together by us from the texts of others, and five are our own. Each folder belongs to its author and keeps its licence. Five have no licence file: their authors state MIT, and [library/NOTICES.md](library/NOTICES.md) names them.
+The agents are our own texts, written after reading the large open collections: [CREDITS.md](CREDITS.md). Of the 423 skills 385 are unchanged copies, ten of them without some of their files. 33 were changed or put together by us from the texts of others, and five are our own. Each folder belongs to its author and keeps its licence. Five have no licence file: their authors state MIT, and [library/NOTICES.md](library/NOTICES.md) names them.
 
 **Licence.** Our own texts and programs are [MIT](LICENSE). The skills in `library/skills` are **not** covered by it: they keep the licences of their authors, some of them GPL or CC BY-SA, and some pictures, logos and code files have a licence of their own. Read [library/NOTICES.md](library/NOTICES.md) before you take something from there into a product.
 

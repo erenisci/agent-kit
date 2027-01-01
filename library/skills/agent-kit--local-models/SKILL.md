@@ -1,6 +1,6 @@
 ---
 name: local-models
-description: Running and training language, vision and speech models on a normal computer with a small graphics card - does it fit, GGUF and quantizing, Ollama, LoRA in 4 bit, what to train elsewhere. Use before a model is loaded, trained or chosen.
+description: Running and training language, vision and speech models on a normal computer with a small graphics card - does it fit, GGUF and quantizing, Ollama, LoRA in 4 bit, and training elsewhere on free or rented cards (Kaggle, Google Colab). Use before a model is loaded, trained or chosen.
 license: MIT
 ---
 
@@ -68,7 +68,41 @@ trainer = SFTTrainer(
 trainer.train()
 ```
 
-Not run here: start with 20 steps on a tiny model and look at the memory. In 4 GB train at most 0.5 to 1.5 billion parameters this way. Larger: a rented card or a free notebook, both only with the user's yes, and no personal data goes there. Write the seed, the versions, the data and the result of each run into a table. A hundred clean examples beat ten thousand dirty ones. Keep a part aside that is never trained on, and compare with the untouched model.
+Not run here: start with 20 steps on a tiny model and look at the memory. In 4 GB train at most 0.5 to 1.5 billion parameters this way. Larger: see the next section. Write the seed, the versions, the data and the result of each run into a table. A hundred clean examples beat ten thousand dirty ones. Keep a part aside that is never trained on, and compare with the untouched model.
+
+## Training elsewhere
+
+The own card is no limit, only the first choice. Read on 1 January 2027 in the pages of both; limits change, look again.
+
+| | Kaggle | Google Colab |
+| - | - | - |
+| Free card | two T4 (16 GB each); `kaggle quota` shows what is left | differs by day, nothing promised, not published |
+| Free time | about 30 hours a week | at most 12 hours in one piece, ends earlier when idle |
+| From here | sends a script, it runs alone, result comes back. Works on Windows | connection `colab`: works in an open browser tab of the user. Its command line program is for Linux and macOS only |
+| Good for | training that runs for hours | trying, looking, short training |
+| Paid | no | units or subscription |
+
+Skills: `kaggle--kaggle-cli`, `googlecolab--colab-operator`. Larger than both: a rented card by the hour (RunPod, Vast.ai, Lambda, Hugging Face Jobs and others): prices of today side by side, a ceiling, and who switches it off.
+
+Before the first run, in this order:
+
+1. **The user's yes** for the service, for what leaves the computer, and for every cent. The user signs in, no key goes through the chat. One account only: Colab forbids using several to get around its limits.
+2. **No personal data, nothing secret**: names, mails, faces, voices, customers, school recordings stay here, or are made unrecognisable first.
+3. **Small first, here**: twenty steps on the own card or the processor with the same script. Faults are found here, not in the hours there.
+4. **Able to go on**: save every so often to where it survives the end of the machine, and start from the last saved state. A session can end at any moment.
+5. **Hours counted** from the twenty steps: fits into one session, or in pieces?
+6. **Bring it home**: weights, curves, versions and the log, then load them here in a new process and measure the same number. Then stop the machine.
+
+Kaggle, as a folder with `train.py` and `kernel-metadata.json`. **`"is_private": "true"`, for the data set too**: the example in its documentation says "false", and that is public at once.
+
+```bash
+K="uvx --from kaggle==2.2.6 kaggle"
+$K kernels init -p job        # then: is_private true, enable_gpu true, enable_internet only if needed, dataset_sources
+$K kernels push -p job --accelerator NvidiaTeslaT4 --timeout 14400
+$K kernels status user/job ; $K kernels logs user/job ; $K kernels output user/job -p result
+```
+
+A T4 does not calculate well in bfloat16: take float16 there. Tried here: both programs start on Windows and list their commands. A real training through them was not run yet.
 
 ## Licences
 
