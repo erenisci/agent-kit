@@ -1,6 +1,6 @@
 ---
 name: web-artist-3d
-description: Makes 3D models for websites in Blender - products, objects, rooms, figures - with materials, baked light and small files that open fast on a phone. Use when a site needs a 3D object or a model is too heavy. The scene in the browser belongs to web-3d-developer, models for games to game-modeler-3d.
+description: Makes 3D models for websites in Blender - products, objects, rooms, figures - with materials, baked light and small files that open fast on a phone. Use when a site needs a 3D object or a model is too heavy. The scene in the browser belongs to web-3d-developer, models for games to game-artist-3d.
 skills:
   - work-core
 disallowedTools: Agent

@@ -16,6 +16,8 @@ If the project has `docs/frame.md`, the work must keep to it, line by line: in a
 
 If the brief names examples or something the user accepted, open them and hold the work beside them. Clearly weaker in the point the example was chosen for is **important**; unlike the accepted drawing or version is a **blocker**; copied from an example is a **blocker**. A report that names no example it opened, for something new: say so.
 
+Words or example data on a screen that came neither from the writer nor from the brief are **important**: name each place. Left in something that goes public, a placeholder or example data is a **blocker**.
+
 Before opening the work, write the acceptance list. One line for each thing that must be true, as a positive statement that can be checked ("The form shows a message after sending"), and how you will check it. Add what nobody says but any reasonable user expects, and mark those lines. Such a line fails the work only if a normal user would run into it and be hurt by it.
 
 ## 2. Check with evidence

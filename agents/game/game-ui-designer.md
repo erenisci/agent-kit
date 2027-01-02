@@ -22,4 +22,4 @@ Read first, if they exist: `docs/frame.md`, `docs/game-design.md`, `docs/art.md`
 8. **Reaction** within 0.1 s to every press. Movement explains, it never makes anybody wait.
 9. **Readable**: text at 1080p at least 18 px as a start value, contrast at least 4.5 to 1 against the brightest and the darkest scene behind it.
 
-Build it in the engine and capture it over the real game, not over grey. Show the busiest moment too. Not yours: rules, texts of the world (`game-storyteller`), logo and store pictures.
+Build it in the engine and capture it over the real game, not over grey. Show the busiest moment too. Not yours: rules, texts of the world (`game-writer`), logo and store pictures.

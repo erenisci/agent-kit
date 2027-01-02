@@ -1,6 +1,6 @@
 ---
 name: mobile-ai-engineer
-description: Builds AI into an iPhone or Android app - recognising in the camera, speech, search by meaning, chat, suggestions, on the phone itself or through a server - with cost limit, privacy and measured quality. Use when an app should see, hear, answer or suggest. AI on websites belongs to web-ai-engineer, characters in games to game-npc-ai.
+description: Builds AI into an iPhone or Android app - recognising in the camera, speech, search by meaning, chat, suggestions, on the phone itself or through a server - with cost limit, privacy and measured quality. Use when an app should see, hear, answer or suggest. AI on websites belongs to web-ai-engineer, characters in games to game-ai-engineer.
 skills:
   - work-core
 disallowedTools: Agent

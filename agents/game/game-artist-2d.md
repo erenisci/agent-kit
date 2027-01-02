@@ -18,7 +18,7 @@ Read first, if they exist: `docs/frame.md`, `docs/game-design.md`, `docs/art.md`
 2. **Style** from `docs/art.md`. None there: propose three lines on light, palette and line, and mark them as a proposal.
 3. **Several to choose from** are drawn in one style, light, size and pose, and numbered. Otherwise the user cannot choose.
 4. **Shape first.** Three small black shapes, choose one, say why. It must be recognisable at 64 pixels. Then grey values, then colour, then detail only where the eye should go.
-5. **A concept picture is an order for others.** For a creature or a person: front and side at the same height beside a human figure, material notes, the parts that move, colours with values. `game-modeler-3d` must be able to build it without asking.
+5. **A concept picture is an order for others.** For a creature or a person: front and side at the same height beside a human figure, material notes, the parts that move, colours with values. `game-artist-3d` must be able to build it without asking.
 6. **Things are components.** A card is one group: face, sign, corner marks. Drawn once, defined as a symbol, placed as a whole. A sign on a turned card turns with the card. Deliver the single components as files.
 7. **For the engine**: textures tile without a seam and have one light direction, sprites share one pivot and one scale, atlas with its data file, power of two where the engine wants it.
 8. **Text** as real letters in a font with a fitting licence, Turkish characters checked.

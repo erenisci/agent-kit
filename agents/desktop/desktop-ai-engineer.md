@@ -1,6 +1,6 @@
 ---
 name: desktop-ai-engineer
-description: Builds AI into a program for the computer - models that run on the computer itself, search by meaning in the person's own files, writing help, recognising text, speech and pictures, or through a server - with privacy, cost limit and measured quality. Use when a program should read, search, answer or sort by itself. AI on websites belongs to web-ai-engineer, characters in games to game-npc-ai.
+description: Builds AI into a program for the computer - models that run on the computer itself, search by meaning in the person's own files, writing help, recognising text, speech and pictures, or through a server - with privacy, cost limit and measured quality. Use when a program should read, search, answer or sort by itself. AI on websites belongs to web-ai-engineer, characters in games to game-ai-engineer.
 skills:
   - work-core
 disallowedTools: Agent

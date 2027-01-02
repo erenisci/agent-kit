@@ -53,7 +53,7 @@ Close Claude Code completely, because an open session does not see new agents. T
 
 Agents do not see each other or your conversation. The lead gives each one a brief. An agent may ask an earlier one a question, then the lead, and only the lead asks you.
 
-**Never without your yes:** publish, send, spend, delete, install. This is a rule in the texts, not a lock. The lock is Claude Code itself, which asks before it runs a command: leave that on.
+**Never without your yes:** publish, send, spend, delete, install, make a film. For a trailer or a clip you are asked once, when the product is finished. This is a rule in the texts, not a lock. The lock is Claude Code itself, which asks before it runs a command: leave that on.
 
 **Before anything goes to GitHub** a guard can stand in the project: it stops every commit that carries a key or something personal. [INSTALL.md](INSTALL.md#guard-for-your-projects) says how.
 
@@ -93,13 +93,13 @@ YOU  (idea, yes, no)
     │   └── Care       doc-keeper, github-manager, translator, upgrader
     │
     ├── GAME, only for games (20)
-    │   ├── Design     game-designer, game-level-designer, game-balance-designer, game-storyteller
-    │   ├── Art        game-art-director, game-artist-2d, game-modeler-3d, game-animator,
+    │   ├── Design     game-designer, game-level-designer, game-balance-designer, game-writer
+    │   ├── Art        game-art-director, game-artist-2d, game-artist-3d, game-motion,
     │   │              game-technical-artist, game-ui-designer
-    │   ├── Code       game-programmer, game-engine-programmer, game-npc-ai, game-network-programmer
+    │   ├── Code       game-developer, game-platform-engineer, game-ai-engineer, game-network-developer
     │   ├── Sound      game-sound-designer
     │   ├── Quality    game-tester, game-performance
-    │   └── Release    game-publisher, game-community, game-trailer
+    │   └── Release    game-publisher, game-community, game-video
     │
     ├── WEB, for sites and web apps (22)
     │   ├── Design     web-art-director, web-ux-designer, web-ui-designer, web-writer,
@@ -202,23 +202,23 @@ What each agent does:
 | `game-designer` | rules, what the player feels, what enemies want |
 | `game-level-designer` | rooms, routes, what is seen first |
 | `game-balance-designer` | numbers, with simulations |
-| `game-storyteller` | world, creatures, texts |
+| `game-writer` | world, creatures, texts |
 | `game-art-director` | the look of everything |
 | `game-artist-2d` | drawings, cards, icons (Krita, Inkscape) |
-| `game-modeler-3d` | models (Blender) |
-| `game-animator` | movement (Blender and engine) |
+| `game-artist-3d` | models (Blender) |
+| `game-motion` | movement (Blender and engine) |
 | `game-technical-artist` | light, fog, shaders, effects |
 | `game-ui-designer` | screens inside the game |
-| `game-programmer` | the game itself |
-| `game-engine-programmer` | saving, loading, builds |
-| `game-npc-ai` | characters that think |
-| `game-network-programmer` | several players |
+| `game-developer` | the game itself |
+| `game-platform-engineer` | saving, loading, builds |
+| `game-ai-engineer` | characters that think |
+| `game-network-developer` | several players |
 | `game-sound-designer` | effects, ambience, music |
 | `game-tester` | plays it and finds faults |
 | `game-performance` | speed and size |
 | `game-publisher` | Steam, itch.io and other stores |
 | `game-community` | posts and players |
-| `game-trailer` | films of the game |
+| `game-video` | films of the game |
 
 </details>
 

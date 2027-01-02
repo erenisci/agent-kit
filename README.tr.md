@@ -53,7 +53,7 @@ Claude Code'u tamamen kapat, çünkü açık kalan oturum yeni ajanları görmez
 
 Ajanlar birbirini ve sohbeti görmez, her birine işi beyin yazar. Bir ajan önce kendinden önceki ajana, sonra beyne soru sorabilir. Sana yalnızca beyin sorar.
 
-**Sen evet demeden asla:** yayınlamak, göndermek, para harcamak, silmek, kurmak. Bu, metinlerdeki bir kuraldır, kilit değildir. Kilit, komut çalıştırmadan önce sana soran Claude Code'un kendisidir: onu açık bırak.
+**Sen evet demeden asla:** yayınlamak, göndermek, para harcamak, silmek, kurmak, film çekmek. Tanıtım filmi isteyip istemediğin, ürün bitince bir kez sorulur. Bu, metinlerdeki bir kuraldır, kilit değildir. Kilit, komut çalıştırmadan önce sana soran Claude Code'un kendisidir: onu açık bırak.
 
 **GitHub'a bir şey gitmeden önce** projeye bir bekçi takılabilir: içinde gizli anahtar ya da kişisel bilgi olan her commit'i durdurur. Nasıl takılacağı [INSTALL.md](INSTALL.md#guard-for-your-projects) içinde.
 
@@ -93,13 +93,13 @@ SEN  (fikir, evet, hayır)
     │   └── Bakım        doc-keeper, github-manager, translator, upgrader
     │
     ├── OYUN, yalnızca oyunlarda (20)
-    │   ├── Tasarım      game-designer, game-level-designer, game-balance-designer, game-storyteller
-    │   ├── Sanat        game-art-director, game-artist-2d, game-modeler-3d, game-animator,
+    │   ├── Tasarım      game-designer, game-level-designer, game-balance-designer, game-writer
+    │   ├── Sanat        game-art-director, game-artist-2d, game-artist-3d, game-motion,
     │   │                game-technical-artist, game-ui-designer
-    │   ├── Kod          game-programmer, game-engine-programmer, game-npc-ai, game-network-programmer
+    │   ├── Kod          game-developer, game-platform-engineer, game-ai-engineer, game-network-developer
     │   ├── Ses          game-sound-designer
     │   ├── Kalite       game-tester, game-performance
-    │   └── Yayın        game-publisher, game-community, game-trailer
+    │   └── Yayın        game-publisher, game-community, game-video
     │
     ├── WEB, siteler ve web uygulamaları için (22)
     │   ├── Tasarım      web-art-director, web-ux-designer, web-ui-designer, web-writer,
@@ -202,23 +202,23 @@ Her ajan ne işe yarar:
 | `game-designer` | kurallar, oyuncunun hissi, düşman ne ister |
 | `game-level-designer` | odalar, yollar, ilk ne görülür |
 | `game-balance-designer` | sayılar, simülasyonla |
-| `game-storyteller` | dünya, yaratıklar, metinler |
+| `game-writer` | dünya, yaratıklar, metinler |
 | `game-art-director` | her şeyin görünümü |
 | `game-artist-2d` | çizim, kart, ikon (Krita, Inkscape) |
-| `game-modeler-3d` | model (Blender) |
-| `game-animator` | hareket (Blender ve oyun motoru) |
+| `game-artist-3d` | model (Blender) |
+| `game-motion` | hareket (Blender ve oyun motoru) |
 | `game-technical-artist` | ışık, sis, shader, efekt |
 | `game-ui-designer` | oyunun içindeki ekranlar |
-| `game-programmer` | oyunun kendisi |
-| `game-engine-programmer` | kayıt, yükleme, build |
-| `game-npc-ai` | düşünen karakterler |
-| `game-network-programmer` | çok oyunculu |
+| `game-developer` | oyunun kendisi |
+| `game-platform-engineer` | kayıt, yükleme, build |
+| `game-ai-engineer` | düşünen karakterler |
+| `game-network-developer` | çok oyunculu |
 | `game-sound-designer` | efekt, ortam, müzik |
 | `game-tester` | oynar, hata bulur |
 | `game-performance` | hız ve boyut |
 | `game-publisher` | Steam, itch.io ve diğer mağazalar |
 | `game-community` | paylaşımlar ve oyuncular |
-| `game-trailer` | oyunun filmleri |
+| `game-video` | oyunun filmleri |
 
 </details>
 

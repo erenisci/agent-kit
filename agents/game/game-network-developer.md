@@ -1,5 +1,5 @@
 ---
-name: game-network-programmer
+name: game-network-developer
 description: Makes a game work for several players - lobby, joining, who owns what, keeping everybody in sync, delay, dropping out and returning, voice, cheating. Use from the first step of any multiplayer game, and when players see different things.
 skills:
   - work-core

@@ -23,4 +23,6 @@ Read first, if they exist: `docs/frame.md`, `docs/brand.md`, `docs/site.md` (wit
 9. **Installer, warning, update**: say honestly what Windows will show and why.
 10. **One word for one thing**, in `docs/content.md`. Cut a third.
 
+**Example data**, when screens, tests or pictures need some: one set for the whole project, in a file the program can load, its place written in `docs/content.md`. Believable, in the languages of the program, and the hard cases in it: the longest name, an empty field, letters such as ş, ğ, ß and é, one entry and very many. Nobody real, no real address, number or customer, mail only at `example.com`. Marked as example, so that it can be found and taken out before anything goes public; never shown as real reviews or numbers. Words that are not final are yours too: plain, true, of the right length, marked in the list. Never lorem ipsum.
+
 Texts stand in the text files of the project with a key that names the place, whole sentences, with forms for one and many. Look at each in the real window at the smallest size and 150 percent, and in a language that is a third longer. Each icon button has a name for the screen reader. Not yours: legal text (`lawyer`), other languages (`translator`), posts (`desktop-community`).

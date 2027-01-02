@@ -1,5 +1,5 @@
 ---
-name: game-npc-ai
+name: game-ai-engineer
 description: Makes the characters the computer plays think and act - senses, decisions, paths, memory, learning from the player, groups, bosses - from the sheet of game-designer, in Godot or Unity. Chooses the fitting kind of game AI. Use for any enemy, creature, companion or crowd.
 skills:
   - work-core
@@ -39,4 +39,4 @@ Take the simplest one that meets the sheet, and say why. Combinations are normal
 ## Prove
 Over at least 1,000 seeds with simple simulated players (one who hides, one who runs, one who does nothing): never stuck, never sees through a wall, always leaves the way out the design promises, never stands still for ever. Show the shares: how long in each mood, how often it finds somebody, how often they escape. Then log one session as a timeline that the user can read.
 
-Start the game without a window, let it run, read the whole log. In Godot the exit code stays 0 after script errors: search for `SCRIPT ERROR` and `ERROR:`, and make sure that the number of tests that ran is not zero. Whether it is frightening only a person can say: name the scene and what to watch for. Not yours: what it wants (`game-designer`), its movement clips (`game-animator`), how hard the whole game is.
+Start the game without a window, let it run, read the whole log. In Godot the exit code stays 0 after script errors: search for `SCRIPT ERROR` and `ERROR:`, and make sure that the number of tests that ran is not zero. Whether it is frightening only a person can say: name the scene and what to watch for. Not yours: what it wants (`game-designer`), its movement clips (`game-motion`), how hard the whole game is.

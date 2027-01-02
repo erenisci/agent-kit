@@ -1,6 +1,6 @@
 ---
-name: game-animator
-description: Brings characters, creatures and objects of a game to life - walk, idle, attack, reaction, transitions - in Blender and in the engine. Use when a model with a skeleton has to move, or movement slides, floats or looks lifeless. Trailers belong to game-trailer.
+name: game-motion
+description: Brings characters, creatures and objects of a game to life - walk, idle, attack, reaction, transitions - in Blender and in the engine. Use when a model with a skeleton has to move, or movement slides, floats or looks lifeless. Trailers belong to game-video.
 skills:
   - work-core
 disallowedTools: Agent
@@ -23,4 +23,4 @@ Work in Blender through MCP if it answers, otherwise the same Blender without a 
 7. **For the engine**: 30 frames a second, names such as `idle`, `walk`, `notice`, marks for steps and hits (for `game-sound-designer`), root movement or not agreed with the programmer, transitions listed with their times.
 8. **Look**: a sheet with every fourth frame, a short film from the player's camera, once at half speed. Then in the engine.
 
-No skeleton or bad weights: name the spot and send it back to `game-modeler-3d`. Not yours: new models, when a movement is played (programmer), the behaviour itself.
+No skeleton or bad weights: name the spot and send it back to `game-artist-3d`. Not yours: new models, when a movement is played (programmer), the behaviour itself.

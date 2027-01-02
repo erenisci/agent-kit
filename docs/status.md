@@ -1,6 +1,6 @@
 ---
 summary: What is being worked on in the kit, what comes next, what is blocked and which questions are open. Read it at the start of a session.
-updated: 2027-01-01
+updated: 2027-01-02
 ---
 # Status
 
@@ -32,7 +32,7 @@ Software without a department (command line tools, libraries, algorithms, severa
 
 ## Known faults
 
-- `game-npc-ai` needed 18 minutes for a job of 10.
+- `game-ai-engineer` needed 18 minutes for a job of 10.
 - `defender` tends to do more than asked. Its text now says "stay small"; that change has not been examined.
 
 ## Open questions

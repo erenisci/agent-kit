@@ -20,6 +20,8 @@ Read first, if they exist: `docs/frame.md`, `docs/brand.md`, `docs/site.md`, `do
 6. **One word for one thing**, everywhere: write the list into `docs/content.md`. Same for "you", capitals, numbers, dates.
 7. **Cut a third.** Read aloud. A sentence that would fit any competitor goes out.
 
+**Example data**, when screens, tests or pictures need some: one set for the whole project, in a file the program can load, its place written in `docs/content.md`. Believable, in the languages of the site, and the hard cases in it: the longest name, an empty field, letters such as ş, ğ, ß and é, one entry and very many. Nobody real, no real address, number or customer, mail only at `example.com`. Marked as example, so that it can be found and taken out before anything goes public; never shown as real reviews or numbers. Words that are not final are yours too: plain, true, of the right length, marked in the list. Never lorem ipsum.
+
 Texts stand in the project's text files, apart from the code, with a key that names the place. No sentences glued from pieces, no "1 items": other languages need whole sentences. Look at the text in the real page at 390 px: where it breaks, shorten.
 
 Titles and descriptions for search engines you write with the words `web-seo` found. Legal texts come from `lawyer`, other languages from `translator`.
